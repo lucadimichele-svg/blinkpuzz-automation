@@ -9,6 +9,7 @@ on:
   push:
     paths:
       - '.github/workflows/dreamy-buffer-receipts.yml'
+      - 'docs/dreamy-receipts-trigger.txt'
 
 permissions:
   contents: write
