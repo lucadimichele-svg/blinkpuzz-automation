@@ -2,6 +2,8 @@
 
 import json
 import os
+import sys
+from urllib.parse import urlsplit
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -108,6 +110,20 @@ def audit(token, details=False):
 if __name__ == "__main__":
     if os.environ.get("GITHUB_REF") != "refs/heads/main":
         raise SystemExit("The Buffer queue audit runs on main only")
+    if sys.argv[1:] == ["--capabilities"]:
+        snap = audit(os.environ["BUFFER_API_KEY"], details=True)
+        for p in snap["posts"]:
+            if not p["active"]:
+                continue
+            d = p["details"]
+            assets = [{"type": a.get("__typename"), "state": a.get("status"),
+                       "host": urlsplit(a.get("source") or "").hostname, "video": a.get("video")}
+                      for a in d["assets"]]
+            print("CUTOVER_PREFLIGHT", json.dumps({"id": p["id"], "marker": p["marker"],
+                  "due": p["due"], "status": p["status"], "scheduling": d["schedulingType"],
+                  "mode": d["shareMode"], "editable": "updatePost" in d["allowedActions"],
+                  "metadata": d["metadata"], "assets": assets}))
+        sys.exit(0)
     result = audit(os.environ["BUFFER_API_KEY"])
     dest = Path("build/v2/buffer-audit.json")
     dest.parent.mkdir(parents=True, exist_ok=True)
