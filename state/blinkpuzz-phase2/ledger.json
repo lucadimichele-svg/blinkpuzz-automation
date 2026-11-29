@@ -222,11 +222,14 @@
       "verified_at": "2026-11-29T20:19:52.461064+00:00"
     },
     "BP2P-07-gears": {
-      "booking": "unbooked",
+      "booking": "intent",
       "deployed_at": "2026-11-29T14:51:33.013539+00:00",
-      "due": "2026-12-07T09:00:00+00:00",
+      "due": "2026-12-03T11:00:00+00:00",
       "marker": "BP2P-07-gears",
-      "original_due": "2026-12-07T09:00:00+00:00",
+      "old_video_source": "https://lucadimichele-svg.github.io/blinkpuzz-automation/media/2026-12-03-N1-V4.mp4",
+      "original_due": "2026-12-03T11:00:00+00:00",
+      "replaced_legacy_marker": "BP20261203N1",
+      "replacement_buffer_id": "6b0af3f9c2294c5dfcd7998c",
       "series": "phase2-pilot"
     },
     "BP2P-08-shadow": {
