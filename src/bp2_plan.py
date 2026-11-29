@@ -147,6 +147,27 @@ def initialize(snapshot, now, pilots):
     return ledger
 
 
+def align_before_first_booking(ledger, snap, now):
+    """Move an untouched trial behind commitments added during media staging."""
+    snapshot_guard(snap, now)
+    require(ledger["channel_id"] == snap["channel_id"], "Channel identity changed")
+    rows = ledger["rows"]
+    if any(r["booking"] != "unbooked" or r["series"] == "phase2-fresh" for r in rows.values()):
+        return ledger
+    for p in snap["posts"]:
+        r = rows.get(p["marker"])
+        if not r:
+            continue
+        same_due = p["due"] and instant(p["due"]) == instant(r["due"])
+        if r["series"] == "phase2-pilot" or not p["active"] or same_due:
+            # Reconcile any possible trial receipt in place before considering a move.
+            return ledger
+    if not any(p["active"] and str(localday(p["due"])) >= ledger["start"] for p in snap["posts"]):
+        return ledger
+    # Rebuild from the immutable reviewed files. Public verification applies to the new inventory.
+    return initialize(snap, now, checked_allowlist())
+
+
 def sync_receipts(ledger, snap):
     require(ledger["channel_id"] == snap["channel_id"], "Channel identity changed")
     known = {}

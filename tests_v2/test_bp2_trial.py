@@ -10,6 +10,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from bp2_booking import book, public_bytes
 from bp2_plan import (
+    align_before_first_booking,
     checked_allowlist,
     clock,
     export_report,
@@ -454,3 +455,35 @@ def test_reviewed_operating_flags_respect_explicit_kill_switches(tmp_path):
         operation({"BLINKPUZZ_DAILY_POST_COUNT":"2"}, config)
     with pytest.raises(ValueError):
         operation({"BLINKPUZZ_PHASE2_PILOT_ENABLED":"unexpected"}, config)
+
+def test_legacy_refill_during_staging_moves_complete_unbooked_trial(pilots):
+    state = experiment(pilots, snapshot([post(1, clock(date(2026, 12, 3), 19))]))
+    state["trial_media_verified_at"] = NOW.isoformat()
+    next_day = post(2, clock(date(2026, 12, 4), 12), "BP20261204N1")
+    snap = snapshot([next_day])
+    updated = align_before_first_booking(state, snap, NOW)
+    assert updated["start"] == "2026-12-05"
+    assert "trial_media_verified_at" not in updated
+    assert len(updated["stock"]) == 24 and len(updated["rows"]) == 32
+    assert set(Counter(localday(r["due"]) for r in updated["rows"].values()).values()) == {4}
+    assert next_day == snap["posts"][0]
+    assert align_before_first_booking(updated, snap, NOW) is updated
+
+
+@pytest.mark.parametrize("evidence", ["intent", "received", "buffer", "fresh", "wrong-channel"])
+def test_cutover_preserves_existing_identities(pilots, evidence):
+    state = experiment(pilots)
+    row = next(iter(state["rows"].values()))
+    snap = snapshot([post(1, clock(date(2026, 12, 4), 12), "external")])
+    if evidence == "buffer":
+        snap["posts"].append(post(2, row["due"], row["marker"]))
+    elif evidence == "fresh":
+        state["rows"]["fresh"] = {"booking": "unbooked", "series": "phase2-fresh"}
+    elif evidence == "wrong-channel":
+        snap["channel_id"] = "different"
+        with pytest.raises(ValueError, match="Channel identity changed"):
+            align_before_first_booking(state, snap, NOW)
+        return
+    else:
+        row["booking"] = evidence
+    assert align_before_first_booking(state, snap, NOW) is state
