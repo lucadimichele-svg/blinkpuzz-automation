@@ -252,7 +252,10 @@
       "verified_at": "2026-11-29T20:20:03.793924+00:00"
     },
     "BP2P-09-laser": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-04T11:00:00+00:00",
+      "buffer_id": "6b0c39b87409e3e862849519",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-11-29T14:51:33.300904+00:00",
       "due": "2026-12-04T11:00:00+00:00",
       "marker": "BP2P-09-laser",
@@ -260,7 +263,8 @@
       "original_due": "2026-12-04T11:00:00+00:00",
       "replaced_legacy_marker": "BP20261204N1",
       "replacement_buffer_id": "6b0c39b87409e3e862849519",
-      "series": "phase2-pilot"
+      "series": "phase2-pilot",
+      "verified_at": "2026-11-29T20:20:08.999690+00:00"
     },
     "BP2P-10-maze": {
       "booking": "unbooked",
