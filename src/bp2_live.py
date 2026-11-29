@@ -72,7 +72,7 @@ def production():
     store_objects(target)
     retire(ledger, snap, now)
     commit(ledger)
-    collect_retired(ledger, now)
+    collect_retired(ledger, snap, now)
     pending = any(
         (m.get("retired_at") and not m.get("retirement_deployed"))
         or (not m.get("retired_at") and not ledger["rows"][k].get("deployed_at"))
@@ -94,6 +94,8 @@ def production():
 
 
 def public_verify():
+    from requests import RequestException
+
     from bp2_booking import public_bytes
 
     ledger = read(STATE)
@@ -102,13 +104,32 @@ def public_verify():
         if m.get("retired_at"):
             m.setdefault("retirement_deployed", datetime.now(timezone.utc).isoformat())
             continue
-        if r.get("deployed_at"):
+        if r.get("deployed_at") and not r.get("hosting_error"):
             continue
-        public_bytes(m, "video")
-        public_bytes(m, "cover")
+        try:
+            public_bytes(m, "video")
+            public_bytes(m, "cover")
+        except (ValueError, RequestException) as exc:
+            r["hosting_error"] = type(exc).__name__
+            continue
+        r.pop("hosting_error", None)
         r["deployed_at"] = datetime.now(timezone.utc).isoformat()
+    trial = [r for r in ledger["rows"].values() if r["series"] in ("phase2-pilot", "legacy-v4")]
+    all_staged = len(trial) == 32 and all(
+        r.get("deployed_at") and not r.get("hosting_error") for r in trial
+    )
+    if all_staged:
+        ledger.setdefault("trial_media_verified_at", datetime.now(timezone.utc).isoformat())
     commit(ledger)
-    print("Verified public MP4 and JPEG bytes against the durable inventory.")
+    require(
+        ledger.get("trial_media_verified_at"),
+        "Initial 24 pilot pairs and eight controls must pass public hosting checks",
+    )
+    print(
+        "Initial stage verified.",
+        sum(bool(r.get("hosting_error")) for r in ledger["rows"].values()),
+        "hosting issues currently held.",
+    )
 
 
 def publish():
@@ -123,6 +144,10 @@ def publish():
     token = os.environ["BUFFER_API_KEY"]
     fetch = lambda: audit(token)
     ledger = read(STATE)
+    require(
+        ledger.get("trial_media_verified_at"),
+        "Complete initial public media verification before booking",
+    )
     snap = fetch()
     snapshot_guard(snap, datetime.now(timezone.utc))
     sync_receipts(ledger, snap)

@@ -90,7 +90,11 @@ def book(
         candidate = None
         for r in options:
             due = instant(r["due"])
-            if r["booking"] != "unbooked" or r["marker"] not in ledger["stock"]:
+            if (
+                r["booking"] != "unbooked"
+                or r.get("hosting_error")
+                or r["marker"] not in ledger["stock"]
+            ):
                 continue
             if (
                 now + timedelta(minutes=7) < due <= now + timedelta(days=9)
@@ -103,8 +107,13 @@ def book(
             return booked
         r = candidate
         m = ledger["stock"][r["marker"]]
-        url = check(m, "video")
-        check(m, "cover")
+        try:
+            url = check(m, "video")
+            check(m, "cover")
+        except (ValueError, requests.RequestException) as exc:
+            r["hosting_error"] = type(exc).__name__
+            persist(ledger)
+            continue
         latest = fetch()
         snapshot_guard(latest, now_fn())
         require(latest["channel_id"] == snap["channel_id"], "Verified channel changed")

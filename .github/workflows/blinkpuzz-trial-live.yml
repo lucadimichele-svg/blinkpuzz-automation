@@ -18,7 +18,7 @@ env:
   PYTHONPATH: '.:src'
 jobs:
   audit:
-    if: github.ref == 'refs/heads/main' && (vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || inputs.operation == 'stage')
+    if: github.ref == 'refs/heads/main' && (vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || vars.BLINKPUZZ_PHASE2_AUTOGENERATE == 'true' || inputs.operation == 'stage')
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4

@@ -400,3 +400,40 @@ def test_rejected_stock_is_skipped_and_next_cycle_advances(pilots, tmp_path):
 
     assert fill(state, NOW, tmp_path, tmp_path, True, limit=1, builder=succeed) == ["fresh"]
     assert due not in state["render_failures"]
+
+
+def test_host_corruption_quarantines_only_that_item(pilots):
+    state = experiment(pilots)
+    posts = []
+    broken = next(iter(state["rows"]))
+
+    def check(m, k):
+        if m["marker"] == broken:
+            raise ValueError("Corrupt public media")
+        return "verified"
+
+    def send(ch, txt, url, due):
+        k = txt.split("Challenge ID: ")[1]
+        p = post(len(posts), due, k)
+        posts.append(p)
+        return {"id": p["id"], "status": "scheduled", "dueAt": due}
+
+    assert (
+        len(book(state, lambda: snapshot(posts), lambda s: None, send, True, 4, lambda: NOW, check))
+        == 10
+    )
+    assert state["rows"][broken]["booking"] == "unbooked" and state["rows"][broken]["hosting_error"]
+
+
+def test_retention_holds_unidentified_commitments(pilots):
+    from bp2_production import retire
+
+    state = experiment(pilots)
+    k = next(iter(state["rows"]))
+    due = (NOW - timedelta(days=50)).isoformat()
+    state["rows"][k].update(buffer_id="old", due=due, booking="received")
+    old = {"id": "old", "marker": k, "due": due, "status": "sent", "active": False}
+    retire(state, snapshot([old, post(2)]), NOW)
+    assert "retired_at" not in state["stock"][k]
+    retire(state, snapshot([old]), NOW)
+    assert "retired_at" in state["stock"][k]

@@ -297,6 +297,8 @@ def retire(ledger, snap, now):
     # Keep ambiguous receipts, any currently queued match and all approved pilots.
     byid = {p["id"]: p for p in snap["posts"]}
     active_markers = {p["marker"] for p in snap["posts"] if p["active"]}
+    if active_markers - ledger["rows"].keys():
+        return
     for k, r in ledger["rows"].items():
         m = ledger["stock"].get(k, {})
         if m.get("series") not in ("legacy-v4", "phase2-fresh") or k in active_markers:
@@ -310,16 +312,18 @@ def retire(ledger, snap, now):
             m.setdefault("retired_at", now.isoformat())
 
 
-def collect_retired(ledger, now):
+def collect_retired(ledger, snap, now):
     # Only garbage-collect objects already retired from Pages for a further 14 days.
     from bp2_queue_audit import instant
 
+    if any(p["active"] and p["marker"] not in ledger["rows"] for p in snap["posts"]):
+        return
     keep = set()
     eligible = set()
     for m in ledger["stock"].values():
         if m["series"] == "phase2-pilot":
             continue
-        old = m.get("retired_at")
+        old = m.get("retirement_deployed")
         names = {asset_name(m, k) for k in ("cover", "video")}
         if old and now - instant(old) > timedelta(days=14):
             eligible.update(names)
