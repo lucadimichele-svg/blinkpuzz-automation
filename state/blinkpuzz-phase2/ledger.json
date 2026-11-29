@@ -204,7 +204,10 @@
       "verified_at": "2026-11-29T20:20:08.999690+00:00"
     },
     "BP2P-10-maze": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-11-30T09:00:00.000Z",
+      "buffer_id": "6b0c89007409e3e862ab90ca",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-11-29T20:20:13.210379+00:00",
       "due": "2026-11-30T09:00:00+00:00",
       "intent_at": "2026-11-29T20:20:13.210379+00:00",
