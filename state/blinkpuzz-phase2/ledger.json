@@ -1,0 +1,1686 @@
+{
+  "channel_id": "6af0f5c862b70b94b0c57733",
+  "experiment": "BP2-24-2026",
+  "rows": {
+    "BP20261204": {
+      "booking": "unbooked",
+      "due": "2026-12-04T09:00:00+00:00",
+      "marker": "BP20261204",
+      "original_due": "2026-12-04T09:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261205": {
+      "booking": "unbooked",
+      "due": "2026-12-05T13:00:00+00:00",
+      "marker": "BP20261205",
+      "original_due": "2026-12-05T13:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261206": {
+      "booking": "unbooked",
+      "due": "2026-12-06T17:00:00+00:00",
+      "marker": "BP20261206",
+      "original_due": "2026-12-06T17:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261207": {
+      "booking": "unbooked",
+      "due": "2026-12-07T20:00:00+00:00",
+      "marker": "BP20261207",
+      "original_due": "2026-12-07T20:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261208": {
+      "booking": "unbooked",
+      "due": "2026-12-08T09:00:00+00:00",
+      "marker": "BP20261208",
+      "original_due": "2026-12-08T09:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261209": {
+      "booking": "unbooked",
+      "due": "2026-12-09T13:00:00+00:00",
+      "marker": "BP20261209",
+      "original_due": "2026-12-09T13:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261210": {
+      "booking": "unbooked",
+      "due": "2026-12-10T17:00:00+00:00",
+      "marker": "BP20261210",
+      "original_due": "2026-12-10T17:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP20261211": {
+      "booking": "unbooked",
+      "due": "2026-12-11T20:00:00+00:00",
+      "marker": "BP20261211",
+      "original_due": "2026-12-11T20:00:00+00:00",
+      "series": "legacy-v4"
+    },
+    "BP2P-01-laser": {
+      "booking": "unbooked",
+      "due": "2026-12-04T13:00:00+00:00",
+      "marker": "BP2P-01-laser",
+      "original_due": "2026-12-04T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-02-maze": {
+      "booking": "unbooked",
+      "due": "2026-12-04T17:00:00+00:00",
+      "marker": "BP2P-02-maze",
+      "original_due": "2026-12-04T17:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-03-search": {
+      "booking": "unbooked",
+      "due": "2026-12-04T20:00:00+00:00",
+      "marker": "BP2P-03-search",
+      "original_due": "2026-12-04T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-04-mismatch": {
+      "booking": "unbooked",
+      "due": "2026-12-05T09:00:00+00:00",
+      "marker": "BP2P-04-mismatch",
+      "original_due": "2026-12-05T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-05-fit": {
+      "booking": "unbooked",
+      "due": "2026-12-05T17:00:00+00:00",
+      "marker": "BP2P-05-fit",
+      "original_due": "2026-12-05T17:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-06-pipes": {
+      "booking": "unbooked",
+      "due": "2026-12-05T20:00:00+00:00",
+      "marker": "BP2P-06-pipes",
+      "original_due": "2026-12-05T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-07-gears": {
+      "booking": "unbooked",
+      "due": "2026-12-06T09:00:00+00:00",
+      "marker": "BP2P-07-gears",
+      "original_due": "2026-12-06T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-08-shadow": {
+      "booking": "unbooked",
+      "due": "2026-12-06T13:00:00+00:00",
+      "marker": "BP2P-08-shadow",
+      "original_due": "2026-12-06T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-09-laser": {
+      "booking": "unbooked",
+      "due": "2026-12-06T20:00:00+00:00",
+      "marker": "BP2P-09-laser",
+      "original_due": "2026-12-06T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-10-maze": {
+      "booking": "unbooked",
+      "due": "2026-12-07T09:00:00+00:00",
+      "marker": "BP2P-10-maze",
+      "original_due": "2026-12-07T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-11-search": {
+      "booking": "unbooked",
+      "due": "2026-12-07T13:00:00+00:00",
+      "marker": "BP2P-11-search",
+      "original_due": "2026-12-07T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-12-mismatch": {
+      "booking": "unbooked",
+      "due": "2026-12-07T17:00:00+00:00",
+      "marker": "BP2P-12-mismatch",
+      "original_due": "2026-12-07T17:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-13-fit": {
+      "booking": "unbooked",
+      "due": "2026-12-08T13:00:00+00:00",
+      "marker": "BP2P-13-fit",
+      "original_due": "2026-12-08T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-14-pipes": {
+      "booking": "unbooked",
+      "due": "2026-12-08T17:00:00+00:00",
+      "marker": "BP2P-14-pipes",
+      "original_due": "2026-12-08T17:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-15-gears": {
+      "booking": "unbooked",
+      "due": "2026-12-08T20:00:00+00:00",
+      "marker": "BP2P-15-gears",
+      "original_due": "2026-12-08T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-16-shadow": {
+      "booking": "unbooked",
+      "due": "2026-12-09T09:00:00+00:00",
+      "marker": "BP2P-16-shadow",
+      "original_due": "2026-12-09T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-17-laser": {
+      "booking": "unbooked",
+      "due": "2026-12-09T17:00:00+00:00",
+      "marker": "BP2P-17-laser",
+      "original_due": "2026-12-09T17:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-18-maze": {
+      "booking": "unbooked",
+      "due": "2026-12-09T20:00:00+00:00",
+      "marker": "BP2P-18-maze",
+      "original_due": "2026-12-09T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-19-search": {
+      "booking": "unbooked",
+      "due": "2026-12-10T09:00:00+00:00",
+      "marker": "BP2P-19-search",
+      "original_due": "2026-12-10T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-20-mismatch": {
+      "booking": "unbooked",
+      "due": "2026-12-10T13:00:00+00:00",
+      "marker": "BP2P-20-mismatch",
+      "original_due": "2026-12-10T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-21-fit": {
+      "booking": "unbooked",
+      "due": "2026-12-10T20:00:00+00:00",
+      "marker": "BP2P-21-fit",
+      "original_due": "2026-12-10T20:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-22-pipes": {
+      "booking": "unbooked",
+      "due": "2026-12-11T09:00:00+00:00",
+      "marker": "BP2P-22-pipes",
+      "original_due": "2026-12-11T09:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-23-gears": {
+      "booking": "unbooked",
+      "due": "2026-12-11T13:00:00+00:00",
+      "marker": "BP2P-23-gears",
+      "original_due": "2026-12-11T13:00:00+00:00",
+      "series": "phase2-pilot"
+    },
+    "BP2P-24-shadow": {
+      "booking": "unbooked",
+      "due": "2026-12-11T17:00:00+00:00",
+      "marker": "BP2P-24-shadow",
+      "original_due": "2026-12-11T17:00:00+00:00",
+      "series": "phase2-pilot"
+    }
+  },
+  "start": "2026-12-04",
+  "stock": {
+    "BP20261204": {
+      "caption": "A OR B? \ud83e\udde0\n\nTeam A or Team B? Tell us why! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261204",
+      "cover": "phase2/stock/948125dcd90ecfe29c77dd0d3f3a6b2aca51af17aaa4b9c570b96957f4c1ac96.jpg",
+      "cover_sha256": "948125dcd90ecfe29c77dd0d3f3a6b2aca51af17aaa4b9c570b96957f4c1ac96",
+      "duration": 8,
+      "family": "compare",
+      "marker": "BP20261204",
+      "objective": "A OR B?",
+      "series": "legacy-v4",
+      "video": "phase2/stock/8dc75246fc0003e23c8b59a80af2c91d06fd4486d9a4a1961db8d45b5043a2b5.mp4",
+      "video_sha256": "8dc75246fc0003e23c8b59a80af2c91d06fd4486d9a4a1961db8d45b5043a2b5"
+    },
+    "BP20261205": {
+      "caption": "PICK ONE \ud83e\udde0\n\nWhich door is the only correct one? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261205",
+      "cover": "phase2/stock/5623db59875b4cc1803480dc21ee9f6c9f72b35167297eacb0176ff8a31f0ca4.jpg",
+      "cover_sha256": "5623db59875b4cc1803480dc21ee9f6c9f72b35167297eacb0176ff8a31f0ca4",
+      "duration": 8,
+      "family": "arcade",
+      "marker": "BP20261205",
+      "objective": "PICK ONE",
+      "series": "legacy-v4",
+      "video": "phase2/stock/0b6a39dbe567cfda48b63ea60fb633ae5445826751749838243854a7da5eb52c.mp4",
+      "video_sha256": "0b6a39dbe567cfda48b63ea60fb633ae5445826751749838243854a7da5eb52c"
+    },
+    "BP20261206": {
+      "caption": "DON'T RUSH \ud83e\udde0\n\nDid you do the multiplication first? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261206",
+      "cover": "phase2/stock/c7c56ea63fbfde9baeb50ecc66624e1cea43669012f31dd2e662d24cdd4b2c9f.jpg",
+      "cover_sha256": "c7c56ea63fbfde9baeb50ecc66624e1cea43669012f31dd2e662d24cdd4b2c9f",
+      "duration": 8,
+      "family": "math",
+      "marker": "BP20261206",
+      "objective": "DON'T RUSH",
+      "series": "legacy-v4",
+      "video": "phase2/stock/3a7411463c4fdf20c9a270514498b87da3e128eff184c7bdb1490501ffaa2caa.mp4",
+      "video_sha256": "3a7411463c4fdf20c9a270514498b87da3e128eff184c7bdb1490501ffaa2caa"
+    },
+    "BP20261207": {
+      "caption": "FIND THE PATTERN \ud83e\udde0\n\nSpot the rule? Show us your method! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261207",
+      "cover": "phase2/stock/5297481bf7175848cf116705155a6b517305ee04fd16919387d16e04f0986261.jpg",
+      "cover_sha256": "5297481bf7175848cf116705155a6b517305ee04fd16919387d16e04f0986261",
+      "duration": 8,
+      "family": "sequence",
+      "marker": "BP20261207",
+      "objective": "FIND THE PATTERN",
+      "series": "legacy-v4",
+      "video": "phase2/stock/1c89d02e0324c1897014097b73f70a6de67e14fede57be9e752cab27760db450.mp4",
+      "video_sha256": "1c89d02e0324c1897014097b73f70a6de67e14fede57be9e752cab27760db450"
+    },
+    "BP20261208": {
+      "caption": "ONE DOES NOT BELONG \ud83e\udde0\n\nWhere is the odd symbol? Give us its position! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261208",
+      "cover": "phase2/stock/b380b1702352053a91e6eb4d8126d6081c0545b664eb87d8b94adb4a5b6c5bf4.jpg",
+      "cover_sha256": "b380b1702352053a91e6eb4d8126d6081c0545b664eb87d8b94adb4a5b6c5bf4",
+      "duration": 8,
+      "family": "odd",
+      "marker": "BP20261208",
+      "objective": "ONE DOES NOT BELONG",
+      "series": "legacy-v4",
+      "video": "phase2/stock/46f7a9543829c0b1085dc3a035adb125ee93d09b197b3acde0462fcbc812d04e.mp4",
+      "video_sha256": "46f7a9543829c0b1085dc3a035adb125ee93d09b197b3acde0462fcbc812d04e"
+    },
+    "BP20261209": {
+      "caption": "CRACK THE CODE \ud83e\udde0\n\nCan you crack the symbols? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261209",
+      "cover": "phase2/stock/1f5f8a0400ca91eb0163ca2f5ad623c12e276725b568d253062bfe4544a7ecf2.jpg",
+      "cover_sha256": "1f5f8a0400ca91eb0163ca2f5ad623c12e276725b568d253062bfe4544a7ecf2",
+      "duration": 8,
+      "family": "logic",
+      "marker": "BP20261209",
+      "objective": "CRACK THE CODE",
+      "series": "legacy-v4",
+      "video": "phase2/stock/baafddc710bd53c8270fbf9528b915aed391749645158cfaab6bacab0a0255ef.mp4",
+      "video_sha256": "baafddc710bd53c8270fbf9528b915aed391749645158cfaab6bacab0a0255ef"
+    },
+    "BP20261210": {
+      "caption": "A OR B? \ud83e\udde0\n\nTeam A or Team B? Tell us why! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261210",
+      "cover": "phase2/stock/8a6a6d44887c7c22f0c58dc39387021aa6c0a25c49e5ac8b6686a802eaa0ef07.jpg",
+      "cover_sha256": "8a6a6d44887c7c22f0c58dc39387021aa6c0a25c49e5ac8b6686a802eaa0ef07",
+      "duration": 8,
+      "family": "compare",
+      "marker": "BP20261210",
+      "objective": "A OR B?",
+      "series": "legacy-v4",
+      "video": "phase2/stock/970a501630d4e5130080f764cfdf2ccff06191dcd618bc21809a7b5a76fd9168.mp4",
+      "video_sha256": "970a501630d4e5130080f764cfdf2ccff06191dcd618bc21809a7b5a76fd9168"
+    },
+    "BP20261211": {
+      "caption": "PICK ONE \ud83e\udde0\n\nWhich door is the only correct one? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261211",
+      "cover": "phase2/stock/fe98ae75bf4377bb7fe195f17bb342520424324dbfbdcd2583a702a03ab826a6.jpg",
+      "cover_sha256": "fe98ae75bf4377bb7fe195f17bb342520424324dbfbdcd2583a702a03ab826a6",
+      "duration": 8,
+      "family": "arcade",
+      "marker": "BP20261211",
+      "objective": "PICK ONE",
+      "series": "legacy-v4",
+      "video": "phase2/stock/7027b28edc4e53b8458e145e922d3d05313c673128ccc34c6badaac26b18ba95.mp4",
+      "video_sha256": "7027b28edc4e53b8458e145e922d3d05313c673128ccc34c6badaac26b18ba95"
+    },
+    "BP2P-01-laser": {
+      "cover": "phase2/pilots/01-laser.jpg",
+      "cover_sha256": "84a4d9ff76c346479ee3901074a8ff752717c3788e69a7f513304836610666f5",
+      "duration": 15,
+      "edition": 0,
+      "episode": "01-laser",
+      "family": "laser",
+      "fingerprint": "3ffd13fffa9bfff691fffda7fd3d59fe561ef4a706f91849d3b4156569114b5ac09617012d22925290c102418031a32a6752512684850d81080308890a4001004001000001000001",
+      "marker": "BP2P-01-laser",
+      "objective": "Which crystal catches the beam?",
+      "proof": {
+        "answer": "cube",
+        "inspected": 8,
+        "path": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "reflections": 2,
+        "slot": 1
+      },
+      "puzzle_id": "laser-879f08e0f26646db",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.2
+      },
+      "seed": 20261128,
+      "semantic_id": "95bafce4ea419553bba9fb73a448176ba99c51b9296a7f796af59f78a9a10622",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/01-laser.mp4",
+      "video_sha256": "2f0fe5b571a9a19d02fb9811d5fd98907889842a04fc59a02796e0ee8cbe9589"
+    },
+    "BP2P-02-maze": {
+      "cover": "phase2/pilots/02-maze.jpg",
+      "cover_sha256": "9ce273f0e9fc90392a733e03cac08a26763ac0fecbaa4ed34a62b02c1ae9dcac",
+      "duration": 15,
+      "edition": 0,
+      "episode": "02-maze",
+      "family": "maze",
+      "fingerprint": "ff8000ff0000ff0000ff8000fde000fcfc04393f811bc7f052f27c761a9c65a1c64c6638c79b8d90b2e8be773a33264834ec940f4d6600d1bf00327f00c77f0018ff010fff000fff",
+      "marker": "BP2P-02-maze",
+      "objective": "Which gate reaches the flag?",
+      "proof": {
+        "answer": "gate-2",
+        "inspected": 7,
+        "path": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "reachable_cells": 17,
+        "slot": 1
+      },
+      "puzzle_id": "maze-10bfcb40014cff4d",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.14
+      },
+      "seed": 20261199,
+      "semantic_id": "a4d777dcee9fe4dd03cbbdca28f3ba98b14101165b3059dbcc2e6d9b0a4b5998",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/02-maze.mp4",
+      "video_sha256": "048fca450ec2b6bc7993ca82a9c4908ab342038d5786c5c53f6434b0d3ef7814"
+    },
+    "BP2P-03-search": {
+      "cover": "phase2/pilots/03-search.jpg",
+      "cover_sha256": "cc32f0bc392915794b31a55439a375029ff3e59a536ce89d9c300555e6c2caaa",
+      "duration": 17,
+      "edition": 0,
+      "episode": "03-search",
+      "family": "search",
+      "fingerprint": "0efebb036e7b0e39cfb3c63171ce716dad296f251b10dacd2f71b3318e71718e696d692912b6d70c69ad339e73718e31692d290731ce00c0b3018e4d0133460e7341184901130e01",
+      "marker": "BP2P-03-search",
+      "objective": "Find the matching moth.",
+      "proof": {
+        "answer": "specimen-3",
+        "features": [
+          "wing contour",
+          "spots per forewing"
+        ],
+        "inspected": 12,
+        "matches": [
+          3
+        ]
+      },
+      "puzzle_id": "search-1e9c75fcbbdbe943",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 4.31
+      },
+      "seed": 20261270,
+      "semantic_id": "f966ca3c5296b65f72eac994c5183dd1c9bc26602557bcdea433c59c7e69a89a",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/03-search.mp4",
+      "video_sha256": "c30a50989d080880cb7fc2cf3e11d24cca03566bfe62320a562e5e2c4ab061a4"
+    },
+    "BP2P-04-mismatch": {
+      "cover": "phase2/pilots/04-mismatch.jpg",
+      "cover_sha256": "f8f64ebace70f1b106bd832603df4b95b68dfc2bcc1d374cfb3ce3dcd43fa419",
+      "duration": 15,
+      "edition": 0,
+      "episode": "04-mismatch",
+      "family": "mismatch",
+      "fingerprint": "8ffbffdb74d06ddbbc6ccbb47cb3647ae8d47acc947cf0e45ca8c07ce8595bd220c40c4c3fdbb35374c84c8bb54c9b375830c15228d544103b5828c15c28c344901840008c80000b",
+      "marker": "BP2P-04-mismatch",
+      "objective": "Spot the changed control.",
+      "proof": {
+        "answer": "control-5",
+        "differences": [
+          5
+        ],
+        "from": [
+          "dial",
+          2
+        ],
+        "inspected": 6,
+        "to": [
+          "dial",
+          0
+        ]
+      },
+      "puzzle_id": "mismatch-8eb2043eac028365",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.26
+      },
+      "seed": 20261341,
+      "semantic_id": "8eb2043eac0283656c1aaf4192c33da1efe47953753696b27176a62bb868b2ff",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/04-mismatch.mp4",
+      "video_sha256": "a2cf69b961fc5c5698401c6c7aa5123bfa63eeb0191e0052d21a12fba965fa10"
+    },
+    "BP2P-05-fit": {
+      "cover": "phase2/pilots/05-fit.jpg",
+      "cover_sha256": "a47ef32985a0212ad14d0a6aa31ef1abc996ca0f6b03da555bf486a8851a4dfe",
+      "duration": 21,
+      "edition": 0,
+      "episode": "05-fit",
+      "family": "fit",
+      "fingerprint": "74e8f966cc9cda96b6d31326c64c9d68d8d13bb2233e4f8bb90f62b071b2a1ccfa830f2a8255bc86f09e84c9de84ecde84609ec6e09ec3213aa18e7ab070f29807e28c0fc2830702",
+      "marker": "BP2P-05-fit",
+      "objective": "Which insert fits the socket?",
+      "proof": {
+        "answer": "insert-2",
+        "clockwise_slots": 6,
+        "insert": 2,
+        "inspected": 24,
+        "slots": 8
+      },
+      "puzzle_id": "fit-0953435f8432cde0",
+      "qa": {
+        "decoded_frames": 504,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20261412,
+      "semantic_id": "dc2458f1426dd37daa956693e58d69cb0b897b26a3bc3f7dc0e2ad453bf7da67",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/05-fit.mp4",
+      "video_sha256": "82ac8200aeccd8b7e3132f80483e4406842aaf2728b6fb7c223820d373e38ec5"
+    },
+    "BP2P-06-pipes": {
+      "cover": "phase2/pilots/06-pipes.jpg",
+      "cover_sha256": "9a956d55de2420ef8cfa9e9ea928ebc6467a19f25386db0ffcf1e154098f6ed1",
+      "duration": 16,
+      "edition": 0,
+      "episode": "06-pipes",
+      "family": "pipes",
+      "fingerprint": "7c78f0f66ce8746c247c6c5278a8e26fd6067ffdd34ec86961a70d64ad0d42a86d4a220d42f10d42914d4ba44d4ba44d43a00d41a44d40c44d4138394352194a8c0d00000d000003",
+      "marker": "BP2P-06-pipes",
+      "objective": "Which pipe seals the gap?",
+      "proof": {
+        "answer": "spare-3",
+        "inspected": 9,
+        "slot": 2,
+        "traces": {
+          "A": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "B": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "C": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        }
+      },
+      "puzzle_id": "pipes-3e12106573bb95f6",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20261483,
+      "semantic_id": "3e12106573bb95f6f639463ce86716d1f8433b01b00a15c1663e6c56726d7326",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/06-pipes.mp4",
+      "video_sha256": "03ccd3ad3dae425b205d3059494779d3de054b8818b678fcfd50c780b36771c8"
+    },
+    "BP2P-07-gears": {
+      "cover": "phase2/pilots/07-gears.jpg",
+      "cover_sha256": "04a9038b7ce2563c458d0bbedb33eddd7c36c267d75f3fec44a1ffa034b70bb1",
+      "duration": 16,
+      "edition": 0,
+      "episode": "07-gears",
+      "family": "gears",
+      "fingerprint": "90c97a226959854a5e8d4a962dbaca7f7d71fff610ffc8d4ff88ecff0c68ff8ccefcccc698c6078ae6468ccc648cc4708e06708e8660864640cc10007000013000039a00066f800c",
+      "marker": "BP2P-07-gears",
+      "objective": "Which way will the red gear turn?",
+      "proof": {
+        "answer": "counterclockwise",
+        "depth": 3,
+        "directions": [
+          [
+            0,
+            2,
+            -1,
+            3
+          ],
+          [
+            1,
+            1,
+            -1,
+            3
+          ],
+          [
+            1,
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            3,
+            -1,
+            3
+          ],
+          [
+            2,
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            -1,
+            1
+          ],
+          [
+            2,
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            1,
+            2
+          ],
+          [
+            4,
+            2,
+            -1,
+            1
+          ]
+        ],
+        "inspected": 10
+      },
+      "puzzle_id": "gears-0a373d2f113b037d",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 3.16
+      },
+      "seed": 20261554,
+      "semantic_id": "c3ba4452a55b099a2786049ece11bb83d253abdd30efea30908106221baa9b1b",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/07-gears.mp4",
+      "video_sha256": "2d3077fa625b6921edd5836e54ad6d5c54e5df41bf1d53f28da37c0950569468"
+    },
+    "BP2P-08-shadow": {
+      "cover": "phase2/pilots/08-shadow.jpg",
+      "cover_sha256": "971eaf01602f8f1ad1883c54a8480e26089d9277b23a63db4937f7a06e8d045a",
+      "duration": 15,
+      "edition": 0,
+      "episode": "08-shadow",
+      "family": "shadow",
+      "fingerprint": "70aae8f4e8ecc6de9e696169616971630f9972669cb0996c8c9343ede3d0f20d881ffc4717336710f49712c4b710f49710349710b49710bc97100c93100c93100313100017000097",
+      "marker": "BP2P-08-shadow",
+      "objective": "Which tower casts this shadow?",
+      "proof": {
+        "answer": "tower-0",
+        "inspected": 6,
+        "projections": [
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            4,
+            1,
+            3
+          ],
+          [
+            1,
+            4,
+            3
+          ]
+        ],
+        "tower": 0
+      },
+      "puzzle_id": "shadow-a2fea345e10d8ed7",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 9.39
+      },
+      "seed": 20261625,
+      "semantic_id": "d118c238f807056e6ca88b60225ea4b44f64803a61dca773084c2f7237698928",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/08-shadow.mp4",
+      "video_sha256": "047db61c8ace1e67b3fa750f69b7fa19d9e65b3d148e944eea9c821bfff0f151"
+    },
+    "BP2P-09-laser": {
+      "cover": "phase2/pilots/09-laser.jpg",
+      "cover_sha256": "26b57456c81e3a62ae7ee91f4f199ecae8d0b146aea6e463d4ca75fb2ecf3bee",
+      "duration": 15,
+      "edition": 1,
+      "episode": "09-laser",
+      "family": "laser",
+      "fingerprint": "3ffe23ffeeabfff695ffce85ffe126ffd8c4ff9a49ffe59576b4c97b5929762b947da4cc4b412b348391494d50a201245080b24a498928c02521a016013111002001000003000005",
+      "marker": "BP2P-09-laser",
+      "objective": "Which crystal catches the beam?",
+      "proof": {
+        "answer": "hexagon",
+        "inspected": 6,
+        "path": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "reflections": 3,
+        "slot": 2
+      },
+      "puzzle_id": "laser-31c1668f9f88fad2",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.2
+      },
+      "seed": 20262132,
+      "semantic_id": "70182a278c4ff810347b03e228387462cb5f5bae11756228aa4ba247bb700df9",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/09-laser.mp4",
+      "video_sha256": "15f5a187464665402ac8f689c137888a7a77c6e32ccf5032fa1aaf337e3a29bc"
+    },
+    "BP2P-10-maze": {
+      "cover": "phase2/pilots/10-maze.jpg",
+      "cover_sha256": "3a60aeab4ab3bbb092f94eafc7c4789e29f7f33cb4dd4003b3509a73bd209640",
+      "duration": 15,
+      "edition": 1,
+      "episode": "10-maze",
+      "family": "maze",
+      "fingerprint": "ff8000ff0000efc000fee000fe7800fc9e0479b7c3d331f0b30c7ca4e39ecedc6799a6242d30c436ccb44ce39865bc6939665c0e399c01cccf0073cf041eff0046ff0019ff001bff",
+      "marker": "BP2P-10-maze",
+      "objective": "Which gate reaches the flag?",
+      "proof": {
+        "answer": "gate-1",
+        "inspected": 8,
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "reachable_cells": 12,
+        "slot": 0
+      },
+      "puzzle_id": "maze-c6d91c25af82024a",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.14
+      },
+      "seed": 20262199,
+      "semantic_id": "51f0c6269a997d90f32dada2be18bdaf4ec1d76755886d45dc659aeacf99eccf",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/10-maze.mp4",
+      "video_sha256": "a4823b13c44897698d51fdf18bc886ec4078499bd01eaf316b5ece5f76158aaf"
+    },
+    "BP2P-11-search": {
+      "cover": "phase2/pilots/11-search.jpg",
+      "cover_sha256": "d4b61230a1e021d74b438612d8a184fff07875c1d85024e8cfdf43f2f708f21b",
+      "duration": 17,
+      "edition": 1,
+      "episode": "11-search",
+      "family": "search",
+      "fingerprint": "1afdfb26df9f11bb6738b16234e9d3356dcd0e9b2b19b163b4f1d336a4930d5f6d3932e3b871d2246953031e8d19326238b16136ed4909c0b7058e4b01334a0e7341184901130e01",
+      "marker": "BP2P-11-search",
+      "objective": "Find the matching moth.",
+      "proof": {
+        "answer": "specimen-5",
+        "features": [
+          "wing contour",
+          "spots per forewing"
+        ],
+        "inspected": 12,
+        "matches": [
+          5
+        ]
+      },
+      "puzzle_id": "search-2a9e8e8c0ef0091d",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 3.96
+      },
+      "seed": 20262270,
+      "semantic_id": "752d912d96244ea67878f8035838ba64b867525ec78b28ba5c7ed4af3883e784",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/11-search.mp4",
+      "video_sha256": "1ecf6790099bbdc5c209599a56371fdd3ce48e5453445410630e9b48ff0554f8"
+    },
+    "BP2P-12-mismatch": {
+      "cover": "phase2/pilots/12-mismatch.jpg",
+      "cover_sha256": "506e6aeecd3036339441819964d972f5e96dfc053dc984c89a481ceaf3ac8cbf",
+      "duration": 15,
+      "edition": 1,
+      "episode": "12-mismatch",
+      "family": "mismatch",
+      "fingerprint": "8ffbffdb74d06ddbbc6c9bb47dc93079ce607d426c59ce6059ad7072a15149d220c10c4c3fdbb35376e84d9b354c9bb7598e6159ca614844a5518c6359a95348d22040010c80002b",
+      "marker": "BP2P-12-mismatch",
+      "objective": "Spot the changed control.",
+      "proof": {
+        "answer": "control-3",
+        "differences": [
+          3
+        ],
+        "from": [
+          "lever",
+          2
+        ],
+        "inspected": 8,
+        "to": [
+          "lever",
+          0
+        ]
+      },
+      "puzzle_id": "mismatch-9a036fbdb40ac9a7",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.26
+      },
+      "seed": 20262341,
+      "semantic_id": "9a036fbdb40ac9a7637da0687f3a6a1a4648306925a99f272f39f303a15b0794",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/12-mismatch.mp4",
+      "video_sha256": "d5301468333d9da299f2f9d4b60922b07872fd21ea25683633cf8ce8897cb5d6"
+    },
+    "BP2P-13-fit": {
+      "cover": "phase2/pilots/13-fit.jpg",
+      "cover_sha256": "dccbf27913a30ed721c15c74c6ba522b38d07c683f72d58a1322c0a7e43dba3f",
+      "duration": 21,
+      "edition": 1,
+      "episode": "13-fit",
+      "family": "fit",
+      "fingerprint": "74e8e9c6cc9cd317b4db1634c6cc8c70e8d11bb2333e4f8bb90f62b071b2a1f4fa830f2a8245bc86f09e8468de84e8de84d8dec6f89ec3093ea18c7ab070f29807e28c0fc2830702",
+      "marker": "BP2P-13-fit",
+      "objective": "Which insert fits the socket?",
+      "proof": {
+        "answer": "insert-1",
+        "clockwise_slots": 6,
+        "insert": 1,
+        "inspected": 27,
+        "slots": 9
+      },
+      "puzzle_id": "fit-42d3d602ab0bf049",
+      "qa": {
+        "decoded_frames": 504,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20262412,
+      "semantic_id": "18047e6f976a93c17a619a32aa98cadc7add196e9bab4c1a2c71a102a175a316",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/13-fit.mp4",
+      "video_sha256": "bfe7a5c3bd5d02a82dea47fc32a44e6f289b37ee3e72c23b7e9c3c33040eefc2"
+    },
+    "BP2P-14-pipes": {
+      "cover": "phase2/pilots/14-pipes.jpg",
+      "cover_sha256": "fc8f907e6c2ff2ff0631f2aa75a40c0e8b88974826c0b8e40bbcb6cdbca86939",
+      "duration": 16,
+      "edition": 1,
+      "episode": "14-pipes",
+      "family": "pipes",
+      "fingerprint": "7c78f0f66cb8766ecc7664da54b0527fd6285e79c45de61e56463d4649a798e90646e8c7c66937807034cc6e1cc2512d933237c44c47ca5517833037866cc7cc84d7400027000019",
+      "marker": "BP2P-14-pipes",
+      "objective": "Which pipe seals the gap?",
+      "proof": {
+        "answer": "spare-2",
+        "inspected": 11,
+        "slot": 1,
+        "traces": {
+          "A": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "B": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "C": [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      "puzzle_id": "pipes-76e7f2955f0656a4",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20262483,
+      "semantic_id": "76e7f2955f0656a45e238efd930c854035cc29bc7aacef7d71fd2e1e3e014760",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/14-pipes.mp4",
+      "video_sha256": "ef489a9aa24de8dbd1ebe10ec5b5ede83002da711d57ab901021b61351b4c71b"
+    },
+    "BP2P-15-gears": {
+      "cover": "phase2/pilots/15-gears.jpg",
+      "cover_sha256": "d8bda3b161cba2aae08c85de9cc845c1527af95bd5e2cc7b43c5afd3d089ac23",
+      "duration": 17,
+      "edition": 1,
+      "episode": "15-gears",
+      "family": "gears",
+      "fingerprint": "90c97a226959854a5e8d4a962dbaca7f7d31fff9a8cfce4c8e846c8e8c768e8c708ccc6688c64688e6078ccc4ea8cce408a4e0888ce0c8ccc0e220007000013000039a00066d800c",
+      "marker": "BP2P-15-gears",
+      "objective": "Which way will the red gear turn?",
+      "proof": {
+        "answer": "clockwise",
+        "depth": 2,
+        "directions": [
+          [
+            0,
+            1,
+            -1,
+            3
+          ],
+          [
+            1,
+            0,
+            -1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -1,
+            3
+          ],
+          [
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            -1,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            -1,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            2
+          ],
+          [
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            -1,
+            3
+          ],
+          [
+            4,
+            2,
+            1,
+            4
+          ]
+        ],
+        "inspected": 12
+      },
+      "puzzle_id": "gears-84f580e496fb51ae",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 3.16
+      },
+      "seed": 20262554,
+      "semantic_id": "21de14930169f728938e71900e12b3854199e9d6315299d1d4fe65c6dc1c4807",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/15-gears.mp4",
+      "video_sha256": "8c8f53c0d6a855edb48d4d4410728d65ea25edc072b6eee306e2f48bf034be28"
+    },
+    "BP2P-16-shadow": {
+      "cover": "phase2/pilots/16-shadow.jpg",
+      "cover_sha256": "2b5f3504506d05edbb118b98b7a13a6d82d8c37f36a65ed326cefeb5818a533c",
+      "duration": 15,
+      "edition": 1,
+      "episode": "16-shadow",
+      "family": "shadow",
+      "fingerprint": "55aae0f4e8ec8ece9e797979794559190d4b193bb81353b50494c7fbebb8e41a841fde4f16359711d65715e257119657159657119657159657119193118613102023100217000097",
+      "marker": "BP2P-16-shadow",
+      "objective": "Which tower casts this shadow?",
+      "proof": {
+        "answer": "tower-1",
+        "inspected": 8,
+        "projections": [
+          [
+            1,
+            4,
+            1,
+            3
+          ],
+          [
+            3,
+            1,
+            1,
+            4
+          ],
+          [
+            3,
+            4,
+            1,
+            1
+          ]
+        ],
+        "tower": 1
+      },
+      "puzzle_id": "shadow-bb8d1942ee781a25",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 7.9
+      },
+      "seed": 20262625,
+      "semantic_id": "528418046848dd1dffe6d4a9729f01785de500b5e604dd97ed5b1d9577808bca",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/16-shadow.mp4",
+      "video_sha256": "19432b798ed6635ee0b32c410bd162fd67f3fc5433380071985c6b18e738d6e8"
+    },
+    "BP2P-17-laser": {
+      "cover": "phase2/pilots/17-laser.jpg",
+      "cover_sha256": "0c9902550d22bd850ba3d482b9e71a69a12c90a0eb7de7e2fc98361a5e9711b0",
+      "duration": 15,
+      "edition": 2,
+      "episode": "17-laser",
+      "family": "laser",
+      "fingerprint": "3ffd13ffea9ffffe85fffdb5ff3e25ff9113f4d113fcec01ff32017739117fa480727601691992492cd02067630052ac11291b0024830003041112d10000d1000104000003000005",
+      "marker": "BP2P-17-laser",
+      "objective": "Which crystal catches the beam?",
+      "proof": {
+        "answer": "prism",
+        "inspected": 6,
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "reflections": 2,
+        "slot": 0
+      },
+      "puzzle_id": "laser-7491a71520c6805d",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.2
+      },
+      "seed": 20263132,
+      "semantic_id": "7421fdcecd45d012de80fa5fa8f2dc431ee4a0ebc1b98d13eff8f07859ceaebf",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/17-laser.mp4",
+      "video_sha256": "269d4f21a30102c707003cddc22987d58cc5bda9fadafc67f5b47b58b597fa1b"
+    },
+    "BP2P-18-maze": {
+      "cover": "phase2/pilots/18-maze.jpg",
+      "cover_sha256": "ad8e8cae9d5a2e0bfc6499a4786a8880d3f21c1fde1db18b487d4bf743b3865c",
+      "duration": 15,
+      "edition": 2,
+      "episode": "18-maze",
+      "family": "maze",
+      "fingerprint": "ff8000ff0000fe0000ff0000ff000079f802323fc15367f816707c241c0627c3cc28fc194c976653b06099b91a976670306c9c1f059c01f06e001f6f0081ff002eff0067ff000fff",
+      "marker": "BP2P-18-maze",
+      "objective": "Which gate reaches the flag?",
+      "proof": {
+        "answer": "gate-3",
+        "inspected": 7,
+        "path": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "reachable_cells": 10,
+        "slot": 2
+      },
+      "puzzle_id": "maze-1db419270e83209f",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.14
+      },
+      "seed": 20263200,
+      "semantic_id": "00ded798e3d04cd19dd612510221ab2ebc6b99fb41ef4136baff19b53b090311",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/18-maze.mp4",
+      "video_sha256": "fcded2c9a104e95974aaa88af3614fa6fb815560550cc626639a1a98d818adac"
+    },
+    "BP2P-19-search": {
+      "cover": "phase2/pilots/19-search.jpg",
+      "cover_sha256": "af85ba1a83307c4d22c8cb71ed8ebb6fc46a506eefa9dead0b4ab8580bcf6b46",
+      "duration": 18,
+      "edition": 2,
+      "episode": "19-search",
+      "family": "search",
+      "fingerprint": "16f77b0769cf32a67371ce3169ed290d6dc9267673318e3179cd296d6d6d063296318e71698d316d296d0e559e318e72718e716d292916c0d7018e5901334a0e7341184901130e01",
+      "marker": "BP2P-19-search",
+      "objective": "Find the matching moth.",
+      "proof": {
+        "answer": "specimen-5",
+        "features": [
+          "wing contour",
+          "spots per forewing"
+        ],
+        "inspected": 16,
+        "matches": [
+          5
+        ]
+      },
+      "puzzle_id": "search-bafcf154fceaf424",
+      "qa": {
+        "decoded_frames": 432,
+        "phone_feature_px": 3.96
+      },
+      "seed": 20263270,
+      "semantic_id": "b0066d2a6883de812f59b2a182d2a8f43ef2af29f8037ffc22042e2bab789125",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/19-search.mp4",
+      "video_sha256": "3d48b829e2883cab7c2d8d17528b1d6891bf704530c4bd8bb918384b490450e7"
+    },
+    "BP2P-20-mismatch": {
+      "cover": "phase2/pilots/20-mismatch.jpg",
+      "cover_sha256": "a9547895f33516072aea38817b9bb503996cf27a0fae912e259735f4b1124f48",
+      "duration": 15,
+      "edition": 2,
+      "episode": "20-mismatch",
+      "family": "mismatch",
+      "fingerprint": "8fffffdb74d06ddbbc6ccb347cfbd47eb0e47ae5247df0e45cf0e474d82159c048c40c4c3fdb735374e84c9bb54c8b375830c15a30c140044b5c30c554309540906840009c80004b",
+      "marker": "BP2P-20-mismatch",
+      "objective": "Spot the changed control.",
+      "proof": {
+        "answer": "control-3",
+        "differences": [
+          3
+        ],
+        "from": [
+          "slide",
+          0
+        ],
+        "inspected": 6,
+        "to": [
+          "slide",
+          2
+        ]
+      },
+      "puzzle_id": "mismatch-79ffebf632aaefa8",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.26
+      },
+      "seed": 20263341,
+      "semantic_id": "79ffebf632aaefa8db75ba64c68cd4fd5feb897d8ade44b03edcf0ea592dc971",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/20-mismatch.mp4",
+      "video_sha256": "8dfdf52e51be4032ba0dbc7da67a01a4e084868c263f50cc455b2429feb1ee03"
+    },
+    "BP2P-21-fit": {
+      "cover": "phase2/pilots/21-fit.jpg",
+      "cover_sha256": "1331ea6e1f7b051445a81df318657e35bdf878d327b7dd639210b2a26991e5c8",
+      "duration": 21,
+      "edition": 2,
+      "episode": "21-fit",
+      "family": "fit",
+      "fingerprint": "6cd4d14ece9cd396a4db9636c6cc8c70e4e91bb2333e4f8bb90f62b071b2a1ccfa831f2a8261bc86e49e84d8de8468de8468dec6b89ec3093aa18e7ab070f29807e28c0fc2830702",
+      "marker": "BP2P-21-fit",
+      "objective": "Which insert fits the socket?",
+      "proof": {
+        "answer": "insert-0",
+        "clockwise_slots": 2,
+        "insert": 0,
+        "inspected": 30,
+        "slots": 10
+      },
+      "puzzle_id": "fit-5a5549ccec63aa7f",
+      "qa": {
+        "decoded_frames": 504,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20263417,
+      "semantic_id": "8b47c641848182fd6d6a6299b72e89ee3b3fcdc2d2fadfb4ffdd3aa998a90a02",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/21-fit.mp4",
+      "video_sha256": "e42ea756b14bd538901fd9842be02c4bb6b5e748541277fdaafb07a74f293b58"
+    },
+    "BP2P-22-pipes": {
+      "cover": "phase2/pilots/22-pipes.jpg",
+      "cover_sha256": "96eff039571fbc39669fb53436f08014631fe5ecc79192d348da5c1c311edb34",
+      "duration": 16,
+      "edition": 2,
+      "episode": "22-pipes",
+      "family": "pipes",
+      "fingerprint": "7c78f0f66cd8790cd87478da78f0526f9c067ff9d34ccc494aaa3d4ab23d4a844d462c4d4d030d4b692d4aa00d49a70d43a5194ba44d48cc4dc2b04d44124d60004d000009000003",
+      "marker": "BP2P-22-pipes",
+      "objective": "Which pipe seals the gap?",
+      "proof": {
+        "answer": "spare-1",
+        "inspected": 9,
+        "slot": 0,
+        "traces": {
+          "A": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "B": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "C": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        }
+      },
+      "puzzle_id": "pipes-72e4e023421aca02",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 9.61
+      },
+      "seed": 20263485,
+      "semantic_id": "72e4e023421aca02f6c30c823821f1825f7d22c75612562c2d3dbaad64340e7f",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/22-pipes.mp4",
+      "video_sha256": "cc66b9497500bbbfe10e6263feab98236bac0a6d1b3af8eecf6efa4183a7f15e"
+    },
+    "BP2P-23-gears": {
+      "cover": "phase2/pilots/23-gears.jpg",
+      "cover_sha256": "4115d99cb463e6fb3e052cc97ab89f723c44223e6fbfbc665310e0d4e7dbd532",
+      "duration": 15,
+      "edition": 2,
+      "episode": "23-gears",
+      "family": "gears",
+      "fingerprint": "90c97a226959854a5e8d4a962dbaca7f7d31fffe88fffc4cffb384fccc62acc6608a86628ccc658cccc68e86e78e8e478c4c46f02000c00000e000007000013000039a00066f800c",
+      "marker": "BP2P-23-gears",
+      "objective": "Which way will the red gear turn?",
+      "proof": {
+        "answer": "clockwise",
+        "depth": 2,
+        "directions": [
+          [
+            0,
+            3,
+            -1,
+            3
+          ],
+          [
+            1,
+            3,
+            1,
+            2
+          ],
+          [
+            1,
+            4,
+            -1,
+            1
+          ],
+          [
+            2,
+            3,
+            -1,
+            1
+          ],
+          [
+            2,
+            4,
+            1,
+            0
+          ],
+          [
+            3,
+            4,
+            -1,
+            1
+          ],
+          [
+            4,
+            3,
+            -1,
+            3
+          ],
+          [
+            4,
+            4,
+            1,
+            2
+          ]
+        ],
+        "inspected": 8
+      },
+      "puzzle_id": "gears-2452a633483240c2",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.16
+      },
+      "seed": 20263554,
+      "semantic_id": "e3f8e7b02dc41b3bf5879e7de91e972320b748bbeca73c91f966170d455b16fb",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/23-gears.mp4",
+      "video_sha256": "9c04d6f887d210ed62f51eb9a38aa38f7eccdba0508bc244acdb5b4e1ab5e9d4"
+    },
+    "BP2P-24-shadow": {
+      "cover": "phase2/pilots/24-shadow.jpg",
+      "cover_sha256": "4a8cd5979f003da0089b5a8cfb94f50a93d4f32c15843a7f8b5decc303d64602",
+      "duration": 15,
+      "edition": 2,
+      "episode": "24-shadow",
+      "family": "shadow",
+      "fingerprint": "70aae8f4e8ecc6de8e69617161696963196d6296ac926d638c031bedf398f24d601fea5717335710d49712cc9710d09710d35712d25710f217103253103213100c1310021700008f",
+      "marker": "BP2P-24-shadow",
+      "objective": "Which tower casts this shadow?",
+      "proof": {
+        "answer": "tower-2",
+        "inspected": 6,
+        "projections": [
+          [
+            3,
+            1,
+            4
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            3
+          ]
+        ],
+        "tower": 2
+      },
+      "puzzle_id": "shadow-89c969fbc356c05d",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 9.39
+      },
+      "seed": 20263625,
+      "semantic_id": "4527280b7b94037c78ddf8a814d4b0c9151c5aeb59b2dda527e950687d598f9d",
+      "series": "phase2-pilot",
+      "video": "phase2/pilots/24-shadow.mp4",
+      "video_sha256": "db9ac4eefc552e6fd06b2218e7f50c8b4136a6d6826390f9ec5889e399a2a54c"
+    }
+  },
+  "version": 1
+}
