@@ -37,6 +37,11 @@ jobs:
           active = [p for p in s["posts"] if p["active"]]
           print("BP2_AUDIT", json.dumps({"account":s["account"],"checked_at":s["checked_at"],"active":active}, separators=(",",":")))
           PY
+      - name: Check scoped media and editing capabilities
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python src/bp2_queue_audit.py --capabilities
       - uses: actions/upload-artifact@v4
         with:
           name: blinkpuzz-queue-audit
