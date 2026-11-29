@@ -1,5 +1,8 @@
 name: BlinkPuzz rolling production and four-slot trial
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/blinkpuzz-trial-live.yml']
   workflow_dispatch:
     inputs:
       operation:
@@ -18,7 +21,7 @@ env:
   PYTHONPATH: '.:src'
 jobs:
   audit:
-    if: github.ref == 'refs/heads/main' && (vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || vars.BLINKPUZZ_PHASE2_AUTOGENERATE == 'true' || inputs.operation == 'stage')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || vars.BLINKPUZZ_PHASE2_AUTOGENERATE == 'true' || inputs.operation == 'stage')
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -118,7 +121,7 @@ jobs:
       - name: Verify exact public bytes and record deployed state
         run: python src/bp2_live.py verify
       - name: Book exclusively on the audited Instagram channel
-        if: inputs.operation != 'stage' && vars.AUTO_PUBLISH == 'true' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' && vars.BLINKPUZZ_DAILY_POST_COUNT == '4'
+        if: github.event_name != 'push' && inputs.operation != 'stage' && vars.AUTO_PUBLISH == 'true' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' && vars.BLINKPUZZ_DAILY_POST_COUNT == '4'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
