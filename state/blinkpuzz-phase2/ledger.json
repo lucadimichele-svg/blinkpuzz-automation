@@ -1,134 +1,71 @@
 {
   "channel_id": "6af0f5c862b70b94b0c57733",
   "experiment": "BP2-24-2026",
+  "immediate_replanned_at": "2026-11-29T20:20:11.025362+00:00",
   "render_failures": {},
   "rows": {
-    "BP20261205": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.192043+00:00",
-      "due": "2026-12-05T09:00:00+00:00",
-      "marker": "BP20261205",
-      "original_due": "2026-12-05T09:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261206": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.312510+00:00",
-      "due": "2026-12-06T13:00:00+00:00",
-      "marker": "BP20261206",
-      "original_due": "2026-12-06T13:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261207": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.445512+00:00",
-      "due": "2026-12-07T17:00:00+00:00",
-      "marker": "BP20261207",
-      "original_due": "2026-12-07T17:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261208": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.557257+00:00",
-      "due": "2026-12-08T20:00:00+00:00",
-      "marker": "BP20261208",
-      "original_due": "2026-12-08T20:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261209": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.669930+00:00",
-      "due": "2026-12-09T09:00:00+00:00",
-      "marker": "BP20261209",
-      "original_due": "2026-12-09T09:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261210": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.776743+00:00",
-      "due": "2026-12-10T13:00:00+00:00",
-      "marker": "BP20261210",
-      "original_due": "2026-12-10T13:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261211": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.887582+00:00",
-      "due": "2026-12-11T17:00:00+00:00",
-      "marker": "BP20261211",
-      "original_due": "2026-12-11T17:00:00+00:00",
-      "series": "legacy-v4"
-    },
-    "BP20261212": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:31.989713+00:00",
-      "due": "2026-12-12T20:00:00+00:00",
-      "marker": "BP20261212",
-      "original_due": "2026-12-12T20:00:00+00:00",
-      "series": "legacy-v4"
-    },
     "BP2G-fit-9706f4e6b4f0e445": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:00.650705+00:00",
-      "due": "2026-12-14T09:00:00+00:00",
+      "due": "2026-12-07T09:00:00+00:00",
       "marker": "BP2G-fit-9706f4e6b4f0e445",
-      "original_due": "2026-12-14T09:00:00+00:00",
+      "original_due": "2026-12-07T09:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-gears-c7ac27c60e3dfb88": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:01.218641+00:00",
-      "due": "2026-12-14T17:00:00+00:00",
+      "due": "2026-12-07T17:00:00+00:00",
       "marker": "BP2G-gears-c7ac27c60e3dfb88",
-      "original_due": "2026-12-14T17:00:00+00:00",
+      "original_due": "2026-12-07T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-laser-377461d0fad9d5b0": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:56:18.108405+00:00",
-      "due": "2026-12-13T09:00:00+00:00",
+      "due": "2026-12-06T09:00:00+00:00",
       "marker": "BP2G-laser-377461d0fad9d5b0",
-      "original_due": "2026-12-13T09:00:00+00:00",
+      "original_due": "2026-12-06T09:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-maze-993eee1de8c0fb77": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:56:18.391217+00:00",
-      "due": "2026-12-13T13:00:00+00:00",
+      "due": "2026-12-06T13:00:00+00:00",
       "marker": "BP2G-maze-993eee1de8c0fb77",
-      "original_due": "2026-12-13T13:00:00+00:00",
+      "original_due": "2026-12-06T13:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-mismatch-b6a4b078dc770848": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:56:18.645259+00:00",
-      "due": "2026-12-13T20:00:00+00:00",
+      "due": "2026-12-06T20:00:00+00:00",
       "marker": "BP2G-mismatch-b6a4b078dc770848",
-      "original_due": "2026-12-13T20:00:00+00:00",
+      "original_due": "2026-12-06T20:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-pipes-896c7ae39d4f7be1": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:01.713740+00:00",
-      "due": "2026-12-14T13:00:00+00:00",
+      "due": "2026-12-07T13:00:00+00:00",
       "marker": "BP2G-pipes-896c7ae39d4f7be1",
-      "original_due": "2026-12-14T13:00:00+00:00",
+      "original_due": "2026-12-07T13:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-search-b3a0f213d19d14de": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:56:18.909042+00:00",
-      "due": "2026-12-13T17:00:00+00:00",
+      "due": "2026-12-06T17:00:00+00:00",
       "marker": "BP2G-search-b3a0f213d19d14de",
-      "original_due": "2026-12-13T17:00:00+00:00",
+      "original_due": "2026-12-06T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-shadow-68f3873d691fb69e": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:02.234244+00:00",
-      "due": "2026-12-14T20:00:00+00:00",
+      "due": "2026-12-07T20:00:00+00:00",
       "marker": "BP2G-shadow-68f3873d691fb69e",
-      "original_due": "2026-12-14T20:00:00+00:00",
+      "original_due": "2026-12-07T20:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2P-01-laser": {
@@ -269,222 +206,126 @@
     "BP2P-10-maze": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.434176+00:00",
-      "due": "2026-12-08T09:00:00+00:00",
+      "due": "2026-11-30T09:00:00+00:00",
       "marker": "BP2P-10-maze",
-      "original_due": "2026-12-08T09:00:00+00:00",
+      "original_due": "2026-11-30T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-11-search": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.566501+00:00",
-      "due": "2026-12-08T13:00:00+00:00",
+      "due": "2026-11-30T13:00:00+00:00",
       "marker": "BP2P-11-search",
-      "original_due": "2026-12-08T13:00:00+00:00",
+      "original_due": "2026-11-30T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-12-mismatch": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.693233+00:00",
-      "due": "2026-12-08T17:00:00+00:00",
+      "due": "2026-12-01T09:00:00+00:00",
       "marker": "BP2P-12-mismatch",
-      "original_due": "2026-12-08T17:00:00+00:00",
+      "original_due": "2026-12-01T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-13-fit": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.830643+00:00",
-      "due": "2026-12-09T13:00:00+00:00",
+      "due": "2026-12-01T13:00:00+00:00",
       "marker": "BP2P-13-fit",
-      "original_due": "2026-12-09T13:00:00+00:00",
+      "original_due": "2026-12-01T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-14-pipes": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.998493+00:00",
-      "due": "2026-12-09T17:00:00+00:00",
+      "due": "2026-12-02T09:00:00+00:00",
       "marker": "BP2P-14-pipes",
-      "original_due": "2026-12-09T17:00:00+00:00",
+      "original_due": "2026-12-02T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-15-gears": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.197749+00:00",
-      "due": "2026-12-09T20:00:00+00:00",
+      "due": "2026-12-02T13:00:00+00:00",
       "marker": "BP2P-15-gears",
-      "original_due": "2026-12-09T20:00:00+00:00",
+      "original_due": "2026-12-02T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-16-shadow": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.317741+00:00",
-      "due": "2026-12-10T09:00:00+00:00",
+      "due": "2026-12-03T09:00:00+00:00",
       "marker": "BP2P-16-shadow",
-      "original_due": "2026-12-10T09:00:00+00:00",
+      "original_due": "2026-12-03T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-17-laser": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.443388+00:00",
-      "due": "2026-12-10T17:00:00+00:00",
+      "due": "2026-12-03T13:00:00+00:00",
       "marker": "BP2P-17-laser",
-      "original_due": "2026-12-10T17:00:00+00:00",
+      "original_due": "2026-12-03T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-18-maze": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.573344+00:00",
-      "due": "2026-12-10T20:00:00+00:00",
+      "due": "2026-12-04T09:00:00+00:00",
       "marker": "BP2P-18-maze",
-      "original_due": "2026-12-10T20:00:00+00:00",
+      "original_due": "2026-12-04T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-19-search": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.707858+00:00",
-      "due": "2026-12-11T09:00:00+00:00",
+      "due": "2026-12-04T13:00:00+00:00",
       "marker": "BP2P-19-search",
-      "original_due": "2026-12-11T09:00:00+00:00",
+      "original_due": "2026-12-04T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-20-mismatch": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.842659+00:00",
-      "due": "2026-12-11T13:00:00+00:00",
+      "due": "2026-12-04T17:00:00+00:00",
       "marker": "BP2P-20-mismatch",
-      "original_due": "2026-12-11T13:00:00+00:00",
+      "original_due": "2026-12-04T17:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-21-fit": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:34.980512+00:00",
-      "due": "2026-12-11T20:00:00+00:00",
+      "due": "2026-12-05T09:00:00+00:00",
       "marker": "BP2P-21-fit",
-      "original_due": "2026-12-11T20:00:00+00:00",
+      "original_due": "2026-12-05T09:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-22-pipes": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:35.120519+00:00",
-      "due": "2026-12-12T09:00:00+00:00",
+      "due": "2026-12-05T13:00:00+00:00",
       "marker": "BP2P-22-pipes",
-      "original_due": "2026-12-12T09:00:00+00:00",
+      "original_due": "2026-12-05T13:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-23-gears": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:35.258911+00:00",
-      "due": "2026-12-12T13:00:00+00:00",
+      "due": "2026-12-05T17:00:00+00:00",
       "marker": "BP2P-23-gears",
-      "original_due": "2026-12-12T13:00:00+00:00",
+      "original_due": "2026-12-05T17:00:00+00:00",
       "series": "phase2-pilot"
     },
     "BP2P-24-shadow": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:35.389451+00:00",
-      "due": "2026-12-12T17:00:00+00:00",
+      "due": "2026-12-05T20:00:00+00:00",
       "marker": "BP2P-24-shadow",
-      "original_due": "2026-12-12T17:00:00+00:00",
+      "original_due": "2026-12-05T20:00:00+00:00",
       "series": "phase2-pilot"
     }
   },
-  "start": "2026-12-05",
+  "start": "2026-11-30",
   "stock": {
-    "BP20261205": {
-      "caption": "PICK ONE \ud83e\udde0\n\nWhich door is the only correct one? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261205",
-      "cover": "phase2/stock/5623db59875b4cc1803480dc21ee9f6c9f72b35167297eacb0176ff8a31f0ca4.jpg",
-      "cover_sha256": "5623db59875b4cc1803480dc21ee9f6c9f72b35167297eacb0176ff8a31f0ca4",
-      "duration": 8,
-      "family": "arcade",
-      "marker": "BP20261205",
-      "objective": "PICK ONE",
-      "series": "legacy-v4",
-      "video": "phase2/stock/0b6a39dbe567cfda48b63ea60fb633ae5445826751749838243854a7da5eb52c.mp4",
-      "video_sha256": "0b6a39dbe567cfda48b63ea60fb633ae5445826751749838243854a7da5eb52c"
-    },
-    "BP20261206": {
-      "caption": "DON'T RUSH \ud83e\udde0\n\nDid you do the multiplication first? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261206",
-      "cover": "phase2/stock/c7c56ea63fbfde9baeb50ecc66624e1cea43669012f31dd2e662d24cdd4b2c9f.jpg",
-      "cover_sha256": "c7c56ea63fbfde9baeb50ecc66624e1cea43669012f31dd2e662d24cdd4b2c9f",
-      "duration": 8,
-      "family": "math",
-      "marker": "BP20261206",
-      "objective": "DON'T RUSH",
-      "series": "legacy-v4",
-      "video": "phase2/stock/3a7411463c4fdf20c9a270514498b87da3e128eff184c7bdb1490501ffaa2caa.mp4",
-      "video_sha256": "3a7411463c4fdf20c9a270514498b87da3e128eff184c7bdb1490501ffaa2caa"
-    },
-    "BP20261207": {
-      "caption": "FIND THE PATTERN \ud83e\udde0\n\nSpot the rule? Show us your method! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261207",
-      "cover": "phase2/stock/5297481bf7175848cf116705155a6b517305ee04fd16919387d16e04f0986261.jpg",
-      "cover_sha256": "5297481bf7175848cf116705155a6b517305ee04fd16919387d16e04f0986261",
-      "duration": 8,
-      "family": "sequence",
-      "marker": "BP20261207",
-      "objective": "FIND THE PATTERN",
-      "series": "legacy-v4",
-      "video": "phase2/stock/1c89d02e0324c1897014097b73f70a6de67e14fede57be9e752cab27760db450.mp4",
-      "video_sha256": "1c89d02e0324c1897014097b73f70a6de67e14fede57be9e752cab27760db450"
-    },
-    "BP20261208": {
-      "caption": "ONE DOES NOT BELONG \ud83e\udde0\n\nWhere is the odd symbol? Give us its position! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261208",
-      "cover": "phase2/stock/b380b1702352053a91e6eb4d8126d6081c0545b664eb87d8b94adb4a5b6c5bf4.jpg",
-      "cover_sha256": "b380b1702352053a91e6eb4d8126d6081c0545b664eb87d8b94adb4a5b6c5bf4",
-      "duration": 8,
-      "family": "odd",
-      "marker": "BP20261208",
-      "objective": "ONE DOES NOT BELONG",
-      "series": "legacy-v4",
-      "video": "phase2/stock/46f7a9543829c0b1085dc3a035adb125ee93d09b197b3acde0462fcbc812d04e.mp4",
-      "video_sha256": "46f7a9543829c0b1085dc3a035adb125ee93d09b197b3acde0462fcbc812d04e"
-    },
-    "BP20261209": {
-      "caption": "CRACK THE CODE \ud83e\udde0\n\nCan you crack the symbols? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261209",
-      "cover": "phase2/stock/1f5f8a0400ca91eb0163ca2f5ad623c12e276725b568d253062bfe4544a7ecf2.jpg",
-      "cover_sha256": "1f5f8a0400ca91eb0163ca2f5ad623c12e276725b568d253062bfe4544a7ecf2",
-      "duration": 8,
-      "family": "logic",
-      "marker": "BP20261209",
-      "objective": "CRACK THE CODE",
-      "series": "legacy-v4",
-      "video": "phase2/stock/baafddc710bd53c8270fbf9528b915aed391749645158cfaab6bacab0a0255ef.mp4",
-      "video_sha256": "baafddc710bd53c8270fbf9528b915aed391749645158cfaab6bacab0a0255ef"
-    },
-    "BP20261210": {
-      "caption": "A OR B? \ud83e\udde0\n\nTeam A or Team B? Tell us why! Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261210",
-      "cover": "phase2/stock/8a6a6d44887c7c22f0c58dc39387021aa6c0a25c49e5ac8b6686a802eaa0ef07.jpg",
-      "cover_sha256": "8a6a6d44887c7c22f0c58dc39387021aa6c0a25c49e5ac8b6686a802eaa0ef07",
-      "duration": 8,
-      "family": "compare",
-      "marker": "BP20261210",
-      "objective": "A OR B?",
-      "series": "legacy-v4",
-      "video": "phase2/stock/970a501630d4e5130080f764cfdf2ccff06191dcd618bc21809a7b5a76fd9168.mp4",
-      "video_sha256": "970a501630d4e5130080f764cfdf2ccff06191dcd618bc21809a7b5a76fd9168"
-    },
-    "BP20261211": {
-      "caption": "PICK ONE \ud83e\udde0\n\nWhich door is the only correct one? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261211",
-      "cover": "phase2/stock/fe98ae75bf4377bb7fe195f17bb342520424324dbfbdcd2583a702a03ab826a6.jpg",
-      "cover_sha256": "fe98ae75bf4377bb7fe195f17bb342520424324dbfbdcd2583a702a03ab826a6",
-      "duration": 8,
-      "family": "arcade",
-      "marker": "BP20261211",
-      "objective": "PICK ONE",
-      "series": "legacy-v4",
-      "video": "phase2/stock/7027b28edc4e53b8458e145e922d3d05313c673128ccc34c6badaac26b18ba95.mp4",
-      "video_sha256": "7027b28edc4e53b8458e145e922d3d05313c673128ccc34c6badaac26b18ba95"
-    },
-    "BP20261212": {
-      "caption": "DON'T RUSH \ud83e\udde0\n\nDid you do the multiplication first? Comment your answer!\n\nFollow @blinkpuzz for daily brain puzzles.\n\n#BrainTeaser #PuzzleChallenge #DailyPuzzle #LogicPuzzle #BlinkPuzz\n\nChallenge ID: BP20261212",
-      "cover": "phase2/stock/e42cd8bd23ae26dee5414813e909384b486a58ea01749293863555ad7af16bb6.jpg",
-      "cover_sha256": "e42cd8bd23ae26dee5414813e909384b486a58ea01749293863555ad7af16bb6",
-      "duration": 8,
-      "family": "math",
-      "marker": "BP20261212",
-      "objective": "DON'T RUSH",
-      "series": "legacy-v4",
-      "video": "phase2/stock/611fa2444a8de2c17d29a8f18630bd391a45774fedd82d0e0b3a115dfadcf6ef.mp4",
-      "video_sha256": "611fa2444a8de2c17d29a8f18630bd391a45774fedd82d0e0b3a115dfadcf6ef"
-    },
     "BP2G-fit-9706f4e6b4f0e445": {
       "board": {
         "parts": [
