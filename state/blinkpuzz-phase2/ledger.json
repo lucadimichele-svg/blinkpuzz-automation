@@ -192,11 +192,14 @@
       "verified_at": "2026-11-29T20:19:42.217919+00:00"
     },
     "BP2P-05-fit": {
-      "booking": "unbooked",
+      "booking": "intent",
       "deployed_at": "2026-11-29T14:51:32.679114+00:00",
-      "due": "2026-12-06T17:00:00+00:00",
+      "due": "2026-12-02T11:00:00+00:00",
       "marker": "BP2P-05-fit",
-      "original_due": "2026-12-06T17:00:00+00:00",
+      "old_video_source": "https://lucadimichele-svg.github.io/blinkpuzz-automation/media/2026-12-02-N1-V4.mp4",
+      "original_due": "2026-12-02T11:00:00+00:00",
+      "replaced_legacy_marker": "BP20261202N1",
+      "replacement_buffer_id": "6b09b2ae015034238d41f5e7",
       "series": "phase2-pilot"
     },
     "BP2P-06-pipes": {
