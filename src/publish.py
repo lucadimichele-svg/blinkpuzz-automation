@@ -124,7 +124,8 @@ def add_post(token, channel, caption, media, when):
 
 
 def main():
-    if os.getenv("BLINKPUZZ_PHASE2_PILOT_ENABLED", "").lower() == "true":
+    from bp2_flags import operation
+    if operation()["pilot"] == "true":
         print("The four-slot BlinkPuzz workflow owns new bookings during this trial.")
         return 0
     token = os.getenv("BUFFER_API_KEY", "")

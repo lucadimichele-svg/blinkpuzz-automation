@@ -134,11 +134,12 @@ def public_verify():
 
 def publish():
     from bp2_booking import book
+    from bp2_flags import operation
     from bp2_queue_audit import audit
     from publish import add_post
 
     require(
-        switch("AUTO_PUBLISH") and switch("BLINKPUZZ_PHASE2_PILOT_ENABLED"),
+        switch("AUTO_PUBLISH") and operation()["pilot"] == "true",
         "Live experiment disabled",
     )
     token = os.environ["BUFFER_API_KEY"]
@@ -153,13 +154,18 @@ def publish():
     sync_receipts(ledger, snap)
     repair(ledger, snap, datetime.now(timezone.utc))
     commit(ledger)
+    def submit(channel, text, url, due):
+        flags = operation()
+        require(switch("AUTO_PUBLISH") and flags["pilot"] == "true" and flags["daily"] == "4", "Live trial switched off")
+        return add_post(token, channel, text, url, due)
+
     ids = book(
         ledger,
         fetch,
         commit,
-        lambda channel, text, url, due: add_post(token, channel, text, url, due),
+        submit,
         True,
-        os.getenv("BLINKPUZZ_DAILY_POST_COUNT"),
+        operation()["daily"],
     )
     print(json.dumps({"account": "@blinkpuzz", "buffer_receipts_this_run": ids}))
 
