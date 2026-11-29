@@ -207,7 +207,10 @@
       "verified_at": "2026-11-29T20:19:47.220235+00:00"
     },
     "BP2P-06-pipes": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-02T18:30:00+00:00",
+      "buffer_id": "6b09d31bec27d4f87e4127a3",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-11-29T14:51:32.839022+00:00",
       "due": "2026-12-02T18:30:00+00:00",
       "marker": "BP2P-06-pipes",
@@ -215,7 +218,8 @@
       "original_due": "2026-12-02T18:30:00+00:00",
       "replaced_legacy_marker": "BP20261202",
       "replacement_buffer_id": "6b09d31bec27d4f87e4127a3",
-      "series": "phase2-pilot"
+      "series": "phase2-pilot",
+      "verified_at": "2026-11-29T20:19:52.461064+00:00"
     },
     "BP2P-07-gears": {
       "booking": "unbooked",
