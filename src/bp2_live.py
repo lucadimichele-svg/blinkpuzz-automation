@@ -9,6 +9,7 @@ from pathlib import Path
 
 from bp2_plan import (
     STATE,
+    align_before_first_booking,
     checked_allowlist,
     export_report,
     initialize,
@@ -57,7 +58,10 @@ def production():
     snap = read(BUILD / "buffer-audit.json")
     now = datetime.now(timezone.utc)
     snapshot_guard(snap, now)
-    ledger = read(STATE) if STATE.exists() else initialize(snap, now, checked_allowlist())
+    if STATE.exists():
+        ledger = align_before_first_booking(read(STATE), snap, now)
+    else:
+        ledger = initialize(snap, now, checked_allowlist())
     sync_receipts(ledger, snap)
     repair(ledger, snap, now)
     target = BUILD / "new-objects"
