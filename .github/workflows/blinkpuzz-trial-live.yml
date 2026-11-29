@@ -1,0 +1,123 @@
+name: BlinkPuzz rolling production and four-slot trial
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [stage, cycle]
+        default: stage
+  schedule:
+    # Hourly checks also refill after the four Berlin slots across DST.
+    - cron: '37 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: blinkpuzz-phase2-production
+  cancel-in-progress: false
+env:
+  PYTHONPATH: '.:src'
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main' && (vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || inputs.operation == 'stage')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python -m pip install 'requests>=2.32,<3'
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python src/bp2_queue_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blinkpuzz-trial-queue
+          path: build/v2/buffer-audit.json
+          retention-days: 3
+          if-no-files-found: error
+  produce:
+    outputs:
+      deploy: ${{ steps.stock.outputs.deploy }}
+    needs: audit
+    runs-on: ubuntu-24.04
+    container: python:3.12.14-slim-trixie
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: blinkpuzz-trial-queue
+          path: build/v2/trial
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git gh blender ffmpeg fonts-dejavu-core fonts-dejavu-extra
+          python -m pip install -r requirements.txt Pillow==12.3.0
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config user.name blinkpuzz-bot
+          git config user.email blinkpuzz-bot@users.noreply.github.com
+      - id: stock
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BLINKPUZZ_PHASE2_AUTOGENERATE: ${{ vars.BLINKPUZZ_PHASE2_AUTOGENERATE }}
+        run: python src/bp2_live.py produce
+  deploy:
+    if: needs.produce.outputs.deploy == 'true' || inputs.operation == 'stage'
+    needs: produce
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: blinkpuzz-pages-deploy
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python -m pip install -r requirements.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: python src/bp2_live.py hydrate
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  verify-and-refill:
+    if: always() && !cancelled() && needs.produce.result == 'success' && (needs.deploy.result == 'success' || needs.deploy.result == 'skipped')
+    needs: [produce, deploy]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: blinkpuzz-buffer-queue
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name blinkpuzz-bot
+          git config user.email blinkpuzz-bot@users.noreply.github.com
+          python -m pip install 'requests>=2.32,<3'
+      - name: Verify exact public bytes and record deployed state
+        run: python src/bp2_live.py verify
+      - name: Book exclusively on the audited Instagram channel
+        if: inputs.operation != 'stage' && vars.AUTO_PUBLISH == 'true' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' && vars.BLINKPUZZ_DAILY_POST_COUNT == '4'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+          BLINKPUZZ_PHASE2_PILOT_ENABLED: ${{ vars.BLINKPUZZ_PHASE2_PILOT_ENABLED }}
+          BLINKPUZZ_DAILY_POST_COUNT: ${{ vars.BLINKPUZZ_DAILY_POST_COUNT }}
+        run: python src/bp2_live.py publish

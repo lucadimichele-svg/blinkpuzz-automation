@@ -9,6 +9,7 @@ on:
 
 jobs:
   refill-queue:
+    if: github.ref == 'refs/heads/main' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:

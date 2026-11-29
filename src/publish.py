@@ -124,6 +124,9 @@ def add_post(token, channel, caption, media, when):
 
 
 def main():
+    if os.getenv("BLINKPUZZ_PHASE2_PILOT_ENABLED", "").lower() == "true":
+        print("The four-slot BlinkPuzz workflow owns new bookings during this trial.")
+        return 0
     token = os.getenv("BUFFER_API_KEY", "")
     if not token:
         print("BUFFER_API_KEY secret not set", file=sys.stderr)
@@ -168,6 +171,23 @@ def main():
             active += 1
             scheduled_times.add(dt.isoformat())
 
+    # Switching back to legacy must still respect commitments made during the trial.
+    day_load = {}
+    if Path("state/blinkpuzz-phase2/ledger.json").exists():
+        from bp2_plan import availability, read, STATE
+        from bp2_queue_audit import queue_rows
+        strict_posts = queue_rows(posts)
+        ledger = read(STATE)
+        if ledger["channel_id"] != channel:
+            raise RuntimeError("Trial ledger belongs to another channel")
+        held, day_load = availability({"posts": strict_posts}, ledger)
+        active = sum(p["active"] for p in strict_posts)
+        observed = {p["id"] for p in strict_posts}
+        for record in ledger["rows"].values():
+            if record["booking"] == "intent" or (record["booking"] == "received" and record.get("buffer_id") not in observed and datetime.fromisoformat(record["due"]) > now):
+                active += 1
+                markers.add(record["marker"])
+        scheduled_times.update(t.astimezone(TIMEZONE).isoformat() for t in held)
     room = max(0, MAX_FREE_QUEUED - active)
     if room == 0:
         print(f"BlinkPuzz queue full: {active}/{MAX_FREE_QUEUED}. No posts added.")
@@ -206,6 +226,8 @@ def main():
     for local, marker, meta in candidates:
         if added >= room:
             break
+        if day_load.get(local.date(), 0) >= 4:
+            continue
         url = MEDIA_URL + "/" + quote(meta["video"])
         if not media_ready(url):
             raise RuntimeError("Hosted video not publicly accessible: " + url)
@@ -215,6 +237,7 @@ def main():
         )
         print(f"Scheduled {marker} for {local.isoformat()}: Buffer post {scheduled['id']}")
         scheduled_times.add(local.isoformat())
+        day_load[local.date()] = day_load.get(local.date(), 0) + 1
         added += 1
     print(f"Scheduled {added} new posts; {active + added}/{MAX_FREE_QUEUED} queue slots occupied.")
     return 0

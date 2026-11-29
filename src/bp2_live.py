@@ -1,0 +1,154 @@
+"""Trusted-main entry points. Render, storage, Pages deployment and booking are separate jobs."""
+
+import argparse
+import json
+import os
+import subprocess
+from datetime import datetime, timezone
+from pathlib import Path
+
+from bp2_plan import (
+    STATE,
+    checked_allowlist,
+    export_report,
+    initialize,
+    read,
+    repair,
+    require,
+    save,
+    snapshot_guard,
+    sync_receipts,
+)
+
+BUILD = Path("build/v2/trial")
+REPORT = STATE.with_name("tracking.csv")
+
+
+def switch(name):
+    return os.getenv(name, "").lower() == "true"
+
+
+def commit(ledger):
+    save(STATE, ledger)
+    export_report(ledger, REPORT)
+    subprocess.run(["git", "add", "--", str(STATE), str(REPORT)], check=True)
+    diff = subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode
+    if diff == 0:
+        return
+    require(diff == 1, "Unable to read ledger diff")
+    subprocess.run(
+        ["git", "commit", "-m", "chore: record BlinkPuzz trial inventory and receipts"], check=True
+    )
+    # Reconcile concurrent status/media commits; conflicts abort before sending a new post.
+    subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
+    subprocess.run(["git", "push", "origin", "HEAD:refs/heads/main"], check=True)
+
+
+def production():
+    from bp2_production import collect_retired, fill, retire, store_objects
+
+    snap = read(BUILD / "buffer-audit.json")
+    now = datetime.now(timezone.utc)
+    snapshot_guard(snap, now)
+    ledger = read(STATE) if STATE.exists() else initialize(snap, now, checked_allowlist())
+    sync_receipts(ledger, snap)
+    repair(ledger, snap, now)
+    target = BUILD / "new-objects"
+    made = fill(
+        ledger,
+        now,
+        target,
+        BUILD / "cycles",
+        switch("BLINKPUZZ_PHASE2_AUTOGENERATE"),
+        weights=read("config/blinkpuzz-phase2/weights.json"),
+    )
+    store_objects(target)
+    retire(ledger, snap, now)
+    commit(ledger)
+    collect_retired(ledger, now)
+    pending = any(
+        (m.get("retired_at") and not m.get("retirement_deployed"))
+        or (not m.get("retired_at") and not ledger["rows"][k].get("deployed_at"))
+        for k, m in ledger["stock"].items()
+    )
+    if "GITHUB_OUTPUT" in os.environ:
+        with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+            print("deploy=" + str(pending).lower(), file=output)
+    print(
+        json.dumps(
+            {
+                "generated": made,
+                "start": ledger["start"],
+                "planned": len(ledger["rows"]),
+                "stock": len(ledger["stock"]),
+            }
+        )
+    )
+
+
+def public_verify():
+    from bp2_booking import public_bytes
+
+    ledger = read(STATE)
+    for k, m in ledger["stock"].items():
+        r = ledger["rows"][k]
+        if m.get("retired_at"):
+            m.setdefault("retirement_deployed", datetime.now(timezone.utc).isoformat())
+            continue
+        if r.get("deployed_at"):
+            continue
+        public_bytes(m, "video")
+        public_bytes(m, "cover")
+        r["deployed_at"] = datetime.now(timezone.utc).isoformat()
+    commit(ledger)
+    print("Verified public MP4 and JPEG bytes against the durable inventory.")
+
+
+def publish():
+    from bp2_booking import book
+    from bp2_queue_audit import audit
+    from publish import add_post
+
+    require(
+        switch("AUTO_PUBLISH") and switch("BLINKPUZZ_PHASE2_PILOT_ENABLED"),
+        "Live experiment disabled",
+    )
+    token = os.environ["BUFFER_API_KEY"]
+    fetch = lambda: audit(token)
+    ledger = read(STATE)
+    snap = fetch()
+    snapshot_guard(snap, datetime.now(timezone.utc))
+    sync_receipts(ledger, snap)
+    repair(ledger, snap, datetime.now(timezone.utc))
+    commit(ledger)
+    ids = book(
+        ledger,
+        fetch,
+        commit,
+        lambda channel, text, url, due: add_post(token, channel, text, url, due),
+        True,
+        os.getenv("BLINKPUZZ_DAILY_POST_COUNT"),
+    )
+    print(json.dumps({"account": "@blinkpuzz", "buffer_receipts_this_run": ids}))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("action", choices=["produce", "hydrate", "verify", "publish"])
+    args = p.parse_args()
+    require(os.getenv("GITHUB_REF") == "refs/heads/main", "Trusted main only")
+    if args.action == "produce":
+        production()
+    elif args.action == "hydrate":
+        if STATE.exists():
+            from bp2_production import hydrate
+
+            hydrate(read(STATE), Path("docs/media/phase2/stock"))
+    elif args.action == "verify":
+        public_verify()
+    else:
+        publish()
+
+
+if __name__ == "__main__":
+    main()
