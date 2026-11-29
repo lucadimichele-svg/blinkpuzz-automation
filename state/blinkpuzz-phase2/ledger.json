@@ -177,7 +177,10 @@
       "verified_at": "2026-11-29T20:19:37.178704+00:00"
     },
     "BP2P-04-mismatch": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-01T18:30:00+00:00",
+      "buffer_id": "6b0881c31fa40915828d3a1c",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-11-29T14:51:32.518133+00:00",
       "due": "2026-12-01T18:30:00+00:00",
       "marker": "BP2P-04-mismatch",
@@ -185,7 +188,8 @@
       "original_due": "2026-12-01T18:30:00+00:00",
       "replaced_legacy_marker": "BP20261201",
       "replacement_buffer_id": "6b0881c31fa40915828d3a1c",
-      "series": "phase2-pilot"
+      "series": "phase2-pilot",
+      "verified_at": "2026-11-29T20:19:42.217919+00:00"
     },
     "BP2P-05-fit": {
       "booking": "unbooked",
