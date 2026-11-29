@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-11-29T14:50:18+00:00",
+  "checked_at_utc": "2026-11-29T14:54:34+00:00",
   "result": "success",
   "channel": "@blinkpuzz",
-  "buffer_connection_verified": true,
+  "buffer_connection_verified": false,
   "queued_count_this_run": 0,
   "publishing_enabled": true,
   "note": "This reports Buffer scheduling only, not Instagram delivery."
