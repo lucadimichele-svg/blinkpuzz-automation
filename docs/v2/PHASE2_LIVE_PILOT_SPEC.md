@@ -1,3 +1,5 @@
+> **SUPERSEDED (2026-11-29):** The owner now requires **all 24 pilots**, **four Reels/day**, and **automatic ongoing new-seed generation**. Follow [`PHASE2_FULL_TRIAL_AND_AUTOPRODUCTION.md`](PHASE2_FULL_TRIAL_AND_AUTOPRODUCTION.md) instead of the six-Reel/two-daily limits below. This historical document remains for audit only.
+
 # BlinkPuzz Phase 2 — Controlled Instagram Pilot Integration
 
 Status: implementation contract and first live experiment authorization from owner ("Also sollten wir diese jetzt einbauen um sie zu testen"). NOT evidence that posting or queue integration has happened yet.
