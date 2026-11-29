@@ -1,0 +1,78 @@
+name: BlinkPuzz immediate Phase 2 queue replacement
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'src/bp2_immediate.py'
+      - 'tests_v2/test_bp2_immediate.py'
+      - '.github/workflows/blinkpuzz-immediate-cutover.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'src/bp2_immediate.py'
+      - '.github/workflows/blinkpuzz-immediate-cutover.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'requests>=2.32,<3' pytest
+      - name: Validate code and no-network migration guards
+        env:
+          PYTHONPATH: '.:src'
+        run: |
+          python -m py_compile src/bp2_immediate.py
+          python -m pytest -q tests_v2/test_bp2_immediate.py
+
+  replace:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.AUTO_PUBLISH == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    concurrency:
+      group: blinkpuzz-buffer-queue
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'requests>=2.32,<3'
+      - name: Set commit author for the durable ledger
+        run: |
+          git config user.name blinkpuzz-bot
+          git config user.email blinkpuzz-bot@users.noreply.github.com
+      - name: Replace only audited scheduled old @blinkpuzz Reels
+        env:
+          PYTHONPATH: '.:src'
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+          BP2_IMMEDIATE_AUTHORIZED: 'true'
+        run: python src/bp2_immediate.py
+      - name: Refill the available queue slot with the new Phase 2 inventory
+        env:
+          PYTHONPATH: '.:src'
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+        run: python src/bp2_live.py publish
+      - name: Verify the exact @blinkpuzz channel and scheduled posts
+        env:
+          PYTHONPATH: '.:src'
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python src/bp2_queue_audit.py
