@@ -2,7 +2,7 @@ name: BlinkPuzz rolling production and four-slot trial
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/blinkpuzz-trial-live.yml']
+    paths: ['.github/workflows/blinkpuzz-trial-live.yml', 'config/blinkpuzz-phase2/operation.json']
   workflow_dispatch:
     inputs:
       operation:
@@ -20,8 +20,27 @@ concurrency:
 env:
   PYTHONPATH: '.:src'
 jobs:
+  mode:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    outputs:
+      pilot: ${{ steps.read.outputs.pilot }}
+      generate: ${{ steps.read.outputs.generate }}
+      daily: ${{ steps.read.outputs.daily }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - id: read
+        env:
+          BLINKPUZZ_PHASE2_PILOT_ENABLED: ${{ vars.BLINKPUZZ_PHASE2_PILOT_ENABLED }}
+          BLINKPUZZ_PHASE2_AUTOGENERATE: ${{ vars.BLINKPUZZ_PHASE2_AUTOGENERATE }}
+          BLINKPUZZ_DAILY_POST_COUNT: ${{ vars.BLINKPUZZ_DAILY_POST_COUNT }}
+        run: python src/bp2_flags.py
   audit:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' || vars.BLINKPUZZ_PHASE2_AUTOGENERATE == 'true' || inputs.operation == 'stage')
+    needs: mode
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || needs.mode.outputs.pilot == 'true' || needs.mode.outputs.generate == 'true' || inputs.operation == 'stage')
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -41,7 +60,7 @@ jobs:
   produce:
     outputs:
       deploy: ${{ steps.stock.outputs.deploy }}
-    needs: audit
+    needs: [mode, audit]
     runs-on: ubuntu-24.04
     container: python:3.12.14-slim-trixie
     timeout-minutes: 35
@@ -69,7 +88,7 @@ jobs:
       - id: stock
         env:
           GH_TOKEN: ${{ github.token }}
-          BLINKPUZZ_PHASE2_AUTOGENERATE: ${{ vars.BLINKPUZZ_PHASE2_AUTOGENERATE }}
+          BLINKPUZZ_PHASE2_AUTOGENERATE: ${{ needs.mode.outputs.generate }}
         run: python src/bp2_live.py produce
   deploy:
     if: needs.produce.outputs.deploy == 'true' || inputs.operation == 'stage'
@@ -102,7 +121,7 @@ jobs:
         uses: actions/deploy-pages@v4
   verify-and-refill:
     if: always() && !cancelled() && needs.produce.result == 'success' && (needs.deploy.result == 'success' || needs.deploy.result == 'skipped')
-    needs: [produce, deploy]
+    needs: [mode, produce, deploy]
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
@@ -121,7 +140,7 @@ jobs:
       - name: Verify exact public bytes and record deployed state
         run: python src/bp2_live.py verify
       - name: Book exclusively on the audited Instagram channel
-        if: github.event_name != 'push' && inputs.operation != 'stage' && vars.AUTO_PUBLISH == 'true' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED == 'true' && vars.BLINKPUZZ_DAILY_POST_COUNT == '4'
+        if: github.event_name != 'push' && inputs.operation != 'stage' && vars.AUTO_PUBLISH == 'true' && needs.mode.outputs.pilot == 'true' && needs.mode.outputs.daily == '4'
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}

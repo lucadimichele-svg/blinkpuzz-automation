@@ -437,3 +437,20 @@ def test_retention_holds_unidentified_commitments(pilots):
     assert "retired_at" not in state["stock"][k]
     retire(state, snapshot([old]), NOW)
     assert "retired_at" in state["stock"][k]
+
+
+def test_reviewed_operating_flags_respect_explicit_kill_switches(tmp_path):
+    import json
+    from bp2_flags import operation
+
+    config = tmp_path / "operation.json"
+    assert operation({}, config) == {"pilot": "false", "generate": "false", "daily": "2"}
+    config.write_text(json.dumps({"BLINKPUZZ_PHASE2_PILOT_ENABLED": True,
+        "BLINKPUZZ_PHASE2_AUTOGENERATE": True, "BLINKPUZZ_DAILY_POST_COUNT": 4}))
+    assert operation({}, config)["pilot"] == "true"
+    assert operation({"BLINKPUZZ_PHASE2_PILOT_ENABLED": "false"}, config)["pilot"] == "false"
+    assert operation({"BLINKPUZZ_PHASE2_AUTOGENERATE": "false"}, config)["generate"] == "false"
+    with pytest.raises(ValueError):
+        operation({"BLINKPUZZ_DAILY_POST_COUNT":"2"}, config)
+    with pytest.raises(ValueError):
+        operation({"BLINKPUZZ_PHASE2_PILOT_ENABLED":"unexpected"}, config)
