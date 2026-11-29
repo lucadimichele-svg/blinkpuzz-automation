@@ -60,13 +60,22 @@ def queue_rows(posts):
     return rows
 
 
-def audit(token):
+POST_DETAILS = """
+    channelId channelService schedulingType shareMode allowedActions
+    metadata { __typename ... on InstagramPostMetadata { type shouldShareToFeed } }
+    assets { __typename ... on VideoAsset { source status mimeType
+        video { fileSize durationMs width height thumbnailOffset } } }
+"""
+
+
+def audit(token, details=False):
     org, channel = discover_blinkpuzz(token)
     query = """query Posts($org: OrganizationId!, $channel: ChannelId!, $cursor: String) {
       posts(first: 100, after: $cursor, input: {
         organizationId: $org, filter: {channelIds: [$channel]}
-      }) { edges { node { id text status dueAt } } pageInfo { hasNextPage endCursor } }
+      }) { edges { node { id text status dueAt EXTRA } } pageInfo { hasNextPage endCursor } }
     }"""
+    query = query.replace("EXTRA", POST_DETAILS if details else "")
     posts = []
     seen = set()
     cursor = None
@@ -79,11 +88,20 @@ def audit(token):
         if not cursor or cursor in seen:
             raise RuntimeError("Incomplete Buffer pagination")
         seen.add(cursor)
+    rows = queue_rows(posts)
+    if details:
+        for row, node in zip(rows, posts, strict=True):
+            if node.get("channelId") != channel or node.get("channelService") != "instagram":
+                raise ValueError("Post belongs to an unexpected channel or service")
+            if row["active"]:
+                row["details"] = {k: node[k] for k in (
+                    "text", "schedulingType", "shareMode", "allowedActions", "metadata", "assets"
+                )}
     return {
         "account": "@blinkpuzz",
         "channel_id": channel,
         "checked_at": datetime.now(timezone.utc).isoformat(),
-        "posts": queue_rows(posts),
+        "posts": rows,
     }
 
 
