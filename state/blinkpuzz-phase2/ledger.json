@@ -147,11 +147,14 @@
       "verified_at": "2026-11-29T20:19:26.735148+00:00"
     },
     "BP2P-02-maze": {
-      "booking": "unbooked",
+      "booking": "intent",
       "deployed_at": "2026-11-29T14:51:32.259663+00:00",
-      "due": "2026-12-05T17:00:00+00:00",
+      "due": "2026-11-30T18:30:00+00:00",
       "marker": "BP2P-02-maze",
-      "original_due": "2026-12-05T17:00:00+00:00",
+      "old_video_source": "https://lucadimichele-svg.github.io/blinkpuzz-automation/media/2026-11-30-V4.mp4",
+      "original_due": "2026-11-30T18:30:00+00:00",
+      "replaced_legacy_marker": "BP20261130",
+      "replacement_buffer_id": "6b073414b1da0f86e4970e9f",
       "series": "phase2-pilot"
     },
     "BP2P-03-search": {
