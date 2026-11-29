@@ -9,6 +9,7 @@ on:
 
 jobs:
   refill-queue:
+    if: github.ref == 'refs/heads/main' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     concurrency:
@@ -18,6 +19,8 @@ jobs:
       contents: write
     env:
       AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
+      BLINKPUZZ_PHASE2_PILOT_ENABLED: ${{ vars.BLINKPUZZ_PHASE2_PILOT_ENABLED }}
+      BLINKPUZZ_DAILY_POST_COUNT: ${{ vars.BLINKPUZZ_DAILY_POST_COUNT }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       QUEUE_STATUS: unknown
     steps:
