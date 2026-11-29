@@ -1,0 +1,37 @@
+name: BlinkPuzz integration rehearsal
+on:
+  push:
+    branches: [blinkpuzz-2-dev]
+    paths: ['src/bp2_*.py', 'src/publish.py', 'config/blinkpuzz-phase2/**', 'docs/media/phase2/**', 'tests_v2/test_bp2*.py', '.github/workflows/blinkpuzz-trial*.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rehearsal:
+    runs-on: ubuntu-24.04
+    container: python:3.12.14-slim-trixie
+    timeout-minutes: 40
+    env:
+      PYTHONPATH: '.:src'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends blender ffmpeg fonts-dejavu-core fonts-dejavu-extra
+          python -m pip install -r requirements.txt Pillow==12.3.0 pytest
+      - name: Test legacy behavior, queue safety and generation
+        run: python -m pytest -q tests tests_v2
+      - name: Render two successive production cycles after restarting the planner
+        run: python src/bp2_rehearsal.py --out build/v2/rehearsal
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blinkpuzz-two-production-cycles
+          path: |
+            build/v2/rehearsal/stock/
+            build/v2/rehearsal/rehearsal.json
+            build/v2/rehearsal/ledger.json
+            build/v2/rehearsal/tracking.csv
+          if-no-files-found: error
+          retention-days: 14

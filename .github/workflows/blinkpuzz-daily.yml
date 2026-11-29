@@ -58,6 +58,9 @@ jobs:
           fi
 
   deploy-media:
+    concurrency:
+      group: blinkpuzz-pages-deploy
+      cancel-in-progress: false
     needs: produce-reels
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -72,6 +75,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Restore verified rolling BlinkPuzz media for Pages
+        if: hashFiles('state/blinkpuzz-phase2/ledger.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONPATH: '.:src'
+        run: |
+          python -m pip install -r requirements.txt
+          python src/bp2_live.py hydrate
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -80,6 +91,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   publish-queue:
+    if: github.ref == 'refs/heads/main' && vars.BLINKPUZZ_PHASE2_PILOT_ENABLED != 'true'
     needs: deploy-media
     concurrency:
       group: blinkpuzz-buffer-queue
