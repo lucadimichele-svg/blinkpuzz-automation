@@ -1,0 +1,27 @@
+name: BlinkPuzz read-only queue audit
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'requests>=2.32,<3'
+      - name: Read exact Instagram channel and commitments
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python src/bp2_queue_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: blinkpuzz-queue-audit
+          path: build/v2/buffer-audit.json
+          retention-days: 7
+          if-no-files-found: error
