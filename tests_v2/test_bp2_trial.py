@@ -336,3 +336,67 @@ def test_insights_rejects_wrong_age_and_normalizes_observed_values(pilots, tmp_p
     rows = list(csv.DictReader(StringIO(out.getvalue())))
     assert {r["breakdown"] for r in rows} == {"series", "family", "edition"}
     assert all(r["mean_engagement_per_reach"] == "0.2" and r["measured_n"] == "1" for r in rows)
+
+
+def test_duplicate_response_is_not_recorded_as_a_booking(pilots):
+    state = experiment(pilots)
+    existing = post(31)
+    with pytest.raises(ValueError, match="Duplicate Buffer receipt"):
+        book(
+            state,
+            lambda: snapshot([existing]),
+            lambda s: None,
+            lambda ch, txt, url, due: {"id": existing["id"], "status": "scheduled", "dueAt": due},
+            True,
+            4,
+            lambda: NOW,
+            lambda m, k: "url",
+        )
+    assert all(not r.get("buffer_id") for r in state["rows"].values())
+
+
+def test_queue_change_during_host_check_aborts_before_send(pilots):
+    state = experiment(pilots)
+    posts = []
+
+    def host(m, k):
+        if k == "cover":
+            posts.append(post(42))
+        return "url"
+
+    assert (
+        book(
+            state, lambda: snapshot(posts), lambda s: None, pytest.fail, True, 4, lambda: NOW, host
+        )
+        == []
+    )
+
+
+def test_geometry_equivalence_ignores_incidental_variety():
+    from bp2_plan import semantic_id
+
+    a = {"wheels": [[1, 2], [3, 4]], "drive": [1, 2], "output": [3, 4]}
+    assert semantic_id("gears", a) == semantic_id("gears", {**a, "wheels": a["wheels"][::-1]})
+    assert semantic_id("search", {"specimens": [[1, 2, 0, 0, 0]]}) == semantic_id(
+        "search", {"specimens": [[1, 2, 3, 4, 5]]}
+    )
+    assert semantic_id("fit", {"socket": [1, 0, 0], "parts": [[1, 0, 0]]}) == semantic_id(
+        "fit", {"socket": [0, 1, 0], "parts": [[0, 0, 1]]}
+    )
+
+
+def test_rejected_stock_is_skipped_and_next_cycle_advances(pilots, tmp_path):
+    state = experiment(pilots)
+
+    def fail(*args):
+        raise ValueError("rejected geometry")
+
+    assert fill(state, NOW, tmp_path, tmp_path, True, limit=1, builder=fail) == []
+    due = next(iter(state["render_failures"]))
+
+    def succeed(ledger, slot, *args):
+        assert slot == due and ledger["render_failures"][slot]["batches"] == 1
+        return {"marker": "fresh", "series": "phase2-fresh"}
+
+    assert fill(state, NOW, tmp_path, tmp_path, True, limit=1, builder=succeed) == ["fresh"]
+    assert due not in state["render_failures"]

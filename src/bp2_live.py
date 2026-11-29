@@ -37,10 +37,17 @@ def commit(ledger):
         return
     require(diff == 1, "Unable to read ledger diff")
     subprocess.run(
+        ["git", "fetch", "origin", "refs/heads/main:refs/remotes/origin/main"], check=True
+    )
+    stale = subprocess.run(
+        ["git", "diff", "--quiet", "HEAD", "origin/main", "--", str(STATE), str(REPORT)]
+    ).returncode
+    require(stale == 0, "Newer durable state exists. Restart from the current main checkout")
+    subprocess.run(
         ["git", "commit", "-m", "chore: record BlinkPuzz trial inventory and receipts"], check=True
     )
     # Reconcile concurrent status/media commits; conflicts abort before sending a new post.
-    subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
+    subprocess.run(["git", "rebase", "origin/main"], check=True)
     subprocess.run(["git", "push", "origin", "HEAD:refs/heads/main"], check=True)
 
 

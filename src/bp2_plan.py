@@ -43,7 +43,35 @@ def sha(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
+def semantic_id(family, board):
+    """Normalize incidental pose, declaration order and free rotations before deduplication."""
+    b = dict(board)
+    if family == "laser":
+        b["mirrors"] = sorted(b["mirrors"])
+    elif family == "maze":
+        b["passages"] = sorted(sorted(pair) for pair in b["passages"])
+    elif family == "gears":
+        b["wheels"] = sorted(b["wheels"])
+    elif family == "search":
+        b["specimens"] = [item[:2] for item in b["specimens"]]
+    elif family == "fit":
+
+        def canonical_ring(r):
+            return min(r[i:] + r[:i] for i in range(len(r)))
+
+        b["socket"] = canonical_ring(b["socket"])
+        b["parts"] = [canonical_ring(part) for part in b["parts"]]
+    elif family == "shadow":
+        b["towers"] = [[max(column) for column in zip(*tower)] for tower in b["towers"]]
+    data = json.dumps([family, b], sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(data.encode()).hexdigest()
+
+
 def checked_allowlist():
+    require(
+        sha(ALLOW) == "b681a9b4fcaf13e146b88a4211839a0f7934fed2f0b023f995dbc0035edfc254",
+        "Reviewed release allowlist changed",
+    )
     items = read(ALLOW)["pilots"]
     require(
         len(items) == 24 and len({r["puzzle_id"] for r in items}) == 24, "Incomplete pilot release"

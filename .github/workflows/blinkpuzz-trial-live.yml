@@ -45,6 +45,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Install Git before repository checkout
+        run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -54,7 +58,7 @@ jobs:
           path: build/v2/trial
       - run: |
           apt-get update -qq
-          apt-get install -y --no-install-recommends git gh blender ffmpeg fonts-dejavu-core fonts-dejavu-extra
+          apt-get install -y --no-install-recommends gh blender ffmpeg fonts-dejavu-core fonts-dejavu-extra
           python -m pip install -r requirements.txt Pillow==12.3.0
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name blinkpuzz-bot

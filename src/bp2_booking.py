@@ -6,7 +6,14 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-from bp2_plan import BASE_URL, availability, require, snapshot_guard, sync_receipts
+from bp2_plan import (
+    BASE_URL,
+    availability,
+    localday,
+    require,
+    snapshot_guard,
+    sync_receipts,
+)
 from bp2_queue_audit import instant
 
 
@@ -85,8 +92,6 @@ def book(
             due = instant(r["due"])
             if r["booking"] != "unbooked" or r["marker"] not in ledger["stock"]:
                 continue
-            from bp2_plan import localday
-
             if (
                 now + timedelta(minutes=7) < due <= now + timedelta(days=9)
                 and due not in times
@@ -100,6 +105,11 @@ def book(
         m = ledger["stock"][r["marker"]]
         url = check(m, "video")
         check(m, "cover")
+        latest = fetch()
+        snapshot_guard(latest, now_fn())
+        require(latest["channel_id"] == snap["channel_id"], "Verified channel changed")
+        if latest["posts"] != snap["posts"] or instant(r["due"]) <= now_fn() + timedelta(minutes=7):
+            return booked
         text = caption(m)
         require(text.splitlines().count("Challenge ID: " + r["marker"]) == 1, "Unstable marker")
         r.update(booking="intent", intent_at=now.isoformat(), deployed_at=now.isoformat())
@@ -107,12 +117,15 @@ def book(
         result = send(snap["channel_id"], text, url, r["due"])
         require(
             result.get("id")
-            and result.get("status")
+            and str(result.get("status", "")).lower()
+            in {"scheduled", "buffer", "pending", "sending"}
             and instant(result.get("dueAt")) == instant(r["due"]),
             "Ambiguous createPost receipt",
         )
         require(
-            not any(x.get("buffer_id") == result["id"] for x in options), "Duplicate Buffer receipt"
+            result["id"] not in observed
+            and not any(x.get("buffer_id") == result["id"] for x in options),
+            "Duplicate Buffer receipt",
         )
         r.update(
             booking="received",

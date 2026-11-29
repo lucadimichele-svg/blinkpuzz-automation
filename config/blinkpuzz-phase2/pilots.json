@@ -62,7 +62,8 @@
       "video": "phase2/pilots/01-laser.mp4",
       "video_sha256": "2f0fe5b571a9a19d02fb9811d5fd98907889842a04fc59a02796e0ee8cbe9589",
       "cover": "phase2/pilots/01-laser.jpg",
-      "cover_sha256": "84a4d9ff76c346479ee3901074a8ff752717c3788e69a7f513304836610666f5"
+      "cover_sha256": "84a4d9ff76c346479ee3901074a8ff752717c3788e69a7f513304836610666f5",
+      "semantic_id": "95bafce4ea419553bba9fb73a448176ba99c51b9296a7f796af59f78a9a10622"
     },
     {
       "marker": "BP2P-02-maze",
@@ -118,7 +119,8 @@
       "video": "phase2/pilots/02-maze.mp4",
       "video_sha256": "048fca450ec2b6bc7993ca82a9c4908ab342038d5786c5c53f6434b0d3ef7814",
       "cover": "phase2/pilots/02-maze.jpg",
-      "cover_sha256": "9ce273f0e9fc90392a733e03cac08a26763ac0fecbaa4ed34a62b02c1ae9dcac"
+      "cover_sha256": "9ce273f0e9fc90392a733e03cac08a26763ac0fecbaa4ed34a62b02c1ae9dcac",
+      "semantic_id": "a4d777dcee9fe4dd03cbbdca28f3ba98b14101165b3059dbcc2e6d9b0a4b5998"
     },
     {
       "marker": "BP2P-03-search",
@@ -149,7 +151,8 @@
       "video": "phase2/pilots/03-search.mp4",
       "video_sha256": "c30a50989d080880cb7fc2cf3e11d24cca03566bfe62320a562e5e2c4ab061a4",
       "cover": "phase2/pilots/03-search.jpg",
-      "cover_sha256": "cc32f0bc392915794b31a55439a375029ff3e59a536ce89d9c300555e6c2caaa"
+      "cover_sha256": "cc32f0bc392915794b31a55439a375029ff3e59a536ce89d9c300555e6c2caaa",
+      "semantic_id": "f966ca3c5296b65f72eac994c5183dd1c9bc26602557bcdea433c59c7e69a89a"
     },
     {
       "marker": "BP2P-04-mismatch",
@@ -184,7 +187,8 @@
       "video": "phase2/pilots/04-mismatch.mp4",
       "video_sha256": "a2cf69b961fc5c5698401c6c7aa5123bfa63eeb0191e0052d21a12fba965fa10",
       "cover": "phase2/pilots/04-mismatch.jpg",
-      "cover_sha256": "f8f64ebace70f1b106bd832603df4b95b68dfc2bcc1d374cfb3ce3dcd43fa419"
+      "cover_sha256": "f8f64ebace70f1b106bd832603df4b95b68dfc2bcc1d374cfb3ce3dcd43fa419",
+      "semantic_id": "8eb2043eac0283656c1aaf4192c33da1efe47953753696b27176a62bb868b2ff"
     },
     {
       "marker": "BP2P-05-fit",
@@ -211,7 +215,8 @@
       "video": "phase2/pilots/05-fit.mp4",
       "video_sha256": "82ac8200aeccd8b7e3132f80483e4406842aaf2728b6fb7c223820d373e38ec5",
       "cover": "phase2/pilots/05-fit.jpg",
-      "cover_sha256": "a47ef32985a0212ad14d0a6aa31ef1abc996ca0f6b03da555bf486a8851a4dfe"
+      "cover_sha256": "a47ef32985a0212ad14d0a6aa31ef1abc996ca0f6b03da555bf486a8851a4dfe",
+      "semantic_id": "dc2458f1426dd37daa956693e58d69cb0b897b26a3bc3f7dc0e2ad453bf7da67"
     },
     {
       "marker": "BP2P-06-pipes",
@@ -328,7 +333,8 @@
       "video": "phase2/pilots/06-pipes.mp4",
       "video_sha256": "03ccd3ad3dae425b205d3059494779d3de054b8818b678fcfd50c780b36771c8",
       "cover": "phase2/pilots/06-pipes.jpg",
-      "cover_sha256": "9a956d55de2420ef8cfa9e9ea928ebc6467a19f25386db0ffcf1e154098f6ed1"
+      "cover_sha256": "9a956d55de2420ef8cfa9e9ea928ebc6467a19f25386db0ffcf1e154098f6ed1",
+      "semantic_id": "3e12106573bb95f6f639463ce86716d1f8433b01b00a15c1663e6c56726d7326"
     },
     {
       "marker": "BP2P-07-gears",
@@ -415,7 +421,8 @@
       "video": "phase2/pilots/07-gears.mp4",
       "video_sha256": "2d3077fa625b6921edd5836e54ad6d5c54e5df41bf1d53f28da37c0950569468",
       "cover": "phase2/pilots/07-gears.jpg",
-      "cover_sha256": "04a9038b7ce2563c458d0bbedb33eddd7c36c267d75f3fec44a1ffa034b70bb1"
+      "cover_sha256": "04a9038b7ce2563c458d0bbedb33eddd7c36c267d75f3fec44a1ffa034b70bb1",
+      "semantic_id": "c3ba4452a55b099a2786049ece11bb83d253abdd30efea30908106221baa9b1b"
     },
     {
       "marker": "BP2P-08-shadow",
@@ -457,7 +464,8 @@
       "video": "phase2/pilots/08-shadow.mp4",
       "video_sha256": "047db61c8ace1e67b3fa750f69b7fa19d9e65b3d148e944eea9c821bfff0f151",
       "cover": "phase2/pilots/08-shadow.jpg",
-      "cover_sha256": "971eaf01602f8f1ad1883c54a8480e26089d9277b23a63db4937f7a06e8d045a"
+      "cover_sha256": "971eaf01602f8f1ad1883c54a8480e26089d9277b23a63db4937f7a06e8d045a",
+      "semantic_id": "d118c238f807056e6ca88b60225ea4b44f64803a61dca773084c2f7237698928"
     },
     {
       "marker": "BP2P-09-laser",
@@ -509,7 +517,8 @@
       "video": "phase2/pilots/09-laser.mp4",
       "video_sha256": "15f5a187464665402ac8f689c137888a7a77c6e32ccf5032fa1aaf337e3a29bc",
       "cover": "phase2/pilots/09-laser.jpg",
-      "cover_sha256": "26b57456c81e3a62ae7ee91f4f199ecae8d0b146aea6e463d4ca75fb2ecf3bee"
+      "cover_sha256": "26b57456c81e3a62ae7ee91f4f199ecae8d0b146aea6e463d4ca75fb2ecf3bee",
+      "semantic_id": "70182a278c4ff810347b03e228387462cb5f5bae11756228aa4ba247bb700df9"
     },
     {
       "marker": "BP2P-10-maze",
@@ -569,7 +578,8 @@
       "video": "phase2/pilots/10-maze.mp4",
       "video_sha256": "a4823b13c44897698d51fdf18bc886ec4078499bd01eaf316b5ece5f76158aaf",
       "cover": "phase2/pilots/10-maze.jpg",
-      "cover_sha256": "3a60aeab4ab3bbb092f94eafc7c4789e29f7f33cb4dd4003b3509a73bd209640"
+      "cover_sha256": "3a60aeab4ab3bbb092f94eafc7c4789e29f7f33cb4dd4003b3509a73bd209640",
+      "semantic_id": "51f0c6269a997d90f32dada2be18bdaf4ec1d76755886d45dc659aeacf99eccf"
     },
     {
       "marker": "BP2P-11-search",
@@ -600,7 +610,8 @@
       "video": "phase2/pilots/11-search.mp4",
       "video_sha256": "1ecf6790099bbdc5c209599a56371fdd3ce48e5453445410630e9b48ff0554f8",
       "cover": "phase2/pilots/11-search.jpg",
-      "cover_sha256": "d4b61230a1e021d74b438612d8a184fff07875c1d85024e8cfdf43f2f708f21b"
+      "cover_sha256": "d4b61230a1e021d74b438612d8a184fff07875c1d85024e8cfdf43f2f708f21b",
+      "semantic_id": "752d912d96244ea67878f8035838ba64b867525ec78b28ba5c7ed4af3883e784"
     },
     {
       "marker": "BP2P-12-mismatch",
@@ -635,7 +646,8 @@
       "video": "phase2/pilots/12-mismatch.mp4",
       "video_sha256": "d5301468333d9da299f2f9d4b60922b07872fd21ea25683633cf8ce8897cb5d6",
       "cover": "phase2/pilots/12-mismatch.jpg",
-      "cover_sha256": "506e6aeecd3036339441819964d972f5e96dfc053dc984c89a481ceaf3ac8cbf"
+      "cover_sha256": "506e6aeecd3036339441819964d972f5e96dfc053dc984c89a481ceaf3ac8cbf",
+      "semantic_id": "9a036fbdb40ac9a7637da0687f3a6a1a4648306925a99f272f39f303a15b0794"
     },
     {
       "marker": "BP2P-13-fit",
@@ -662,7 +674,8 @@
       "video": "phase2/pilots/13-fit.mp4",
       "video_sha256": "bfe7a5c3bd5d02a82dea47fc32a44e6f289b37ee3e72c23b7e9c3c33040eefc2",
       "cover": "phase2/pilots/13-fit.jpg",
-      "cover_sha256": "dccbf27913a30ed721c15c74c6ba522b38d07c683f72d58a1322c0a7e43dba3f"
+      "cover_sha256": "dccbf27913a30ed721c15c74c6ba522b38d07c683f72d58a1322c0a7e43dba3f",
+      "semantic_id": "18047e6f976a93c17a619a32aa98cadc7add196e9bab4c1a2c71a102a175a316"
     },
     {
       "marker": "BP2P-14-pipes",
@@ -771,7 +784,8 @@
       "video": "phase2/pilots/14-pipes.mp4",
       "video_sha256": "ef489a9aa24de8dbd1ebe10ec5b5ede83002da711d57ab901021b61351b4c71b",
       "cover": "phase2/pilots/14-pipes.jpg",
-      "cover_sha256": "fc8f907e6c2ff2ff0631f2aa75a40c0e8b88974826c0b8e40bbcb6cdbca86939"
+      "cover_sha256": "fc8f907e6c2ff2ff0631f2aa75a40c0e8b88974826c0b8e40bbcb6cdbca86939",
+      "semantic_id": "76e7f2955f0656a45e238efd930c854035cc29bc7aacef7d71fd2e1e3e014760"
     },
     {
       "marker": "BP2P-15-gears",
@@ -870,7 +884,8 @@
       "video": "phase2/pilots/15-gears.mp4",
       "video_sha256": "8c8f53c0d6a855edb48d4d4410728d65ea25edc072b6eee306e2f48bf034be28",
       "cover": "phase2/pilots/15-gears.jpg",
-      "cover_sha256": "d8bda3b161cba2aae08c85de9cc845c1527af95bd5e2cc7b43c5afd3d089ac23"
+      "cover_sha256": "d8bda3b161cba2aae08c85de9cc845c1527af95bd5e2cc7b43c5afd3d089ac23",
+      "semantic_id": "21de14930169f728938e71900e12b3854199e9d6315299d1d4fe65c6dc1c4807"
     },
     {
       "marker": "BP2P-16-shadow",
@@ -915,7 +930,8 @@
       "video": "phase2/pilots/16-shadow.mp4",
       "video_sha256": "19432b798ed6635ee0b32c410bd162fd67f3fc5433380071985c6b18e738d6e8",
       "cover": "phase2/pilots/16-shadow.jpg",
-      "cover_sha256": "2b5f3504506d05edbb118b98b7a13a6d82d8c37f36a65ed326cefeb5818a533c"
+      "cover_sha256": "2b5f3504506d05edbb118b98b7a13a6d82d8c37f36a65ed326cefeb5818a533c",
+      "semantic_id": "528418046848dd1dffe6d4a9729f01785de500b5e604dd97ed5b1d9577808bca"
     },
     {
       "marker": "BP2P-17-laser",
@@ -967,7 +983,8 @@
       "video": "phase2/pilots/17-laser.mp4",
       "video_sha256": "269d4f21a30102c707003cddc22987d58cc5bda9fadafc67f5b47b58b597fa1b",
       "cover": "phase2/pilots/17-laser.jpg",
-      "cover_sha256": "0c9902550d22bd850ba3d482b9e71a69a12c90a0eb7de7e2fc98361a5e9711b0"
+      "cover_sha256": "0c9902550d22bd850ba3d482b9e71a69a12c90a0eb7de7e2fc98361a5e9711b0",
+      "semantic_id": "7421fdcecd45d012de80fa5fa8f2dc431ee4a0ebc1b98d13eff8f07859ceaebf"
     },
     {
       "marker": "BP2P-18-maze",
@@ -1023,7 +1040,8 @@
       "video": "phase2/pilots/18-maze.mp4",
       "video_sha256": "fcded2c9a104e95974aaa88af3614fa6fb815560550cc626639a1a98d818adac",
       "cover": "phase2/pilots/18-maze.jpg",
-      "cover_sha256": "ad8e8cae9d5a2e0bfc6499a4786a8880d3f21c1fde1db18b487d4bf743b3865c"
+      "cover_sha256": "ad8e8cae9d5a2e0bfc6499a4786a8880d3f21c1fde1db18b487d4bf743b3865c",
+      "semantic_id": "00ded798e3d04cd19dd612510221ab2ebc6b99fb41ef4136baff19b53b090311"
     },
     {
       "marker": "BP2P-19-search",
@@ -1054,7 +1072,8 @@
       "video": "phase2/pilots/19-search.mp4",
       "video_sha256": "3d48b829e2883cab7c2d8d17528b1d6891bf704530c4bd8bb918384b490450e7",
       "cover": "phase2/pilots/19-search.jpg",
-      "cover_sha256": "af85ba1a83307c4d22c8cb71ed8ebb6fc46a506eefa9dead0b4ab8580bcf6b46"
+      "cover_sha256": "af85ba1a83307c4d22c8cb71ed8ebb6fc46a506eefa9dead0b4ab8580bcf6b46",
+      "semantic_id": "b0066d2a6883de812f59b2a182d2a8f43ef2af29f8037ffc22042e2bab789125"
     },
     {
       "marker": "BP2P-20-mismatch",
@@ -1089,7 +1108,8 @@
       "video": "phase2/pilots/20-mismatch.mp4",
       "video_sha256": "8dfdf52e51be4032ba0dbc7da67a01a4e084868c263f50cc455b2429feb1ee03",
       "cover": "phase2/pilots/20-mismatch.jpg",
-      "cover_sha256": "a9547895f33516072aea38817b9bb503996cf27a0fae912e259735f4b1124f48"
+      "cover_sha256": "a9547895f33516072aea38817b9bb503996cf27a0fae912e259735f4b1124f48",
+      "semantic_id": "79ffebf632aaefa8db75ba64c68cd4fd5feb897d8ade44b03edcf0ea592dc971"
     },
     {
       "marker": "BP2P-21-fit",
@@ -1116,7 +1136,8 @@
       "video": "phase2/pilots/21-fit.mp4",
       "video_sha256": "e42ea756b14bd538901fd9842be02c4bb6b5e748541277fdaafb07a74f293b58",
       "cover": "phase2/pilots/21-fit.jpg",
-      "cover_sha256": "1331ea6e1f7b051445a81df318657e35bdf878d327b7dd639210b2a26991e5c8"
+      "cover_sha256": "1331ea6e1f7b051445a81df318657e35bdf878d327b7dd639210b2a26991e5c8",
+      "semantic_id": "8b47c641848182fd6d6a6299b72e89ee3b3fcdc2d2fadfb4ffdd3aa998a90a02"
     },
     {
       "marker": "BP2P-22-pipes",
@@ -1217,7 +1238,8 @@
       "video": "phase2/pilots/22-pipes.mp4",
       "video_sha256": "cc66b9497500bbbfe10e6263feab98236bac0a6d1b3af8eecf6efa4183a7f15e",
       "cover": "phase2/pilots/22-pipes.jpg",
-      "cover_sha256": "96eff039571fbc39669fb53436f08014631fe5ecc79192d348da5c1c311edb34"
+      "cover_sha256": "96eff039571fbc39669fb53436f08014631fe5ecc79192d348da5c1c311edb34",
+      "semantic_id": "72e4e023421aca02f6c30c823821f1825f7d22c75612562c2d3dbaad64340e7f"
     },
     {
       "marker": "BP2P-23-gears",
@@ -1292,7 +1314,8 @@
       "video": "phase2/pilots/23-gears.mp4",
       "video_sha256": "9c04d6f887d210ed62f51eb9a38aa38f7eccdba0508bc244acdb5b4e1ab5e9d4",
       "cover": "phase2/pilots/23-gears.jpg",
-      "cover_sha256": "4115d99cb463e6fb3e052cc97ab89f723c44223e6fbfbc665310e0d4e7dbd532"
+      "cover_sha256": "4115d99cb463e6fb3e052cc97ab89f723c44223e6fbfbc665310e0d4e7dbd532",
+      "semantic_id": "e3f8e7b02dc41b3bf5879e7de91e972320b748bbeca73c91f966170d455b16fb"
     },
     {
       "marker": "BP2P-24-shadow",
@@ -1334,7 +1357,8 @@
       "video": "phase2/pilots/24-shadow.mp4",
       "video_sha256": "db9ac4eefc552e6fd06b2218e7f50c8b4136a6d6826390f9ec5889e399a2a54c",
       "cover": "phase2/pilots/24-shadow.jpg",
-      "cover_sha256": "4a8cd5979f003da0089b5a8cfb94f50a93d4f32c15843a7f8b5decc303d64602"
+      "cover_sha256": "4a8cd5979f003da0089b5a8cfb94f50a93d4f32c15843a7f8b5decc303d64602",
+      "semantic_id": "4527280b7b94037c78ddf8a814d4b0c9151c5aeb59b2dda527e950687d598f9d"
     }
   ]
 }

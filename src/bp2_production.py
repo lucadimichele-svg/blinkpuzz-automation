@@ -8,12 +8,23 @@ import subprocess
 import tempfile
 from datetime import timedelta
 from pathlib import Path
+from time import monotonic
 
 from PIL import Image
 
 from blinkpuzz2.phase2.collection import episode, fingerprint, source_hash
 from blinkpuzz2.phase2.experience import make, validate
-from bp2_plan import FAMILIES, MEDIA, localday, read, require, rolling_slots, row, sha
+from bp2_plan import (
+    FAMILIES,
+    MEDIA,
+    localday,
+    read,
+    require,
+    rolling_slots,
+    row,
+    semantic_id,
+    sha,
+)
 from visual_v4 import make_reel
 
 RELEASE = "blinkpuzz-phase2-stock-v1"
@@ -57,16 +68,19 @@ def generate(ledger, due, cache, target, weights, renderer=episode):
     family = weighted_family(ledger, weights)
     ed = sum(m["family"] == family for m in fresh) % 3
     used = {m.get("puzzle_id") for m in ledger["stock"].values()}
+    semantics = {m["semantic_id"] for m in ledger["stock"].values() if "semantic_id" in m}
     prints = [int(m["fingerprint"], 16) for m in ledger["stock"].values() if "fingerprint" in m]
     errors = []
-    for attempt in range(5):
+    first_attempt = 5 * ledger.get("render_failures", {}).get(due, {}).get("batches", 0)
+    started = monotonic()
+    for attempt in range(first_attempt, first_attempt + 5):
         seed = int.from_bytes(
             hashlib.sha256(f"bp2-production-v1/{due}/{last}/{attempt}".encode()).digest()[:8], "big"
         )
-        s = validate(make(family, seed, ed))
-        if s.puzzle_id in used:
-            continue
         try:
+            s = validate(make(family, seed, ed))
+            if s.puzzle_id in used or semantic_id(family, s.board) in semantics:
+                continue
             folder = renderer(s, cache, source_hash())
             q = read(folder / "qa.json")
             fp = fingerprint(folder / "gameplay.jpg")
@@ -89,10 +103,14 @@ def generate(ledger, due, cache, target, weights, renderer=episode):
             "edition": ed,
             "family": family,
             "puzzle_id": s.puzzle_id,
+            "semantic_id": semantic_id(family, s.board),
             "objective": s.objective,
             "fingerprint": format(fp, "0144x"),
             "duration": s.solve_seconds + s.reveal_seconds,
             "proof": s.proof,
+            "board": s.board,
+            "render_validation_seconds": round(monotonic() - started, 2),
+            "experience_version": s.version,
             "qa": {
                 "decoded_frames": q["decoded_frames"],
                 "phone_feature_px": q["geometry"]["feature_at_360px"],
@@ -159,11 +177,25 @@ def control(entry, target):
 def fill(ledger, now, target, cache, enabled, limit=4, days=3, weights=(1,) * 8, builder=generate):
     for k, r in ledger["rows"].items():
         if r["series"] == "legacy-v4" and k not in ledger["stock"]:
-            ledger["stock"][k] = control(r, target)
+            try:
+                ledger["stock"][k] = control(r, target)
+            except (ValueError, RuntimeError, subprocess.CalledProcessError) as exc:
+                r["generation_error"] = type(exc).__name__
+                continue
+            r.pop("generation_error", None)
     made = []
     if enabled:
         for due in list(rolling_slots(ledger, now, days))[:limit]:
-            m = builder(ledger, due, cache, target, weights)
+            failures = ledger.setdefault("render_failures", {})
+            try:
+                m = builder(ledger, due, cache, target, weights)
+            except (ValueError, RuntimeError, subprocess.CalledProcessError) as exc:
+                failures[due] = {
+                    "batches": failures.get(due, {}).get("batches", 0) + 1,
+                    "error": type(exc).__name__,
+                }
+                continue
+            failures.pop(due, None)
             k = m["marker"]
             require(k not in ledger["rows"], "Duplicate generated identity")
             ledger["rows"][k] = row(k, m["series"], due)
