@@ -1,10 +1,19 @@
 name: BlinkPuzz read-only queue audit
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened]
 permissions:
   contents: read
 jobs:
   audit:
-    if: github.ref == 'refs/heads/main'
+    # This reads fixed main code. No PR code, PR artifacts, or event strings are executed.
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.pull_request.head.repo.full_name == github.repository &&
+        github.event.pull_request.head.ref == 'blinkpuzz-phase2-production-integration'))
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -19,6 +28,15 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python src/bp2_queue_audit.py
+      - name: Report audited BlinkPuzz commitments
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          s = json.loads(Path("build/v2/buffer-audit.json").read_text())
+          active = [p for p in s["posts"] if p["active"]]
+          print("BP2_AUDIT", json.dumps({"account":s["account"],"checked_at":s["checked_at"],"active":active}, separators=(",",":")))
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: blinkpuzz-queue-audit
