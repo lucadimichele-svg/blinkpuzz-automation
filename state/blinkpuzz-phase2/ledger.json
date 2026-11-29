@@ -132,11 +132,14 @@
       "series": "phase2-fresh"
     },
     "BP2P-01-laser": {
-      "booking": "unbooked",
+      "booking": "intent",
       "deployed_at": "2026-11-29T14:51:32.119298+00:00",
-      "due": "2026-12-05T13:00:00+00:00",
+      "due": "2026-11-30T11:00:00+00:00",
       "marker": "BP2P-01-laser",
-      "original_due": "2026-12-05T13:00:00+00:00",
+      "old_video_source": "https://lucadimichele-svg.github.io/blinkpuzz-automation/media/2026-11-30-N1-V4.mp4",
+      "original_due": "2026-11-30T11:00:00+00:00",
+      "replaced_legacy_marker": "BP20261130N1",
+      "replacement_buffer_id": "6b073414c06d6883dad92810",
       "series": "phase2-pilot"
     },
     "BP2P-02-maze": {
