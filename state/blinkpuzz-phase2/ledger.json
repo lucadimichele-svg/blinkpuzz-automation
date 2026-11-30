@@ -300,7 +300,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-13-fit": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-01T13:00:00.000Z",
+      "buffer_id": "6b0d9ef28caf81c2414cef58",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-11-30T16:06:04.782898+00:00",
       "due": "2026-12-01T13:00:00+00:00",
       "intent_at": "2026-11-30T16:06:04.782898+00:00",
