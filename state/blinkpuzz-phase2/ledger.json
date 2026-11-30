@@ -4,6 +4,13 @@
   "immediate_replanned_at": "2026-11-29T20:20:11.025362+00:00",
   "render_failures": {},
   "rows": {
+    "BP2G-fit-8f7c99bfb000aa49": {
+      "booking": "unbooked",
+      "due": "2026-12-10T09:00:00+00:00",
+      "marker": "BP2G-fit-8f7c99bfb000aa49",
+      "original_due": "2026-12-10T09:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-fit-9706f4e6b4f0e445": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:00.650705+00:00",
@@ -18,6 +25,13 @@
       "due": "2026-12-07T17:00:00+00:00",
       "marker": "BP2G-gears-c7ac27c60e3dfb88",
       "original_due": "2026-12-07T17:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-gears-fb4c3cb210213963": {
+      "booking": "unbooked",
+      "due": "2026-12-10T17:00:00+00:00",
+      "marker": "BP2G-gears-fb4c3cb210213963",
+      "original_due": "2026-12-10T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-laser-377461d0fad9d5b0": {
@@ -68,6 +82,13 @@
       "original_due": "2026-12-06T20:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-pipes-829a10f0475e10f0": {
+      "booking": "unbooked",
+      "due": "2026-12-10T13:00:00+00:00",
+      "marker": "BP2G-pipes-829a10f0475e10f0",
+      "original_due": "2026-12-10T13:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-pipes-896c7ae39d4f7be1": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T15:00:01.713740+00:00",
@@ -100,11 +121,18 @@
       "original_due": "2026-12-07T20:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-shadow-82b693728dc464f6": {
+      "booking": "unbooked",
+      "due": "2026-12-10T20:00:00+00:00",
+      "marker": "BP2G-shadow-82b693728dc464f6",
+      "original_due": "2026-12-10T20:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2P-01-laser": {
       "booking": "received",
       "buffer_due": "2026-11-30T11:00:00+00:00",
       "buffer_id": "6b073414c06d6883dad92810",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-11-29T14:51:32.119298+00:00",
       "due": "2026-11-30T11:00:00+00:00",
       "marker": "BP2P-01-laser",
@@ -239,7 +267,7 @@
       "booking": "received",
       "buffer_due": "2026-11-30T09:00:00+00:00",
       "buffer_id": "6b0c89007409e3e862ab90ca",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-11-29T20:20:13.210379+00:00",
       "due": "2026-11-30T09:00:00+00:00",
       "intent_at": "2026-11-29T20:20:13.210379+00:00",
@@ -250,7 +278,7 @@
     "BP2P-11-search": {
       "booking": "unbooked",
       "deployed_at": "2026-11-29T14:51:33.566501+00:00",
-      "due": "2026-11-30T13:00:00+00:00",
+      "due": "2026-12-09T13:00:00+00:00",
       "marker": "BP2P-11-search",
       "original_due": "2026-11-30T13:00:00+00:00",
       "series": "phase2-pilot"
@@ -362,6 +390,84 @@
   },
   "start": "2026-11-30",
   "stock": {
+    "BP2G-fit-8f7c99bfb000aa49": {
+      "board": {
+        "parts": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "socket": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "cover": "phase2/stock/8a4afef9d2cb3315cf81b5713bb4e9d6cdbaee40ab0c30e743755762a75981d1.jpg",
+      "cover_sha256": "8a4afef9d2cb3315cf81b5713bb4e9d6cdbaee40ab0c30e743755762a75981d1",
+      "duration": 21,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "fit",
+      "fingerprint": "70f0e9c2969cd396b6db96b6c6c49c70e4d11bb2333e4f8bb90f62b071b2a1f4fa83072a824dbc86e89e84e8de84c8de8478dec6b09ec3013ea18c7ab070f29807e28c0fc2830702",
+      "marker": "BP2G-fit-8f7c99bfb000aa49",
+      "objective": "Which insert fits the socket?",
+      "proof": {
+        "answer": "insert-0",
+        "clockwise_slots": 5,
+        "insert": 0,
+        "inspected": 27,
+        "slots": 9
+      },
+      "puzzle_id": "fit-8f7c99bfb000aa49",
+      "qa": {
+        "decoded_frames": 504,
+        "phone_feature_px": 9.61
+      },
+      "render_validation_seconds": 17.41,
+      "seed": 3529870131687575995,
+      "semantic_id": "f3027386143425832840dc2edda3fb7cd271054dcad7f5ca618d8db00d83000e",
+      "sequence": 12,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/bc892840a625ccbef8b595d723f69b0fe49cc88135cead909b677898a18eb9ab.mp4",
+      "video_sha256": "bc892840a625ccbef8b595d723f69b0fe49cc88135cead909b677898a18eb9ab"
+    },
     "BP2G-fit-9706f4e6b4f0e445": {
       "board": {
         "parts": [
@@ -577,6 +683,168 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/b0847917a079508ade442753ddd46a2c0ae92c07cde203132dbdde95b394fc90.mp4",
       "video_sha256": "b0847917a079508ade442753ddd46a2c0ae92c07cde203132dbdde95b394fc90"
+    },
+    "BP2G-gears-fb4c3cb210213963": {
+      "board": {
+        "drive": [
+          3,
+          1
+        ],
+        "output": [
+          2,
+          2
+        ],
+        "wheels": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "cover": "phase2/stock/972c6b5e465652b80a4da584928a7370938e854dddf5dc0ef33efe5a63814b49.jpg",
+      "cover_sha256": "972c6b5e465652b80a4da584928a7370938e854dddf5dc0ef33efe5a63814b49",
+      "duration": 17,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "gears",
+      "fingerprint": "90c97a226959854a5e8d4a962dbaca7edd31f8ee88f8ecc4f8eb188ccce48ec4668eec678ccc4798ccc608861088c60088cc0008ce0018ee0088ce005088013000039a00066f800c",
+      "marker": "BP2G-gears-fb4c3cb210213963",
+      "objective": "Which way will the red gear turn?",
+      "proof": {
+        "answer": "clockwise",
+        "depth": 2,
+        "directions": [
+          [
+            0,
+            2,
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            -1,
+            3
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            -1,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            0,
+            -1,
+            1
+          ],
+          [
+            3,
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            -1,
+            1
+          ],
+          [
+            3,
+            3,
+            1,
+            2
+          ],
+          [
+            4,
+            0,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            -1,
+            1
+          ],
+          [
+            4,
+            2,
+            1,
+            2
+          ]
+        ],
+        "inspected": 12
+      },
+      "puzzle_id": "gears-fb4c3cb210213963",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 3.16
+      },
+      "render_validation_seconds": 17.44,
+      "seed": 17925126298681060362,
+      "semantic_id": "95ea1ee3af62b6fe4812b52255dc2754a88460f823d65556446ba3a66034bc9c",
+      "sequence": 14,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/d060e53beafb18f2db4f072e4ca8b38d9c366f80a15f98724d9623239709141d.mp4",
+      "video_sha256": "d060e53beafb18f2db4f072e4ca8b38d9c366f80a15f98724d9623239709141d"
     },
     "BP2G-laser-377461d0fad9d5b0": {
       "board": {
@@ -1724,6 +1992,144 @@
       "video": "phase2/stock/8e7f813fb6042cd9a485ccd7e1ceb42ab15a52b38b7d45dc8e4a45ca8025cc9f.mp4",
       "video_sha256": "8e7f813fb6042cd9a485ccd7e1ceb42ab15a52b38b7d45dc8e4a45ca8025cc9f"
     },
+    "BP2G-pipes-829a10f0475e10f0": {
+      "board": {
+        "gap": [
+          1,
+          2
+        ],
+        "grid": [
+          [
+            "EW",
+            "EW",
+            "EW",
+            "NS",
+            "EW"
+          ],
+          [
+            "EN",
+            "EN",
+            "NS",
+            "EW",
+            "NW"
+          ],
+          [
+            "ES",
+            "?",
+            "ES",
+            "EW",
+            "SW"
+          ],
+          [
+            "NW",
+            "EN",
+            "NW",
+            "EN",
+            "EN"
+          ],
+          [
+            "NW",
+            "NW",
+            "EN",
+            "SW",
+            "NW"
+          ]
+        ],
+        "inlet": 3,
+        "outlet": 3,
+        "pieces": [
+          "SW",
+          "ES",
+          "NS"
+        ]
+      },
+      "cover": "phase2/stock/d323a51608ac7d8dda3ad2a7b4b1ac4582dfcaab8cdcc536e8b5913da72a79b8.jpg",
+      "cover_sha256": "d323a51608ac7d8dda3ad2a7b4b1ac4582dfcaab8cdcc536e8b5913da72a79b8",
+      "duration": 16,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "pipes",
+      "fingerprint": "7c78f0766c98764cc87658ca54f0627fdfa85f38645c819e56c39d052aa686581cce343dc4a1ad1426b744ce85405697c83207dc8e47d46937c12237c86ccdc64ccf410007000019",
+      "marker": "BP2G-pipes-829a10f0475e10f0",
+      "objective": "Which pipe seals the gap?",
+      "proof": {
+        "answer": "spare-1",
+        "inspected": 9,
+        "slot": 0,
+        "traces": {
+          "A": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "B": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "C": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      "puzzle_id": "pipes-829a10f0475e10f0",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 9.61
+      },
+      "render_validation_seconds": 15.44,
+      "seed": 3343901566273251966,
+      "semantic_id": "829a10f0475e10f0c75217fcb6755ba2cdf964a33e218a42432a8851b64d66ba",
+      "sequence": 13,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/a7e127ff0c409780f0eecb39eb0323e3e31d18f337e8bd94b0b35a2bedf406ef.mp4",
+      "video_sha256": "a7e127ff0c409780f0eecb39eb0323e3e31d18f337e8bd94b0b35a2bedf406ef"
+    },
     "BP2G-pipes-896c7ae39d4f7be1": {
       "board": {
         "gap": [
@@ -2236,6 +2642,106 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/df1f30b57548b14947647146f620dcb7e641c7d44109e5bc3b430a9c3dcdfede.mp4",
       "video_sha256": "df1f30b57548b14947647146f620dcb7e641c7d44109e5bc3b430a9c3dcdfede"
+    },
+    "BP2G-shadow-82b693728dc464f6": {
+      "board": {
+        "screen": [
+          1,
+          1,
+          4,
+          2
+        ],
+        "towers": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              4,
+              2,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              2
+            ],
+            [
+              1,
+              4,
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              4,
+              2
+            ]
+          ]
+        ]
+      },
+      "cover": "phase2/stock/6c4bdbcc2889af7bd4724e06f7c9aa1c9b615e48e5749114a9657d0ac307031c.jpg",
+      "cover_sha256": "6c4bdbcc2889af7bd4724e06f7c9aa1c9b615e48e5749114a9657d0ac307031c",
+      "duration": 15,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "shadow",
+      "fingerprint": "51a8e8f4e8eccede8e79717961416d671b1cb4b88424465b482603f7f9dce886a01ffe27162d9711d25715da5711a65715e5d7106457116513106453106413101813100257000097",
+      "marker": "BP2G-shadow-82b693728dc464f6",
+      "objective": "Which tower casts this shadow?",
+      "proof": {
+        "answer": "tower-2",
+        "inspected": 8,
+        "projections": [
+          [
+            4,
+            2,
+            1,
+            1
+          ],
+          [
+            1,
+            4,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            4,
+            2
+          ]
+        ],
+        "tower": 2
+      },
+      "puzzle_id": "shadow-82b693728dc464f6",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 7.9
+      },
+      "render_validation_seconds": 14.43,
+      "seed": 17271524653935893042,
+      "semantic_id": "c3c29ef954269b2b688f5a26a14af0f09063a9b133d456fa389ba040b05ff3a4",
+      "sequence": 15,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/5cffd406db7268baa389e3d96f06ade49cf1331581a4b96c59b7018735cbcf70.mp4",
+      "video_sha256": "5cffd406db7268baa389e3d96f06ade49cf1331581a4b96c59b7018735cbcf70"
     },
     "BP2P-01-laser": {
       "cover": "phase2/pilots/01-laser.jpg",
