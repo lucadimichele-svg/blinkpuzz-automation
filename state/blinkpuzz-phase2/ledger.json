@@ -288,9 +288,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-12-mismatch": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:33.693233+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-11-30T16:05:58.363421+00:00",
       "due": "2026-12-01T09:00:00+00:00",
+      "intent_at": "2026-11-30T16:05:58.363421+00:00",
       "marker": "BP2P-12-mismatch",
       "original_due": "2026-12-01T09:00:00+00:00",
       "series": "phase2-pilot"
