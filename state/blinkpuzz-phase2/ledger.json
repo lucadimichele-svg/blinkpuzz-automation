@@ -344,9 +344,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-14-pipes": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:33.998493+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-01T07:16:47.596507+00:00",
       "due": "2026-12-02T09:00:00+00:00",
+      "intent_at": "2026-12-01T07:16:47.596507+00:00",
       "marker": "BP2P-14-pipes",
       "original_due": "2026-12-02T09:00:00+00:00",
       "series": "phase2-pilot"
