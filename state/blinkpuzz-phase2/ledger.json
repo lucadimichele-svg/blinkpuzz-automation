@@ -425,7 +425,7 @@
     },
     "BP2P-18-maze": {
       "booking": "received",
-      "buffer_due": "2026-12-04T09:00:00.000Z",
+      "buffer_due": "2026-12-04T09:00:00+00:00",
       "buffer_id": "6b0fa59c5cc14d2c86c797f1",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-02T04:59:04.108039+00:00",
