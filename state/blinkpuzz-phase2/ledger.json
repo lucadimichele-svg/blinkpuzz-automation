@@ -388,9 +388,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-15-gears": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:34.197749+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-02T04:58:46.446258+00:00",
       "due": "2026-12-02T13:00:00+00:00",
+      "intent_at": "2026-12-02T04:58:46.446258+00:00",
       "marker": "BP2P-15-gears",
       "original_due": "2026-12-02T13:00:00+00:00",
       "series": "phase2-pilot"
