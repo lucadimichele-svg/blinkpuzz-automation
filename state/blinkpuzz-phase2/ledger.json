@@ -424,9 +424,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-18-maze": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:34.573344+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-02T04:59:04.108039+00:00",
       "due": "2026-12-04T09:00:00+00:00",
+      "intent_at": "2026-12-02T04:59:04.108039+00:00",
       "marker": "BP2P-18-maze",
       "original_due": "2026-12-04T09:00:00+00:00",
       "series": "phase2-pilot"
