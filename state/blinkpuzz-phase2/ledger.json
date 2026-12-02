@@ -412,7 +412,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-17-laser": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-03T13:00:00.000Z",
+      "buffer_id": "6b0fa595c64318af526baf2d",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-02T04:58:57.643005+00:00",
       "due": "2026-12-03T13:00:00+00:00",
       "intent_at": "2026-12-02T04:58:57.643005+00:00",
