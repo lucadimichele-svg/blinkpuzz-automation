@@ -401,7 +401,7 @@
     },
     "BP2P-16-shadow": {
       "booking": "received",
-      "buffer_due": "2026-12-03T09:00:00.000Z",
+      "buffer_due": "2026-12-03T09:00:00+00:00",
       "buffer_id": "6b0fa58f667b9591ec0f8b36",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-02T04:58:51.664868+00:00",
