@@ -472,7 +472,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-22-pipes": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-05T13:00:00.000Z",
+      "buffer_id": "6b10ff205b599d9ceaaf9b42",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-03T05:33:16.347382+00:00",
       "due": "2026-12-05T13:00:00+00:00",
       "intent_at": "2026-12-03T05:33:16.347382+00:00",
