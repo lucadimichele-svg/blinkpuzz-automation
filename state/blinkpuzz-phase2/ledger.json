@@ -461,7 +461,7 @@
     },
     "BP2P-21-fit": {
       "booking": "received",
-      "buffer_due": "2026-12-05T09:00:00.000Z",
+      "buffer_due": "2026-12-05T09:00:00+00:00",
       "buffer_id": "6b10ff1a5b599d9ceaaf9588",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-03T05:33:10.941492+00:00",
