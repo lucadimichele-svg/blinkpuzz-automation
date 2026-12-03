@@ -460,9 +460,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-21-fit": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:34.980512+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-03T05:33:10.941492+00:00",
       "due": "2026-12-05T09:00:00+00:00",
+      "intent_at": "2026-12-03T05:33:10.941492+00:00",
       "marker": "BP2P-21-fit",
       "original_due": "2026-12-05T09:00:00+00:00",
       "series": "phase2-pilot"
