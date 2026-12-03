@@ -436,9 +436,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-19-search": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:34.707858+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-03T05:33:00.759875+00:00",
       "due": "2026-12-04T13:00:00+00:00",
+      "intent_at": "2026-12-03T05:33:00.759875+00:00",
       "marker": "BP2P-19-search",
       "original_due": "2026-12-04T13:00:00+00:00",
       "series": "phase2-pilot"
