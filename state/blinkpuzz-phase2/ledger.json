@@ -496,7 +496,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-24-shadow": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-05T20:00:00.000Z",
+      "buffer_id": "6b125b2455e39afb9a4fd326",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-04T06:18:06.876941+00:00",
       "due": "2026-12-05T20:00:00+00:00",
       "intent_at": "2026-12-04T06:18:06.876941+00:00",
