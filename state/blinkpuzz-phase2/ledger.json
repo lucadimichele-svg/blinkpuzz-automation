@@ -496,9 +496,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-24-shadow": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T14:51:35.389451+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-04T06:18:06.876941+00:00",
       "due": "2026-12-05T20:00:00+00:00",
+      "intent_at": "2026-12-04T06:18:06.876941+00:00",
       "marker": "BP2P-24-shadow",
       "original_due": "2026-12-05T20:00:00+00:00",
       "series": "phase2-pilot"
