@@ -81,7 +81,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-laser-f2c0eee4267d37cf": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-08T09:00:00.000Z",
+      "buffer_id": "6b149027b4760ec00e203606",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-05T22:28:52.441563+00:00",
       "due": "2026-12-08T09:00:00+00:00",
       "intent_at": "2026-12-05T22:28:52.441563+00:00",
