@@ -392,7 +392,10 @@
       "series": "phase2-pilot"
     },
     "BP2P-11-search": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-09T13:00:00.000Z",
+      "buffer_id": "6b15cb7916ab0e50caabef88",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-06T20:54:12.176621+00:00",
       "due": "2026-12-09T13:00:00+00:00",
       "intent_at": "2026-12-06T20:54:12.176621+00:00",
