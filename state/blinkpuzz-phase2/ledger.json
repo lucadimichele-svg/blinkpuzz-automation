@@ -125,9 +125,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-mismatch-4f19897dd899e37b": {
-      "booking": "unbooked",
-      "deployed_at": "2026-11-29T22:19:07.352687+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-06T20:54:06.352412+00:00",
       "due": "2026-12-08T20:00:00+00:00",
+      "intent_at": "2026-12-06T20:54:06.352412+00:00",
       "marker": "BP2G-mismatch-4f19897dd899e37b",
       "original_due": "2026-12-08T20:00:00+00:00",
       "series": "phase2-fresh"
