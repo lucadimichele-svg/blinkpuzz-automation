@@ -182,7 +182,7 @@
     },
     "BP2G-search-1c2b2af320a6e5e4": {
       "booking": "received",
-      "buffer_due": "2026-12-08T17:00:00.000Z",
+      "buffer_due": "2026-12-08T17:00:00+00:00",
       "buffer_id": "6b1555dab4760ec00e7ad687",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-06T12:32:23.987372+00:00",
