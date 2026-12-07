@@ -57,7 +57,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-gears-fb4c3cb210213963": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-10T17:00:00.000Z",
+      "buffer_id": "6b16bddad18794c597c01983",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-07T14:08:19.140808+00:00",
       "due": "2026-12-10T17:00:00+00:00",
       "intent_at": "2026-12-07T14:08:19.140808+00:00",
