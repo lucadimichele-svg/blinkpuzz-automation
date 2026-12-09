@@ -5,7 +5,10 @@
   "render_failures": {},
   "rows": {
     "BP2G-fit-65dab5e247190f13": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-12T09:00:00.000Z",
+      "buffer_id": "6b18b78394ff6218562da4b5",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-09T02:05:50.294245+00:00",
       "due": "2026-12-12T09:00:00+00:00",
       "intent_at": "2026-12-09T02:05:50.294245+00:00",
