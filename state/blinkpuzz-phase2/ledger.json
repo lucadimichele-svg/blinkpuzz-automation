@@ -154,7 +154,7 @@
     },
     "BP2G-mismatch-78288a9d362d6c5b": {
       "booking": "received",
-      "buffer_due": "2026-12-11T20:00:00.000Z",
+      "buffer_due": "2026-12-11T20:00:00+00:00",
       "buffer_id": "6b18b77cee4647a4ea491b64",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-09T02:05:44.491089+00:00",
