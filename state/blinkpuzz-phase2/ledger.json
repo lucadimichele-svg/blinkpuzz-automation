@@ -5,9 +5,10 @@
   "render_failures": {},
   "rows": {
     "BP2G-fit-65dab5e247190f13": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-02T04:58:43.365840+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-09T02:05:50.294245+00:00",
       "due": "2026-12-12T09:00:00+00:00",
+      "intent_at": "2026-12-09T02:05:50.294245+00:00",
       "marker": "BP2G-fit-65dab5e247190f13",
       "original_due": "2026-12-12T09:00:00+00:00",
       "series": "phase2-fresh"
