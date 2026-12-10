@@ -20,7 +20,7 @@
       "booking": "received",
       "buffer_due": "2026-12-10T09:00:00+00:00",
       "buffer_id": "6b15cb80083dff6f3f70f5fb",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-12-06T20:54:19.199417+00:00",
       "due": "2026-12-10T09:00:00+00:00",
       "intent_at": "2026-12-06T20:54:19.199417+00:00",
@@ -64,7 +64,7 @@
       "booking": "received",
       "buffer_due": "2026-12-10T17:00:00+00:00",
       "buffer_id": "6b16bddad18794c597c01983",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-12-07T14:08:19.140808+00:00",
       "due": "2026-12-10T17:00:00+00:00",
       "intent_at": "2026-12-07T14:08:19.140808+00:00",
@@ -96,6 +96,13 @@
       "original_due": "2026-12-11T09:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-laser-d60d596828bfa243": {
+      "booking": "unbooked",
+      "due": "2026-12-13T09:00:00+00:00",
+      "marker": "BP2G-laser-d60d596828bfa243",
+      "original_due": "2026-12-13T09:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-laser-f2c0eee4267d37cf": {
       "booking": "received",
       "buffer_due": "2026-12-08T09:00:00+00:00",
@@ -106,6 +113,13 @@
       "intent_at": "2026-12-05T22:28:52.441563+00:00",
       "marker": "BP2G-laser-f2c0eee4267d37cf",
       "original_due": "2026-12-08T09:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-maze-5b13dc6c4d9f6024": {
+      "booking": "unbooked",
+      "due": "2026-12-13T13:00:00+00:00",
+      "marker": "BP2G-maze-5b13dc6c4d9f6024",
+      "original_due": "2026-12-13T13:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-maze-993eee1de8c0fb77": {
@@ -168,6 +182,13 @@
       "original_due": "2026-12-11T20:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-mismatch-864f6bd2667d701c": {
+      "booking": "unbooked",
+      "due": "2026-12-13T20:00:00+00:00",
+      "marker": "BP2G-mismatch-864f6bd2667d701c",
+      "original_due": "2026-12-13T20:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-mismatch-b6a4b078dc770848": {
       "booking": "received",
       "buffer_due": "2026-12-06T20:00:00+00:00",
@@ -196,7 +217,7 @@
       "booking": "received",
       "buffer_due": "2026-12-10T13:00:00+00:00",
       "buffer_id": "6b16bdd0d18794c597c008cd",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-12-07T14:08:11.687844+00:00",
       "due": "2026-12-10T13:00:00+00:00",
       "intent_at": "2026-12-07T14:08:11.687844+00:00",
@@ -226,6 +247,13 @@
       "intent_at": "2026-12-06T12:32:23.987372+00:00",
       "marker": "BP2G-search-1c2b2af320a6e5e4",
       "original_due": "2026-12-08T17:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-search-2071739b43ad3846": {
+      "booking": "unbooked",
+      "due": "2026-12-13T17:00:00+00:00",
+      "marker": "BP2G-search-2071739b43ad3846",
+      "original_due": "2026-12-13T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-search-b3a0f213d19d14de": {
@@ -276,7 +304,7 @@
       "booking": "received",
       "buffer_due": "2026-12-10T20:00:00+00:00",
       "buffer_id": "6b177d8b2b7208a76142015d",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-12-08T03:46:15.439121+00:00",
       "due": "2026-12-10T20:00:00+00:00",
       "intent_at": "2026-12-08T03:46:15.439121+00:00",
@@ -1478,6 +1506,127 @@
       "video": "phase2/stock/430a874e5510951123ddfcf5dbff3a69163325472b799d0083a8202d9d7a107d.mp4",
       "video_sha256": "430a874e5510951123ddfcf5dbff3a69163325472b799d0083a8202d9d7a107d"
     },
+    "BP2G-laser-d60d596828bfa243": {
+      "board": {
+        "emitter_row": 4,
+        "mirrors": [
+          [
+            4,
+            2,
+            "\\"
+          ],
+          [
+            2,
+            2,
+            "/"
+          ],
+          [
+            1,
+            0,
+            "\\"
+          ],
+          [
+            1,
+            2,
+            "/"
+          ],
+          [
+            2,
+            0,
+            "/"
+          ],
+          [
+            4,
+            4,
+            "/"
+          ]
+        ],
+        "receivers": [
+          [
+            4,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 5
+      },
+      "cover": "phase2/stock/eb90a1cf6f9ba20f57fbe10efe34bd0cf426122c269babfd32edf6236fbf9d16.jpg",
+      "cover_sha256": "eb90a1cf6f9ba20f57fbe10efe34bd0cf426122c269babfd32edf6236fbf9d16",
+      "duration": 16,
+      "edition": 0,
+      "experience_version": 1,
+      "family": "laser",
+      "fingerprint": "3ffd23fff69bfff611fffea7fffd59f1f61e6b7216d2e449b732157c893134cc806cbb01533650196a8124590012221201118000040400199830124924a521040891081003000005",
+      "marker": "BP2G-laser-d60d596828bfa243",
+      "objective": "Which crystal catches the beam?",
+      "proof": {
+        "answer": "cube",
+        "inspected": 10,
+        "path": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "reflections": 3,
+        "slot": 1
+      },
+      "puzzle_id": "laser-d60d596828bfa243",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 5.2
+      },
+      "render_validation_seconds": 16.2,
+      "seed": 11116471731459090482,
+      "semantic_id": "7cbbc1101274257b3323ed786b4fdcc7129d3213623e67d74d6f858f3be4a05f",
+      "sequence": 24,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/ca8f42a92360ba08d8e8bbfad6fa41a7c56e8a049a075b856670f85ea2d92334.mp4",
+      "video_sha256": "ca8f42a92360ba08d8e8bbfad6fa41a7c56e8a049a075b856670f85ea2d92334"
+    },
     "BP2G-laser-f2c0eee4267d37cf": {
       "board": {
         "emitter_row": 4,
@@ -1592,6 +1741,304 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/c7b1fec1069a91cabb52098ad8ee2fd609c0be6a02d00ddaeb34e75c86d55751.mp4",
       "video_sha256": "c7b1fec1069a91cabb52098ad8ee2fd609c0be6a02d00ddaeb34e75c86d55751"
+    },
+    "BP2G-maze-5b13dc6c4d9f6024": {
+      "board": {
+        "entrances": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "exit": [
+          4,
+          0
+        ],
+        "passages": [
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ],
+        "size": 5
+      },
+      "cover": "phase2/stock/526f95f0584b45ac49739225751ec83db73a82bb927638a4bcc519fa1c8774c3.jpg",
+      "cover_sha256": "526f95f0584b45ac49739225751ec83db73a82bb927638a4bcc519fa1c8774c3",
+      "duration": 15,
+      "edition": 0,
+      "experience_version": 1,
+      "family": "maze",
+      "fingerprint": "ff8000ff0000ff0000ff8000fde000fcfc04799f811b27f01238fc361e1c27a5666ce538cd939199b914321e6c63e6c8386e740f1f2601e9cf001adf00c7df0018ff0117ff000fff",
+      "marker": "BP2G-maze-5b13dc6c4d9f6024",
+      "objective": "Which gate reaches the flag?",
+      "proof": {
+        "answer": "gate-2",
+        "inspected": 6,
+        "path": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "reachable_cells": 8,
+        "slot": 1
+      },
+      "puzzle_id": "maze-5b13dc6c4d9f6024",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.14
+      },
+      "render_validation_seconds": 16.11,
+      "seed": 631679241441038006,
+      "semantic_id": "9dd03ed809a5eafc13dc2a22868f77e811c2c83ede3d8565d919a21c05bbc5f7",
+      "sequence": 25,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/fb8e1d1389aefc961d1c97402c05def4ab00fcbee432546f602c4a5fbd960041.mp4",
+      "video_sha256": "fb8e1d1389aefc961d1c97402c05def4ab00fcbee432546f602c4a5fbd960041"
     },
     "BP2G-maze-993eee1de8c0fb77": {
       "board": {
@@ -2825,6 +3272,102 @@
       "video": "phase2/stock/3dabcba958106f2efe255fd41cb56a56564ccbd50a69f0dd805a8e3f33ae7d0a.mp4",
       "video_sha256": "3dabcba958106f2efe255fd41cb56a56564ccbd50a69f0dd805a8e3f33ae7d0a"
     },
+    "BP2G-mismatch-864f6bd2667d701c": {
+      "board": {
+        "layout": [
+          3,
+          2
+        ],
+        "lower": [
+          [
+            "dial",
+            2
+          ],
+          [
+            "dial",
+            0
+          ],
+          [
+            "slide",
+            1
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "lever",
+            0
+          ]
+        ],
+        "upper": [
+          [
+            "dial",
+            1
+          ],
+          [
+            "dial",
+            0
+          ],
+          [
+            "slide",
+            1
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "lever",
+            0
+          ]
+        ]
+      },
+      "cover": "phase2/stock/60e5d84506177671fca10413a1a9418a4ec5a0c897fb76cdec088da10c1c6f80.jpg",
+      "cover_sha256": "60e5d84506177671fca10413a1a9418a4ec5a0c897fb76cdec088da10c1c6f80",
+      "duration": 15,
+      "edition": 0,
+      "experience_version": 1,
+      "family": "mismatch",
+      "fingerprint": "8ffbffda64d06ddbbc6ccb347cfbe47cf0c47a59247db2e45aa8e47ae82155d248c20c4c3fdb735374e84c9bb54c8b375c30c15870c54910635a30c55a289540906840009c80004b",
+      "marker": "BP2G-mismatch-864f6bd2667d701c",
+      "objective": "Spot the changed control.",
+      "proof": {
+        "answer": "control-0",
+        "differences": [
+          0
+        ],
+        "from": [
+          "dial",
+          1
+        ],
+        "inspected": 6,
+        "to": [
+          "dial",
+          2
+        ]
+      },
+      "puzzle_id": "mismatch-864f6bd2667d701c",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.26
+      },
+      "render_validation_seconds": 14.8,
+      "seed": 5185220519325957007,
+      "semantic_id": "864f6bd2667d701c8f71d8f6a08d873c174f51d34d1f1aad8c5d424c1daa97a2",
+      "sequence": 27,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/b91ca34b1f95244abb79ecb03b2fa8c18f198de7e73c02b3b1900adc543adb5a.mp4",
+      "video_sha256": "b91ca34b1f95244abb79ecb03b2fa8c18f198de7e73c02b3b1900adc543adb5a"
+    },
     "BP2G-mismatch-b6a4b078dc770848": {
       "board": {
         "layout": [
@@ -3482,6 +4025,136 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/775fc14441a90395f1f5aba97d9121ee25c47031b7d4a5be063092ab21193941.mp4",
       "video_sha256": "775fc14441a90395f1f5aba97d9121ee25c47031b7d4a5be063092ab21193941"
+    },
+    "BP2G-search-2071739b43ad3846": {
+      "board": {
+        "sample": [
+          1,
+          1
+        ],
+        "shape": [
+          4,
+          3
+        ],
+        "specimens": [
+          [
+            0,
+            1,
+            8,
+            7,
+            1
+          ],
+          [
+            0,
+            2,
+            -3,
+            -3,
+            0
+          ],
+          [
+            1,
+            2,
+            -5,
+            -8,
+            -4
+          ],
+          [
+            0,
+            1,
+            5,
+            3,
+            12
+          ],
+          [
+            2,
+            3,
+            -7,
+            -4,
+            12
+          ],
+          [
+            0,
+            2,
+            2,
+            -7,
+            0
+          ],
+          [
+            2,
+            1,
+            8,
+            1,
+            -2
+          ],
+          [
+            0,
+            1,
+            0,
+            -2,
+            -2
+          ],
+          [
+            2,
+            1,
+            -8,
+            4,
+            -5
+          ],
+          [
+            0,
+            3,
+            6,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            -3,
+            5
+          ],
+          [
+            1,
+            1,
+            6,
+            7,
+            -5
+          ]
+        ]
+      },
+      "cover": "phase2/stock/1c7995d5a7a8e3fc2d538e9e436f65070b5191dbb46732ed2fd80e1d4b311e7e.jpg",
+      "cover_sha256": "1c7995d5a7a8e3fc2d538e9e436f65070b5191dbb46732ed2fd80e1d4b311e7e",
+      "duration": 17,
+      "edition": 0,
+      "experience_version": 1,
+      "family": "search",
+      "fingerprint": "0ef6bb13adbb0e79ef338e79718e3069692403698b1896fe2b5937318e71718e796d692d1292d34c298d31ce3371ce7149ad6909298d06c053058e9501334a0e7341184901130f01",
+      "marker": "BP2G-search-2071739b43ad3846",
+      "objective": "Find the matching moth.",
+      "proof": {
+        "answer": "specimen-11",
+        "features": [
+          "wing contour",
+          "spots per forewing"
+        ],
+        "inspected": 12,
+        "matches": [
+          11
+        ]
+      },
+      "puzzle_id": "search-2071739b43ad3846",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 4.31
+      },
+      "render_validation_seconds": 17.05,
+      "seed": 10838637363727866667,
+      "semantic_id": "d9672e6e2a9315a0a3550949feb4d9c856986e9b44168846330865dd974e1c17",
+      "sequence": 26,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/83a3b7bcbcf6322a8e6043e2dea5257afc1b0d51edc42107a51a7333a32c3f77.mp4",
+      "video_sha256": "83a3b7bcbcf6322a8e6043e2dea5257afc1b0d51edc42107a51a7333a32c3f77"
     },
     "BP2G-search-b3a0f213d19d14de": {
       "board": {
