@@ -125,9 +125,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-maze-5b13dc6c4d9f6024": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-10T23:29:22.850753+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-10T23:29:41.847921+00:00",
       "due": "2026-12-13T13:00:00+00:00",
+      "intent_at": "2026-12-10T23:29:41.847921+00:00",
       "marker": "BP2G-maze-5b13dc6c4d9f6024",
       "original_due": "2026-12-13T13:00:00+00:00",
       "series": "phase2-fresh"
