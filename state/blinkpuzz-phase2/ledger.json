@@ -6,7 +6,7 @@
   "rows": {
     "BP2G-fit-10bd4eda301b488d": {
       "booking": "received",
-      "buffer_due": "2026-12-14T09:00:00.000Z",
+      "buffer_due": "2026-12-14T09:00:00+00:00",
       "buffer_id": "6b1ce4dceb81417f37f123f4",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-12T06:08:22.123519+00:00",
