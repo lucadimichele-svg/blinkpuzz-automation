@@ -77,9 +77,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-gears-f74ac228007c97bc": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-12T06:08:10.133905+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-12T22:41:49.059802+00:00",
       "due": "2026-12-14T17:00:00+00:00",
+      "intent_at": "2026-12-12T22:41:49.059802+00:00",
       "marker": "BP2G-gears-f74ac228007c97bc",
       "original_due": "2026-12-14T17:00:00+00:00",
       "series": "phase2-fresh"
