@@ -29,9 +29,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-fit-8e5240a519ce4691": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-14T02:12:20.087431+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-14T02:12:30.728532+00:00",
       "due": "2026-12-16T09:00:00+00:00",
+      "intent_at": "2026-12-14T02:12:30.728532+00:00",
       "marker": "BP2G-fit-8e5240a519ce4691",
       "original_due": "2026-12-16T09:00:00+00:00",
       "series": "phase2-fresh"
