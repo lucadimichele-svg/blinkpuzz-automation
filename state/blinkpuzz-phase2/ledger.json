@@ -66,7 +66,7 @@
     },
     "BP2G-gears-2f81942f6baa78f8": {
       "booking": "received",
-      "buffer_due": "2026-12-16T17:00:00.000Z",
+      "buffer_due": "2026-12-16T17:00:00+00:00",
       "buffer_id": "6b202e0a0e7abff5fdd58c2d",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-14T17:57:27.088488+00:00",
