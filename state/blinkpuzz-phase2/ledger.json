@@ -461,7 +461,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-shadow-6dabc57baf6550fd": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-16T20:00:00.000Z",
+      "buffer_id": "6b202e11eade056de16f2acc",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-14T17:57:32.511202+00:00",
       "due": "2026-12-16T20:00:00+00:00",
       "intent_at": "2026-12-14T17:57:32.511202+00:00",
