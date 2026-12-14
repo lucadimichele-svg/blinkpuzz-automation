@@ -30,6 +30,7 @@
     },
     "BP2G-fit-8e5240a519ce4691": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-14T02:12:20.087431+00:00",
       "due": "2026-12-16T09:00:00+00:00",
       "marker": "BP2G-fit-8e5240a519ce4691",
       "original_due": "2026-12-16T09:00:00+00:00",
@@ -61,6 +62,7 @@
     },
     "BP2G-gears-2f81942f6baa78f8": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-14T02:12:20.403490+00:00",
       "due": "2026-12-16T17:00:00+00:00",
       "marker": "BP2G-gears-2f81942f6baa78f8",
       "original_due": "2026-12-16T17:00:00+00:00",
@@ -340,6 +342,7 @@
     },
     "BP2G-pipes-c8eb5c823416225c": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-14T02:12:20.746396+00:00",
       "due": "2026-12-16T13:00:00+00:00",
       "marker": "BP2G-pipes-c8eb5c823416225c",
       "original_due": "2026-12-16T13:00:00+00:00",
@@ -443,6 +446,7 @@
     },
     "BP2G-shadow-6dabc57baf6550fd": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-14T02:12:21.039566+00:00",
       "due": "2026-12-16T20:00:00+00:00",
       "marker": "BP2G-shadow-6dabc57baf6550fd",
       "original_due": "2026-12-16T20:00:00+00:00",
