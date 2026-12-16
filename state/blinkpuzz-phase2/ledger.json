@@ -373,9 +373,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-pipes-5434eee56b5d5ac3": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-16T07:11:35.575281+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-16T07:11:46.588918+00:00",
       "due": "2026-12-18T13:00:00+00:00",
+      "intent_at": "2026-12-16T07:11:46.588918+00:00",
       "marker": "BP2G-pipes-5434eee56b5d5ac3",
       "original_due": "2026-12-18T13:00:00+00:00",
       "series": "phase2-fresh"
