@@ -389,7 +389,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-mismatch-de5db8177a1edfe7": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-19T20:00:00.000Z",
+      "buffer_id": "6b23e6d7aee34588376a1300",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-17T13:42:40.843087+00:00",
       "due": "2026-12-19T20:00:00+00:00",
       "intent_at": "2026-12-17T13:42:40.843087+00:00",
