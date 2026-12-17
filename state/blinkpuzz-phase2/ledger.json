@@ -149,9 +149,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-laser-1c4b79d2f9a8259d": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-17T00:37:09.847032+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-17T00:37:14.251482+00:00",
       "due": "2026-12-19T09:00:00+00:00",
+      "intent_at": "2026-12-17T00:37:14.251482+00:00",
       "marker": "BP2G-laser-1c4b79d2f9a8259d",
       "original_due": "2026-12-19T09:00:00+00:00",
       "series": "phase2-fresh"
