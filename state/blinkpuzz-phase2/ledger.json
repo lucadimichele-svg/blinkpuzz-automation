@@ -494,7 +494,7 @@
     },
     "BP2G-pipes-f38f498e0ddb3612": {
       "booking": "received",
-      "buffer_due": "2026-12-20T13:00:00.000Z",
+      "buffer_due": "2026-12-20T13:00:00+00:00",
       "buffer_id": "6b246a57c0c7ba1de15f1583",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-17T23:03:47.156500+00:00",
