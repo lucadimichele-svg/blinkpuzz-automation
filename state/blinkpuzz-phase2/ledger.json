@@ -440,7 +440,7 @@
       "booking": "received",
       "buffer_due": "2026-12-18T13:00:00+00:00",
       "buffer_id": "6b2239b820481c5fa7769425",
-      "buffer_status": "scheduled",
+      "buffer_status": "sent",
       "deployed_at": "2026-12-16T07:11:46.588918+00:00",
       "due": "2026-12-18T13:00:00+00:00",
       "intent_at": "2026-12-16T07:11:46.588918+00:00",
