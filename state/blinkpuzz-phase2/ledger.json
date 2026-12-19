@@ -354,7 +354,7 @@
     },
     "BP2G-maze-f241afe2932b3e25": {
       "booking": "received",
-      "buffer_due": "2026-12-21T13:00:00.000Z",
+      "buffer_due": "2026-12-21T13:00:00+00:00",
       "buffer_id": "6b25d5dd47b676a5063e740d",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-19T00:54:48.828857+00:00",
