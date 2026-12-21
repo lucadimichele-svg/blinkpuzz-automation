@@ -208,6 +208,13 @@
       "original_due": "2026-12-19T09:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-laser-20397f2472b9e4da": {
+      "booking": "unbooked",
+      "due": "2026-12-23T09:00:00+00:00",
+      "marker": "BP2G-laser-20397f2472b9e4da",
+      "original_due": "2026-12-23T09:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-laser-231db99d4cf3d359": {
       "booking": "received",
       "buffer_due": "2026-12-21T09:00:00+00:00",
@@ -352,6 +359,13 @@
       "original_due": "2026-12-11T13:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-maze-cb35ea48901731ff": {
+      "booking": "unbooked",
+      "due": "2026-12-23T13:00:00+00:00",
+      "marker": "BP2G-maze-cb35ea48901731ff",
+      "original_due": "2026-12-23T13:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-maze-dcf241ba01469df8": {
       "booking": "received",
       "buffer_due": "2026-12-08T13:00:00+00:00",
@@ -446,6 +460,13 @@
       "intent_at": "2026-12-04T15:19:14.550083+00:00",
       "marker": "BP2G-mismatch-b6a4b078dc770848",
       "original_due": "2026-12-06T20:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-mismatch-c10a951adfbd3789": {
+      "booking": "unbooked",
+      "due": "2026-12-23T20:00:00+00:00",
+      "marker": "BP2G-mismatch-c10a951adfbd3789",
+      "original_due": "2026-12-23T20:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-mismatch-d7319f137a1b7cdd": {
@@ -626,6 +647,13 @@
       "intent_at": "2026-12-19T13:31:52.165666+00:00",
       "marker": "BP2G-search-4548640cc470b0ee",
       "original_due": "2026-12-21T17:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-search-5cfe33bb4defdd0b": {
+      "booking": "unbooked",
+      "due": "2026-12-23T17:00:00+00:00",
+      "marker": "BP2G-search-5cfe33bb4defdd0b",
+      "original_due": "2026-12-23T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-search-81ca84c970810226": {
@@ -2970,6 +2998,113 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/25a11f6aaa21fd00648f231bb1aed564736de332f661532c438063473ec4211a.mp4",
       "video_sha256": "25a11f6aaa21fd00648f231bb1aed564736de332f661532c438063473ec4211a"
+    },
+    "BP2G-laser-20397f2472b9e4da": {
+      "board": {
+        "emitter_row": 2,
+        "mirrors": [
+          [
+            2,
+            0,
+            "/"
+          ],
+          [
+            0,
+            1,
+            "/"
+          ],
+          [
+            2,
+            2,
+            "/"
+          ],
+          [
+            3,
+            0,
+            "\\"
+          ]
+        ],
+        "receivers": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "size": 5
+      },
+      "cover": "phase2/stock/8a0304eb8f87517da7f8c5837c44f14180edf8b4021a407d124c9b850f7dd5aa.jpg",
+      "cover_sha256": "8a0304eb8f87517da7f8c5837c44f14180edf8b4021a407d124c9b850f7dd5aa",
+      "duration": 16,
+      "edition": 2,
+      "experience_version": 1,
+      "family": "laser",
+      "fingerprint": "3ffe13ffde9bfff685fffc95fffb23fff302f772d3ff64c1ff2b0174d11174cd026b180c55340c1169130051090023321112e4008cc805311415a412024912015002008003000001",
+      "marker": "BP2G-laser-20397f2472b9e4da",
+      "objective": "Which crystal catches the beam?",
+      "proof": {
+        "answer": "hexagon",
+        "inspected": 9,
+        "path": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "reflections": 3,
+        "slot": 2
+      },
+      "puzzle_id": "laser-20397f2472b9e4da",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 5.2
+      },
+      "render_validation_seconds": 22.96,
+      "seed": 2819017272618167784,
+      "semantic_id": "6b55f0ebaf312599335005b6ddc2f16d1bb845ec27ab1a41685ee38fcd6d9215",
+      "sequence": 64,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/5f0fdb74bf7fb50041176e090568b0588f4ccf7a9b7c21e08f115a7913ecc120.mp4",
+      "video_sha256": "5f0fdb74bf7fb50041176e090568b0588f4ccf7a9b7c21e08f115a7913ecc120"
     },
     "BP2G-laser-231db99d4cf3d359": {
       "board": {
@@ -5392,6 +5527,304 @@
       "video": "phase2/stock/3ade8e1d4ef25c93712a072427e139bd7cfbd3cd291e83771d3d67f93b13d186.mp4",
       "video_sha256": "3ade8e1d4ef25c93712a072427e139bd7cfbd3cd291e83771d3d67f93b13d186"
     },
+    "BP2G-maze-cb35ea48901731ff": {
+      "board": {
+        "entrances": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "exit": [
+          4,
+          3
+        ],
+        "passages": [
+          [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        ],
+        "size": 5
+      },
+      "cover": "phase2/stock/be1a335fbb61e3aa512c789d80ab9e4123853a6d862978ce4591b5f2870e4931.jpg",
+      "cover_sha256": "be1a335fbb61e3aa512c789d80ab9e4123853a6d862978ce4591b5f2870e4931",
+      "duration": 15,
+      "edition": 2,
+      "experience_version": 1,
+      "family": "maze",
+      "fingerprint": "ff8000ff0000fe0000ff0000fb8000f9fc023b3fc11327f8356cfc324ccc24c59b28699a4f133453cc68993f1a9775d0306c341f07a601f16f001b6f0081ff002eff0067ff001fff",
+      "marker": "BP2G-maze-cb35ea48901731ff",
+      "objective": "Which gate reaches the flag?",
+      "proof": {
+        "answer": "gate-3",
+        "inspected": 6,
+        "path": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "reachable_cells": 22,
+        "slot": 2
+      },
+      "puzzle_id": "maze-cb35ea48901731ff",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 5.14
+      },
+      "render_validation_seconds": 22.38,
+      "seed": 17723823495665504247,
+      "semantic_id": "d4240d4d1288f783a498b83d17fae7aa15c192007516b71b8fc974e5e526916b",
+      "sequence": 65,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/35c6fb0bfb978d592d806d7dd09e0b116674479de037052055a44f08b1d6baf8.mp4",
+      "video_sha256": "35c6fb0bfb978d592d806d7dd09e0b116674479de037052055a44f08b1d6baf8"
+    },
     "BP2G-maze-dcf241ba01469df8": {
       "board": {
         "entrances": [
@@ -7037,6 +7470,102 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/8e7f813fb6042cd9a485ccd7e1ceb42ab15a52b38b7d45dc8e4a45ca8025cc9f.mp4",
       "video_sha256": "8e7f813fb6042cd9a485ccd7e1ceb42ab15a52b38b7d45dc8e4a45ca8025cc9f"
+    },
+    "BP2G-mismatch-c10a951adfbd3789": {
+      "board": {
+        "layout": [
+          3,
+          2
+        ],
+        "lower": [
+          [
+            "dial",
+            1
+          ],
+          [
+            "dial",
+            0
+          ],
+          [
+            "lever",
+            0
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "slide",
+            1
+          ],
+          [
+            "dial",
+            2
+          ]
+        ],
+        "upper": [
+          [
+            "dial",
+            1
+          ],
+          [
+            "dial",
+            0
+          ],
+          [
+            "lever",
+            0
+          ],
+          [
+            "lever",
+            2
+          ],
+          [
+            "slide",
+            0
+          ],
+          [
+            "dial",
+            2
+          ]
+        ]
+      },
+      "cover": "phase2/stock/22944bbf79dd6de7adde52c1085423f70cbfb7ac930e71000d1fa0da5f8b5e44.jpg",
+      "cover_sha256": "22944bbf79dd6de7adde52c1085423f70cbfb7ac930e71000d1fa0da5f8b5e44",
+      "duration": 15,
+      "edition": 2,
+      "experience_version": 1,
+      "family": "mismatch",
+      "fingerprint": "8ffbffdb74d06ddbbc6ccb347cd3e47ea8c47aed247cb2e45ca8e47b681155d248c20c543fdbb75374e84c9bb54c8b375830c15234c54410635cb0c558289548906040009c800043",
+      "marker": "BP2G-mismatch-c10a951adfbd3789",
+      "objective": "Spot the changed control.",
+      "proof": {
+        "answer": "control-4",
+        "differences": [
+          4
+        ],
+        "from": [
+          "slide",
+          0
+        ],
+        "inspected": 6,
+        "to": [
+          "slide",
+          1
+        ]
+      },
+      "puzzle_id": "mismatch-c10a951adfbd3789",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 3.26
+      },
+      "render_validation_seconds": 20.96,
+      "seed": 6480130273833879292,
+      "semantic_id": "c10a951adfbd37896db026d5f76825ffea4d143e059861cec906c2568d12c6ea",
+      "sequence": 67,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/1816c8138d8b57181bd4571e08bb78b1f95e323f84c9289aed45d943c1ab6ce0.mp4",
+      "video_sha256": "1816c8138d8b57181bd4571e08bb78b1f95e323f84c9289aed45d943c1ab6ce0"
     },
     "BP2G-mismatch-d7319f137a1b7cdd": {
       "board": {
@@ -9074,6 +9603,164 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/031f95a4003240644fc6a0c66c0016f5af6790c428933abfe2c39111fafa8706.mp4",
       "video_sha256": "031f95a4003240644fc6a0c66c0016f5af6790c428933abfe2c39111fafa8706"
+    },
+    "BP2G-search-5cfe33bb4defdd0b": {
+      "board": {
+        "sample": [
+          2,
+          3
+        ],
+        "shape": [
+          4,
+          4
+        ],
+        "specimens": [
+          [
+            2,
+            1,
+            2,
+            -8,
+            -9
+          ],
+          [
+            1,
+            2,
+            -3,
+            3,
+            -2
+          ],
+          [
+            0,
+            1,
+            6,
+            7,
+            -4
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            9
+          ],
+          [
+            1,
+            1,
+            5,
+            8,
+            12
+          ],
+          [
+            1,
+            1,
+            -6,
+            4,
+            7
+          ],
+          [
+            2,
+            1,
+            4,
+            -2,
+            -1
+          ],
+          [
+            0,
+            3,
+            2,
+            6,
+            6
+          ],
+          [
+            0,
+            2,
+            6,
+            -5,
+            12
+          ],
+          [
+            1,
+            1,
+            -5,
+            -7,
+            8
+          ],
+          [
+            1,
+            1,
+            -8,
+            4,
+            7
+          ],
+          [
+            1,
+            2,
+            -6,
+            -5,
+            6
+          ],
+          [
+            0,
+            3,
+            8,
+            -3,
+            -5
+          ],
+          [
+            2,
+            3,
+            -5,
+            -1,
+            -2
+          ],
+          [
+            0,
+            1,
+            -4,
+            -6,
+            9
+          ],
+          [
+            1,
+            1,
+            -3,
+            -2,
+            -4
+          ]
+        ]
+      },
+      "cover": "phase2/stock/4ed9607af438e28d0edec53104ebde931109366c3f8d84a75c775b40f2798d47.jpg",
+      "cover_sha256": "4ed9607af438e28d0edec53104ebde931109366c3f8d84a75c775b40f2798d47",
+      "duration": 18,
+      "edition": 2,
+      "experience_version": 1,
+      "family": "search",
+      "fingerprint": "1aeefb055baf3aa67b71ce3179cd292d696d06959731ce3179ee71296d490652b7318e71698d69696d290650c7718e31718c31692d6514c093098e6601334a0e7341184901130e01",
+      "marker": "BP2G-search-5cfe33bb4defdd0b",
+      "objective": "Find the matching moth.",
+      "proof": {
+        "answer": "specimen-13",
+        "features": [
+          "wing contour",
+          "spots per forewing"
+        ],
+        "inspected": 16,
+        "matches": [
+          13
+        ]
+      },
+      "puzzle_id": "search-5cfe33bb4defdd0b",
+      "qa": {
+        "decoded_frames": 432,
+        "phone_feature_px": 3.96
+      },
+      "render_validation_seconds": 23.92,
+      "seed": 5433263446601740634,
+      "semantic_id": "0243ddfdd4454862cfb0527eb55a9a391d6cbb2a4a481437cf37d72cbfcc2fe9",
+      "sequence": 66,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/5ab61af98b4d9ff95373122df0eb7bba1a32b911b1076b3ee9e3a667a187bdcf.mp4",
+      "video_sha256": "5ab61af98b4d9ff95373122df0eb7bba1a32b911b1076b3ee9e3a667a187bdcf"
     },
     "BP2G-search-81ca84c970810226": {
       "board": {
