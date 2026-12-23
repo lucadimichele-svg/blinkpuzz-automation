@@ -270,7 +270,7 @@
     },
     "BP2G-laser-5dc1c485eaefb628": {
       "booking": "received",
-      "buffer_due": "2026-12-25T09:00:00.000Z",
+      "buffer_due": "2026-12-25T09:00:00+00:00",
       "buffer_id": "6b2b37a20e2d6912ecc8b88c",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-23T02:53:19.093646+00:00",
