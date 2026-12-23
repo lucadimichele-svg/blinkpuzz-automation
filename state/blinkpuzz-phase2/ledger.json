@@ -270,6 +270,7 @@
     },
     "BP2G-laser-5dc1c485eaefb628": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-23T02:53:15.334004+00:00",
       "due": "2026-12-25T09:00:00+00:00",
       "marker": "BP2G-laser-5dc1c485eaefb628",
       "original_due": "2026-12-25T09:00:00+00:00",
@@ -373,6 +374,7 @@
     },
     "BP2G-maze-88f0a15d549839b0": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-23T02:53:15.757664+00:00",
       "due": "2026-12-25T13:00:00+00:00",
       "marker": "BP2G-maze-88f0a15d549839b0",
       "original_due": "2026-12-25T13:00:00+00:00",
@@ -476,6 +478,7 @@
     },
     "BP2G-mismatch-6101c5d40d61c9d9": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-23T02:53:16.143359+00:00",
       "due": "2026-12-25T20:00:00+00:00",
       "marker": "BP2G-mismatch-6101c5d40d61c9d9",
       "original_due": "2026-12-25T20:00:00+00:00",
@@ -735,6 +738,7 @@
     },
     "BP2G-search-6eb86137370c48f6": {
       "booking": "unbooked",
+      "deployed_at": "2026-12-23T02:53:16.733713+00:00",
       "due": "2026-12-25T17:00:00+00:00",
       "marker": "BP2G-search-6eb86137370c48f6",
       "original_due": "2026-12-25T17:00:00+00:00",
