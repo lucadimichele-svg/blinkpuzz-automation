@@ -673,7 +673,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-pipes-bc0ebe7d1ade7569": {
-      "booking": "intent",
+      "booking": "received",
+      "buffer_due": "2026-12-26T13:00:00.000Z",
+      "buffer_id": "6b2c59c5b187c1e57c85ebef",
+      "buffer_status": "scheduled",
       "deployed_at": "2026-12-23T23:31:12.424563+00:00",
       "due": "2026-12-26T13:00:00+00:00",
       "intent_at": "2026-12-23T23:31:12.424563+00:00",
