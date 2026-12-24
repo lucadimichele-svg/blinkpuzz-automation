@@ -914,7 +914,7 @@
     },
     "BP2G-shadow-5369459a84fd45bc": {
       "booking": "received",
-      "buffer_due": "2026-12-26T20:00:00.000Z",
+      "buffer_due": "2026-12-26T20:00:00+00:00",
       "buffer_id": "6b2daf09b153ef714df21a80",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-24T23:47:17.718514+00:00",
