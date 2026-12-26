@@ -18,7 +18,7 @@
     },
     "BP2G-fit-295f0fb81a4fc562": {
       "booking": "received",
-      "buffer_due": "2026-12-28T09:00:00.000Z",
+      "buffer_due": "2026-12-28T09:00:00+00:00",
       "buffer_id": "6b2f1b0e73b72b98a4eaa7e4",
       "buffer_status": "scheduled",
       "deployed_at": "2026-12-26T01:40:25.896177+00:00",
