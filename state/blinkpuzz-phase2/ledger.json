@@ -929,9 +929,10 @@
       "series": "phase2-fresh"
     },
     "BP2G-shadow-19730c1dbc3ab546": {
-      "booking": "unbooked",
-      "deployed_at": "2026-12-26T01:40:22.825527+00:00",
+      "booking": "intent",
+      "deployed_at": "2026-12-26T15:13:20.353026+00:00",
       "due": "2026-12-28T20:00:00+00:00",
+      "intent_at": "2026-12-26T15:13:20.353026+00:00",
       "marker": "BP2G-shadow-19730c1dbc3ab546",
       "original_due": "2026-12-28T20:00:00+00:00",
       "series": "phase2-fresh"
