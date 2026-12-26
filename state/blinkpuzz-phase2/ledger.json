@@ -16,6 +16,13 @@
       "original_due": "2026-12-14T09:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-fit-295f0fb81a4fc562": {
+      "booking": "unbooked",
+      "due": "2026-12-28T09:00:00+00:00",
+      "marker": "BP2G-fit-295f0fb81a4fc562",
+      "original_due": "2026-12-28T09:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-fit-39c6c09410847b01": {
       "booking": "received",
       "buffer_due": "2026-12-20T09:00:00+00:00",
@@ -146,6 +153,13 @@
       "intent_at": "2026-12-14T17:57:27.088488+00:00",
       "marker": "BP2G-gears-2f81942f6baa78f8",
       "original_due": "2026-12-16T17:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-gears-50c371707433534d": {
+      "booking": "unbooked",
+      "due": "2026-12-28T17:00:00+00:00",
+      "marker": "BP2G-gears-50c371707433534d",
+      "original_due": "2026-12-28T17:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-gears-634e0455a1f3311e": {
@@ -688,6 +702,13 @@
       "original_due": "2026-12-18T13:00:00+00:00",
       "series": "phase2-fresh"
     },
+    "BP2G-pipes-7ad34e5a1e6fdee0": {
+      "booking": "unbooked",
+      "due": "2026-12-28T13:00:00+00:00",
+      "marker": "BP2G-pipes-7ad34e5a1e6fdee0",
+      "original_due": "2026-12-28T13:00:00+00:00",
+      "series": "phase2-fresh"
+    },
     "BP2G-pipes-829a10f0475e10f0": {
       "booking": "received",
       "buffer_due": "2026-12-10T13:00:00+00:00",
@@ -890,6 +911,13 @@
       "intent_at": "2026-12-25T15:07:07.135976+00:00",
       "marker": "BP2G-search-ede0d9f352e64419",
       "original_due": "2026-12-27T17:00:00+00:00",
+      "series": "phase2-fresh"
+    },
+    "BP2G-shadow-19730c1dbc3ab546": {
+      "booking": "unbooked",
+      "due": "2026-12-28T20:00:00+00:00",
+      "marker": "BP2G-shadow-19730c1dbc3ab546",
+      "original_due": "2026-12-28T20:00:00+00:00",
       "series": "phase2-fresh"
     },
     "BP2G-shadow-28a8dda9c76a65e8": {
@@ -1403,6 +1431,84 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/43a54659f041f911f315a088a110f1cbd3c8df4d2a95aafc905cebc0a6e8e17f.mp4",
       "video_sha256": "43a54659f041f911f315a088a110f1cbd3c8df4d2a95aafc905cebc0a6e8e17f"
+    },
+    "BP2G-fit-295f0fb81a4fc562": {
+      "board": {
+        "parts": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "socket": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "cover": "phase2/stock/54d9cd01d22180a1fb67c7c7cee84910c1cd84e9c7b91d21e5f1c5887a252372.jpg",
+      "cover_sha256": "54d9cd01d22180a1fb67c7c7cee84910c1cd84e9c7b91d21e5f1c5887a252372",
+      "duration": 21,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "fit",
+      "fingerprint": "74e8e166cc94d216b4db1636e6849c68e4e93bb2233e4f8bb90f62b071b2a1f4fa830f2a8271bc86f09e8468de84e8de84d8dec6f89ec3093ea18c7ab070f29807e28c0fc2830702",
+      "marker": "BP2G-fit-295f0fb81a4fc562",
+      "objective": "Which insert fits the socket?",
+      "proof": {
+        "answer": "insert-0",
+        "clockwise_slots": 3,
+        "insert": 0,
+        "inspected": 27,
+        "slots": 9
+      },
+      "puzzle_id": "fit-295f0fb81a4fc562",
+      "qa": {
+        "decoded_frames": 504,
+        "phone_feature_px": 9.61
+      },
+      "render_validation_seconds": 21.67,
+      "seed": 5495729919262569465,
+      "semantic_id": "ba15f7b68087be3e395d0e231c4328c725ca01c110b1c83f837c6ecb2d623fca",
+      "sequence": 84,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/d60fcbcbea92b0b8acd827c0861972506798b3a63a54ac0ad0bd10b83368835c.mp4",
+      "video_sha256": "d60fcbcbea92b0b8acd827c0861972506798b3a63a54ac0ad0bd10b83368835c"
     },
     "BP2G-fit-39c6c09410847b01": {
       "board": {
@@ -2389,6 +2495,168 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/17cc0305320ad95b4b2a1b2051de645b6a6bc72122b316178b94bf5c1b4e2b45.mp4",
       "video_sha256": "17cc0305320ad95b4b2a1b2051de645b6a6bc72122b316178b94bf5c1b4e2b45"
+    },
+    "BP2G-gears-50c371707433534d": {
+      "board": {
+        "drive": [
+          2,
+          2
+        ],
+        "output": [
+          0,
+          0
+        ],
+        "wheels": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      "cover": "phase2/stock/f2d2799a0d32714e63d52663c3ede0217f8dc02b9b3c89a616192f19533e3fd6.jpg",
+      "cover_sha256": "f2d2799a0d32714e63d52663c3ede0217f8dc02b9b3c89a616192f19533e3fd6",
+      "duration": 17,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "gears",
+      "fingerprint": "90c97a226959854a5e8d4a962dbaca7f7e51fff468fff874fff870ffcc66ff8c66ff8e67dc8c679cccc60e8c469c8c67c8cccef28cccc008eee088e8700cd13022039a00066d800c",
+      "marker": "BP2G-gears-50c371707433534d",
+      "objective": "Which way will the red gear turn?",
+      "proof": {
+        "answer": "clockwise",
+        "depth": 4,
+        "directions": [
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            -1,
+            3
+          ],
+          [
+            0,
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            -1,
+            3
+          ],
+          [
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -1,
+            1
+          ],
+          [
+            1,
+            3,
+            1,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            -1,
+            1
+          ],
+          [
+            2,
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            -1,
+            3
+          ]
+        ],
+        "inspected": 12
+      },
+      "puzzle_id": "gears-50c371707433534d",
+      "qa": {
+        "decoded_frames": 408,
+        "phone_feature_px": 3.16
+      },
+      "render_validation_seconds": 21.56,
+      "seed": 8161037483595364470,
+      "semantic_id": "e37e663949f9f82b8ac5422e0162c60d07274a8e435c8701806a10a4e1c20acb",
+      "sequence": 86,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/ffb3d2443235407f51ca0439546542d01e895a8130673b100aeae071f4798c58.mp4",
+      "video_sha256": "ffb3d2443235407f51ca0439546542d01e895a8130673b100aeae071f4798c58"
     },
     "BP2G-gears-634e0455a1f3311e": {
       "board": {
@@ -10316,6 +10584,144 @@
       "video": "phase2/stock/77b6ae864a21fb65ca99f0430d5639947ae0b4aaf66ba1400f81885a953de140.mp4",
       "video_sha256": "77b6ae864a21fb65ca99f0430d5639947ae0b4aaf66ba1400f81885a953de140"
     },
+    "BP2G-pipes-7ad34e5a1e6fdee0": {
+      "board": {
+        "gap": [
+          1,
+          1
+        ],
+        "grid": [
+          [
+            "SW",
+            "NW",
+            "NS",
+            "SW",
+            "NS"
+          ],
+          [
+            "EW",
+            "?",
+            "SW",
+            "EN",
+            "ES"
+          ],
+          [
+            "SW",
+            "NS",
+            "NS",
+            "ES",
+            "NW"
+          ],
+          [
+            "ES",
+            "NS",
+            "NS",
+            "NS",
+            "EN"
+          ],
+          [
+            "EW",
+            "EN",
+            "EW",
+            "NW",
+            "ES"
+          ]
+        ],
+        "inlet": 1,
+        "outlet": 1,
+        "pieces": [
+          "EN",
+          "NS",
+          "SW"
+        ]
+      },
+      "cover": "phase2/stock/7be70f61f6d8a75f38a64099c455b56e62971c606f62a6ecd28dc150602fc7de.jpg",
+      "cover_sha256": "7be70f61f6d8a75f38a64099c455b56e62971c606f62a6ecd28dc150602fc7de",
+      "duration": 16,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "pipes",
+      "fingerprint": "7c78f0766cc8736cb0706cda58a8526fd6285a799c4dec664f4c4d5a52b792b2664ae8cf4eea374e233756ea9d85aa07943614862e8cc8968d53323744c99dc46a0f403217000009",
+      "marker": "BP2G-pipes-7ad34e5a1e6fdee0",
+      "objective": "Which pipe seals the gap?",
+      "proof": {
+        "answer": "spare-3",
+        "inspected": 11,
+        "slot": 2,
+        "traces": {
+          "A": [
+            [
+              0,
+              1
+            ]
+          ],
+          "B": [
+            [
+              0,
+              1
+            ]
+          ],
+          "C": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      },
+      "puzzle_id": "pipes-7ad34e5a1e6fdee0",
+      "qa": {
+        "decoded_frames": 384,
+        "phone_feature_px": 9.61
+      },
+      "render_validation_seconds": 19.07,
+      "seed": 1780202838600057973,
+      "semantic_id": "7ad34e5a1e6fdee00395e9a2a0fc2d5234183391c001a611fc2e4cce9e5c1344",
+      "sequence": 85,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/eb851489f55a99c799666d9ecf048682153914d8f20e62ffd7aa164f2e015c9d.mp4",
+      "video_sha256": "eb851489f55a99c799666d9ecf048682153914d8f20e62ffd7aa164f2e015c9d"
+    },
     "BP2G-pipes-829a10f0475e10f0": {
       "board": {
         "gap": [
@@ -12657,6 +13063,106 @@
       "series": "phase2-fresh",
       "video": "phase2/stock/416758b168b0c16bb13beb4720292ae805cd1582965a28af9821ebf918f37192.mp4",
       "video_sha256": "416758b168b0c16bb13beb4720292ae805cd1582965a28af9821ebf918f37192"
+    },
+    "BP2G-shadow-19730c1dbc3ab546": {
+      "board": {
+        "screen": [
+          3,
+          3,
+          4,
+          1
+        ],
+        "towers": [
+          [
+            [
+              3,
+              1,
+              3,
+              3
+            ],
+            [
+              3,
+              1,
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              2,
+              2,
+              4,
+              1
+            ],
+            [
+              3,
+              3,
+              4,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1,
+              2,
+              2
+            ],
+            [
+              4,
+              1,
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      "cover": "phase2/stock/5b282908b93c6ab0ec81c07f474c22f3fa5232a9ddf960ecf609444c53d5adb6.jpg",
+      "cover_sha256": "5b282908b93c6ab0ec81c07f474c22f3fa5232a9ddf960ecf609444c53d5adb6",
+      "duration": 15,
+      "edition": 1,
+      "experience_version": 1,
+      "family": "shadow",
+      "fingerprint": "51aae8f4e8eccede8e7979796d616565316464b34b194f0b134894ecf7e8e14e201fde4f16359711f25715925711e257106257116a57116653106593106413101813100217000097",
+      "marker": "BP2G-shadow-19730c1dbc3ab546",
+      "objective": "Which tower casts this shadow?",
+      "proof": {
+        "answer": "tower-1",
+        "inspected": 8,
+        "projections": [
+          [
+            3,
+            1,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            3,
+            3
+          ]
+        ],
+        "tower": 1
+      },
+      "puzzle_id": "shadow-19730c1dbc3ab546",
+      "qa": {
+        "decoded_frames": 360,
+        "phone_feature_px": 7.9
+      },
+      "render_validation_seconds": 18.05,
+      "seed": 1997728292437544396,
+      "semantic_id": "7bb79c1eeaf464ef04c571eeac2f1d9909dfb3a0df75841e012691a3c2390b7c",
+      "sequence": 87,
+      "series": "phase2-fresh",
+      "video": "phase2/stock/d0c0e22798584f410d1aff11bab2feaf8f92f9227ac16c26d44515bfd5dd549d.mp4",
+      "video_sha256": "d0c0e22798584f410d1aff11bab2feaf8f92f9227ac16c26d44515bfd5dd549d"
     },
     "BP2G-shadow-28a8dda9c76a65e8": {
       "board": {
